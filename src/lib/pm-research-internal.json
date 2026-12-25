@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "brand": "SA Media",
+    "role": "Automation Product Manager",
+    "roleKo": "자동화 프로덕트 매니저",
+    "updatedAt": "2026-12-26",
+    "roleFocus": [
+      {
+        "en": "Productising automation services: scope, price and packages",
+        "ko": "자동화 서비스 상품화: 범위·가격·패키지"
+      },
+      {
+        "en": "Monitoring and reliability of live client workflows",
+        "ko": "운영 중인 고객 워크플로의 모니터링·안정성"
+      },
+      {
+        "en": "Proof of hours saved and client reporting",
+        "ko": "절감 시간 증명과 고객 리포트"
+      },
+      {
+        "en": "Discovery, scoping and delivery handover",
+        "ko": "디스커버리·범위 산정·납품 인수인계"
+      }
+    ],
+    "facts": [
+      {
+        "en": "SA Media is a Toronto-headquartered media and automation agency with 50+ clients across 3 continents; it sells done-for-you workflow automation and AI agents with sister firm Zune Lab.",
+        "ko": "SA Media는 토론토에 본사를 둔 미디어·자동화 대행사로 3개 대륙 50개 이상 고객을 두고, 자매사 Zune Lab과 함께 턴키 워크플로 자동화와 AI 에이전트를 판매합니다."
+      },
+      {
+        "en": "SA Media claims 35+ hours recovered per client per week; there is no self-serve product and no pricing page — every engagement starts with a discovery call.",
+        "ko": "SA Media는 고객사당 주당 35시간 이상을 절감한다고 밝히지만, 셀프서브 제품이나 가격 페이지가 없고 모든 계약이 디스커버리 콜에서 시작됩니다."
+      },
+      {
+        "en": "Competitors publish fixed prices: XRAY.Tech $250/hr and a $2,500 design sprint; 2V Automation $2,000 discovery week and $6,000–$24,000 per process; AutomateNexus $500 pilot.",
+        "ko": "경쟁사는 고정 가격을 공개합니다. XRAY.Tech는 시간당 250달러·설계 스프린트 2,500달러, 2V Automation은 디스커버리 주간 2,000달러·프로세스당 6,000~24,000달러입니다."
+      },
+      {
+        "en": "Makeitfuture launched Make Managed Service (€360–€4,200/year) in Dec 2026; XenonDev cut HR onboarding from 3 hours to 4 minutes per hire; Symplytics replaced a $30,000 licence.",
+        "ko": "2026년 12월 Makeitfuture는 연 360~4,200유로 관리형 서비스를 출시했고, XenonDev는 채용당 3시간을 4분으로 줄였으며, Symplytics는 연 3만 달러 라이선스를 대체했습니다."
+      },
+      {
+        "en": "BTOS Nov 2026 AI use: technology 48.7%, professional services 43.2%, financial services 36.5%, real estate 29.9%, e-commerce 20.2%, hospitality 12.0% (US average 24.7%).",
+        "ko": "2026년 11월 BTOS AI 사용률: 테크 48.7%, 전문서비스 43.2%, 금융 36.5%, 부동산 29.9%, 이커머스 20.2%, 호스피탈리티 12.0%(미국 평균 24.7%)입니다."
+      },
+      {
+        "en": "2026 H2 public posts SA Media could answer: a hotel kiosk needs live channel sync, a broker is rebuilding 29 HubSpot workflows, a store wants Sheets orders in Zoho Books.",
+        "ko": "2026년 하반기 공개 글: 호텔 키오스크의 실시간 채널 동기화 요청, 브로커의 HubSpot 워크플로 29개 재구축, 구글시트 주문을 Zoho Books로 보내려는 스토어 요청이 있었습니다."
+      }
+    ]
+  }
+}

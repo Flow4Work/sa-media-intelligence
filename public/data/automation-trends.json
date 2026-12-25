@@ -1,0 +1,77 @@
+{
+  "collectedAt": "2026-12-24",
+  "source": "Google Trends",
+  "sourceUrl": "https://trends.google.com/trends/explore",
+  "geo": "Worldwide",
+  "window": {
+    "last": [
+      "2026-11-24",
+      "2026-12-23"
+    ],
+    "prev": [
+      "2026-10-25",
+      "2026-11-23"
+    ]
+  },
+  "metric": "Google Trends search interest index (each field's 60-day peak = 100), 30-day average",
+  "metricKo": "구글 트렌드 검색 관심도 지수(분야별 최근 60일 최고치=100), 30일 평균",
+  "tested": 31,
+  "fields": [
+    {
+      "id": "field-1",
+      "en": "Intelligent process automation",
+      "ko": "지능형 프로세스 자동화",
+      "shortEn": "Process automation",
+      "shortKo": "프로세스 자동화",
+      "query": "intelligent process automation",
+      "prev": 3.3,
+      "last": 8.4,
+      "growth": 152,
+      "breakout": false
+    },
+    {
+      "id": "field-2",
+      "en": "Business AI agents",
+      "ko": "기업용 AI 에이전트",
+      "query": "ai agents for business",
+      "prev": 17.5,
+      "last": 40.9,
+      "growth": 134.4,
+      "breakout": false
+    },
+    {
+      "id": "field-3",
+      "en": "Legal workflow automation",
+      "ko": "법무 워크플로 자동화",
+      "shortEn": "Legal workflows",
+      "shortKo": "법무 자동화",
+      "query": "legal workflow automation",
+      "prev": 5.8,
+      "last": 9.4,
+      "growth": 60.6,
+      "breakout": false
+    },
+    {
+      "id": "field-4",
+      "en": "Back-office automation",
+      "ko": "백오피스 자동화",
+      "shortEn": "Back office",
+      "query": "back office automation",
+      "prev": 0,
+      "last": 33.4,
+      "growth": null,
+      "breakout": true
+    },
+    {
+      "id": "field-5",
+      "en": "Data-entry automation",
+      "ko": "데이터 입력 자동화",
+      "shortEn": "Data entry",
+      "query": "data entry automation",
+      "prev": 0,
+      "last": 38.4,
+      "growth": null,
+      "breakout": true
+    }
+  ]
+}

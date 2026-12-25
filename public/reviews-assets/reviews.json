@@ -1,0 +1,206 @@
+{
+  "reviews": [
+    {
+      "id": "pp4",
+      "companyId": "sa-media",
+      "company": "SA Media",
+      "platform": "Freelancer",
+      "date": "2026-12-23",
+      "dateBasis": "published",
+      "kind": "pain",
+      "origin": "public_post",
+      "title": "Broker rebuilds 29 HubSpot workflows",
+      "titleI18n": [
+        "Broker rebuilds 29 HubSpot workflows",
+        "자산금융사, HubSpot 워크플로 29개 재구축"
+      ],
+      "summary": [
+        "HubSpot to Zoho One: 29 workflows to rebuild.",
+        "호주 자산금융사, Zoho One 전환·워크플로 재구축"
+      ],
+      "text": "HubSpot to Zoho One: 29 workflows to rebuild.",
+      "topic": "other",
+      "url": "https://www.freelancer.com/projects/zoho/Zoho-One-Migration-Optimisation-Partner",
+      "listingUrl": "https://www.freelancer.com/projects/zoho/Zoho-One-Migration-Optimisation-Partner",
+      "collectedAt": "2026-12-24",
+      "industryLabel": [
+        "Fintech",
+        "핀테크·금융"
+      ]
+    },
+    {
+      "id": "pp8",
+      "companyId": "sa-media",
+      "company": "SA Media",
+      "platform": "Freelancer",
+      "date": "2026-12-23",
+      "dateBasis": "published",
+      "kind": "pain",
+      "origin": "public_post",
+      "title": "Hotel kiosk needs live channel sync",
+      "titleI18n": [
+        "Hotel kiosk needs live channel sync",
+        "호텔 키오스크, 채널매니저 동기화 필요"
+      ],
+      "summary": [
+        "Cloudbeds to Channex kiosk needs live sync.",
+        "Channex 전환 키오스크, 실시간 재고 동기화 요청"
+      ],
+      "text": "Cloudbeds to Channex kiosk needs live sync.",
+      "topic": "other",
+      "url": "https://www.freelancer.com/projects/api-integration/Channex-API-Integration-for-Hotel",
+      "listingUrl": "https://www.freelancer.com/projects/api-integration/Channex-API-Integration-for-Hotel",
+      "collectedAt": "2026-12-24",
+      "industryLabel": [
+        "Hospitality",
+        "호스피탈리티"
+      ]
+    },
+    {
+      "id": "pp5",
+      "companyId": "sa-media",
+      "company": "SA Media",
+      "platform": "Freelancer",
+      "date": "2026-12-21",
+      "dateBasis": "published",
+      "kind": "pain",
+      "origin": "public_post",
+      "title": "Make.com: sheet orders into accounting",
+      "titleI18n": [
+        "Make.com: sheet orders into accounting",
+        "구글시트 주문, Make.com으로 회계 전송"
+      ],
+      "summary": [
+        "Sheets orders mapped into Zoho Books.",
+        "구글시트 주문을 Zoho Books로 자동 입력"
+      ],
+      "text": "Sheets orders mapped into Zoho Books.",
+      "topic": "other",
+      "url": "https://www.freelancer.com/projects/Make-com/Automate-Store-Accounting-Data-Flow",
+      "listingUrl": "https://www.freelancer.com/projects/Make-com/Automate-Store-Accounting-Data-Flow",
+      "collectedAt": "2026-12-24",
+      "industryLabel": [
+        "E-commerce",
+        "이커머스"
+      ]
+    },
+    {
+      "id": "pp1",
+      "companyId": "sa-media",
+      "company": "SA Media",
+      "platform": "Reddit",
+      "date": "2026-08-31",
+      "dateBasis": "published",
+      "kind": "pain",
+      "origin": "public_post",
+      "title": "Re-keying listings across MLS and CRM",
+      "titleI18n": [
+        "Re-keying listings across MLS and CRM",
+        "MLS·CRM·시트에 매물·리드 재입력"
+      ],
+      "summary": [
+        "Same listing re-entered in MLS and email.",
+        "같은 매물을 MLS·SNS·이메일에 따로 입력"
+      ],
+      "text": "Same listing re-entered in MLS and email.",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/RealEstateTechnology/comments/1w34s34/whats_the_biggest_tech_pain_point_for_you_in_2026/",
+      "listingUrl": "https://www.reddit.com/r/RealEstateTechnology/comments/1w34s34/whats_the_biggest_tech_pain_point_for_you_in_2026/",
+      "collectedAt": "2026-12-24",
+      "industryLabel": [
+        "Real estate",
+        "부동산"
+      ]
+    },
+    {
+      "id": "pp7",
+      "companyId": "sa-media",
+      "company": "SA Media",
+      "platform": "Reddit",
+      "date": "2026-07-29",
+      "dateBasis": "published",
+      "kind": "pain",
+      "origin": "public_post",
+      "title": "Shopify payouts reconciled by hand",
+      "titleI18n": [
+        "Shopify payouts reconciled by hand",
+        "Shopify 정산, 매달 수작업 대조"
+      ],
+      "summary": [
+        "Refunds and fees mixed in one payout.",
+        "환불·수수료 뭉친 정산, 매달 수작업 대조"
+      ],
+      "text": "Refunds and fees mixed in one payout.",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/AskAccounting/comments/1vaab8h/any_bookkeeping_service_that_handles_shopify/",
+      "listingUrl": "https://www.reddit.com/r/AskAccounting/comments/1vaab8h/any_bookkeeping_service_that_handles_shopify/",
+      "collectedAt": "2026-12-24",
+      "industryLabel": [
+        "E-commerce",
+        "이커머스"
+      ]
+    },
+    {
+      "id": "pp6",
+      "companyId": "sa-media",
+      "company": "SA Media",
+      "platform": "Reddit",
+      "date": "2026-07-07",
+      "dateBasis": "published",
+      "kind": "pain",
+      "origin": "public_post",
+      "title": "Luxury retailer keeps data in chat apps",
+      "titleI18n": [
+        "Luxury retailer keeps data in chat apps",
+        "럭셔리 매장, 단골 정보가 와츠앱·기억에"
+      ],
+      "summary": [
+        "Client history in WhatsApp and staff memory.",
+        "구매 이력, 와츠앱·시트·직원 기억에 흩어짐"
+      ],
+      "text": "Client history in WhatsApp and staff memory.",
+      "topic": "other",
+      "url": "https://www.reddit.com/r/smallbusiness/comments/1uq2mug/how_do_you_lot_keep_track_of_regular_customers/",
+      "listingUrl": "https://www.reddit.com/r/smallbusiness/comments/1uq2mug/how_do_you_lot_keep_track_of_regular_customers/",
+      "collectedAt": "2026-12-24",
+      "industryLabel": [
+        "Luxury",
+        "럭셔리"
+      ]
+    }
+  ],
+  "ratings": [],
+  "feedback": [],
+  "checkedAt": "2026-12-24",
+  "officialSources": [],
+  "competitorReviews": [],
+  "competitorRatings": [],
+  "competitorCoverage": {
+    "method": "Public posts, reviews and project requirements; not representative of all customers.",
+    "checkedAt": "2026-12-24",
+    "pages": [],
+    "counts": {}
+  },
+  "brandLogos": {},
+  "names": {
+    "sa-media": "SA Media"
+  },
+  "profiles": {
+    "sa-media": {
+      "model": [
+        "Automation services",
+        "자동화 서비스"
+      ],
+      "price": [
+        "See website",
+        "웹사이트 참조"
+      ],
+      "priceUrl": "https://www.samedia.io",
+      "difference": [
+        "",
+        ""
+      ]
+    }
+  },
+  "ownId": "sa-media"
+}

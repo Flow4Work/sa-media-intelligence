@@ -1,0 +1,2101 @@
+{
+  "briefing": {},
+  "proposals": [
+    {
+      "id": "scoped-packages",
+      "topic": {
+        "en": "Pricing & packages",
+        "ko": "가격·패키지"
+      },
+      "title": {
+        "en": "Fixed price before the call",
+        "ko": "상담 전 고정가격 공개"
+      },
+      "problem": {
+        "en": "Buyers can't see a price until a discovery call, so they start with rivals that publish fixed prices.",
+        "ko": "상담을 받기 전에는 가격을 볼 수 없어, 고정가를 공개한 경쟁사와 먼저 비교하게 됩니다."
+      },
+      "feature": {
+        "en": "Five fixed-price workflow packages that show scope, delivery window and price online.",
+        "ko": "범위·납품 기간·가격을 한 페이지에 보여주는 고정가 워크플로 패키지 다섯 가지를 판매합니다."
+      },
+      "how": [
+        {
+          "en": "Pick an outcome: channel sync, store-to-accounting, lead routing or reports.",
+          "ko": "채널 동기화, 스토어→회계, 리드 라우팅, 리포트 중 하나를 고릅니다."
+        },
+        {
+          "en": "Each package shows the fixed price, what is included and when it ships.",
+          "ko": "패키지마다 고정 가격, 포함 범위, 납품 기간을 보여줍니다."
+        },
+        {
+          "en": "Book the build or a free 20-minute scope check; the price does not change.",
+          "ko": "구축을 예약하거나 무료 20분 범위 점검을 먼저 받습니다. 가격은 같습니다."
+        }
+      ],
+      "flow": {
+        "en": "Package page → Fixed price → Scope check → Build",
+        "ko": "패키지 페이지 → 고정가 → 범위 점검 → 구축"
+      },
+      "success": {
+        "en": "Paid builds from packages",
+        "ko": "패키지에서 계약 전환"
+      },
+      "validation": {
+        "en": "Package A/B · 4 weeks",
+        "ko": "패키지 A/B · 4주"
+      },
+      "planTask": {
+        "id": "pm-scoped-packages",
+        "en": "Launch five fixed-price packages",
+        "ko": "고정가 패키지 5종 출시",
+        "kind": "building",
+        "phase": 0,
+        "start": 8,
+        "end": 22,
+        "stepsEn": [
+          "Write scope, price and delivery window for five packages.",
+          "Publish package pages with a booking button."
+        ],
+        "stepsKo": [
+          "패키지 5종의 범위·가격·납품 기간을 정리합니다.",
+          "예약 버튼이 있는 패키지 페이지를 공개합니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "Make stores your card and turns on auto-renewal by default, then refused a refund for the unwanted renewal.",
+            "ko": "Make가 카드를 저장하고 자동 갱신을 기본으로 켜 둔 뒤, 원치 않은 갱신은 환불해 주지 않았다는 후기."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/review/make.com",
+          "domain": "make.com",
+          "logo": "/brands/pm/logo-make-com.png"
+        },
+        {
+          "quote": {
+            "en": "Zapier kept charging $167 a month for five months after a cancellation request and refused a refund.",
+            "ko": "취소를 요청했는데도 Zapier가 5개월 동안 매달 167달러를 계속 청구하고 환불을 거부했다는 후기."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/review/zapier.com",
+          "domain": "zapier.com",
+          "logo": "/brands/pm/logo-zapier-com.png"
+        },
+        {
+          "quote": {
+            "en": "Picked the $19 monthly option but was charged $500+ for a three-year plan without clear notice.",
+            "ko": "월 19달러 옵션을 골랐는데 안내 없이 3년 플랜으로 500달러 이상이 청구됐다는 후기."
+          },
+          "source": "Trustpilot · 2/5",
+          "url": "https://www.trustpilot.com/review/www.pabbly.com",
+          "domain": "pabbly.com",
+          "logo": "/brands/pm/logo-pabbly-com.png"
+        },
+        {
+          "quote": {
+            "en": "IFTTT switched to a credit system that cut their unlimited Pro plan to about two applet runs a day.",
+            "ko": "IFTTT가 크레딧 제도로 바꾸면서 무제한 Pro 요금제가 하루 두 번 실행으로 줄었다는 후기."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/review/ifttt.com",
+          "domain": "ifttt.com",
+          "logo": "/brands/pm/logo-ifttt-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Fixed price before the call",
+          "ko": "상담 전 고정가 공개"
+        },
+        "problem": {
+          "en": "Buyers can't see a price until a discovery call.",
+          "ko": "상담 전에는 가격을 알 수 없습니다."
+        },
+        "opportunity": {
+          "en": "Publish fixed-price packages for the top workflows.",
+          "ko": "자주 찾는 워크플로를 고정가 패키지로 공개합니다."
+        },
+        "detail": {
+          "en": "Competitors publish fixed prices while SA Media only takes calls. With fixed-price packages, they can compare cost before they book.",
+          "ko": "경쟁사는 워크플로별 고정가를 공개하지만 SA Media는 상담 전에는 가격을 알 수 없습니다. 이에 따라, 범위·가격을 한 페이지에 담은 해결책을 통해 상담 없이 비교·예약할 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-credit-card.png",
+      "competitors": [
+        {
+          "name": "XRAY.Tech",
+          "domain": "xray.tech",
+          "logo": ""
+        },
+        {
+          "name": "2V Automation",
+          "domain": "2vautomation.ai",
+          "logo": ""
+        },
+        {
+          "name": "AutomateNexus",
+          "domain": "automatenexus.com",
+          "logo": ""
+        },
+        {
+          "name": "CloudMotiv",
+          "domain": "cloudmotiv.ai",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Price and scope shown upfront",
+            "ko": "가격·범위 먼저 공개"
+          },
+          "sub": {
+            "en": "what the buyer sees",
+            "ko": "구매자가 보는 것"
+          },
+          "activity": {
+            "en": "Each package lists the workflow, price, scope and delivery window so buyers can book without a call.",
+            "ko": "패키지마다 워크플로, 고정 가격, 포함 범위, 납품 기간을 적어 상담 없이 예약하게 합니다."
+          }
+        },
+        "children": [
+          {
+            "id": "package-page",
+            "name": {
+              "en": "Package page",
+              "ko": "패키지 페이지"
+            },
+            "activity": {
+              "en": "Shows scope, fixed price and delivery window.",
+              "ko": "범위·고정가·납품 기간을 보여줍니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "scope-check",
+            "name": {
+              "en": "Free scope check",
+              "ko": "무료 범위 점검"
+            },
+            "activity": {
+              "en": "A 20-minute call confirms fit; the price stays the same.",
+              "ko": "20분 통화로 적합 여부만 확인하고 가격은 그대로 둡니다."
+            },
+            "icon": "send"
+          },
+          {
+            "id": "build-start",
+            "name": {
+              "en": "Build starts",
+              "ko": "구축 시작"
+            },
+            "activity": {
+              "en": "Kick-off inside the stated delivery window.",
+              "ko": "안내한 납품 기간 안에 구축을 시작합니다."
+            },
+            "icon": "play"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Five package pages with scope, price and delivery window.",
+              "ko": "고정가·범위·납품 기간이 적힌 패키지 페이지 5개."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "5 packages · booking button",
+              "ko": "패키지 5종 · 예약 버튼"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Fixed-price package pages",
+              "ko": "고정가 패키지 페이지"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Fixed price and scope per package",
+                  "ko": "패키지별 고정가·범위"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Delivery window on each page",
+                  "ko": "납품 기간 표시"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Book button and scope check form",
+                  "ko": "예약 버튼·범위 점검 신청"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · online payment deposit",
+                  "ko": "나중 · 온라인 예약금 결제"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "How many package visitors become paid builds?",
+              "ko": "패키지 방문자가 유료 구축까지 가는 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Package → paid build",
+              "ko": "패키지 → 유료 구축"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Package → build rate",
+              "ko": "패키지 → 계약 전환율"
+            },
+            "cardDesc": {
+              "en": "Visitors who book a paid build.",
+              "ko": "방문자 중 유료 구축을 예약한 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Visitors who book a paid build",
+                  "ko": "유료 구축을 예약한 방문 비율"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with discovery-call leads",
+                  "ko": "디스커버리 콜 리드와 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · price changes after booking",
+                  "ko": "가드레일 · 예약 후 가격 변경"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "A/B on package pages for four weeks.",
+              "ko": "패키지 페이지에서 4주 동안 A/B로 확인합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Package A/B · 4 weeks",
+              "ko": "패키지 A/B · 4주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Package page A/B",
+              "ko": "패키지 페이지 A/B"
+            },
+            "cardDesc": {
+              "en": "Four weeks, half of new visitors.",
+              "ko": "4주, 새 방문자의 절반."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Publish five package pages",
+                  "ko": "패키지 페이지 5개 공개"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Track views, forms and bookings",
+                  "ko": "조회·신청·예약 기록"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if booked builds beat calls",
+                  "ko": "예약 구축이 콜 리드를 넘으면 확대"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Packages may undercut custom work.",
+              "ko": "패키지가 맞춤 계약을 잠식할 수 있음."
+            },
+            "fix": {
+              "en": "Cap each package at one workflow.",
+              "ko": "패키지당 워크플로 1개로 한정합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Prices go stale with tool costs.",
+              "ko": "툴 비용이 바뀌면 가격이 낡을 수 있음."
+            },
+            "fix": {
+              "en": "Review prices every quarter.",
+              "ko": "분기마다 가격을 점검합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "A buyer picks a workflow package, sees the fixed price and delivery window, confirms fit in a short scope check, and books the build without waiting for a sales call.",
+          "ko": "구매자가 워크플로 패키지를 골라 고정가와 납품 기간을 확인하고, 짧은 범위 점검 뒤 상담을 기다리지 않고 구축을 예약합니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Pick a workflow package",
+              "ko": "워크플로 패키지 선택"
+            },
+            "description": {
+              "en": "The packages page lists five outcomes — channel sync, store-to-accounting, CRM clean-up, lead routing and a report pack — each with its fixed price.",
+              "ko": "패키지 페이지에 채널 동기화, 스토어→회계, CRM 정리, 리드 라우팅, 리포트 다섯 가지 결과와 고정가를 나열합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Price, scope and delivery window",
+              "ko": "가격·범위·납품 기간 확인"
+            },
+            "description": {
+              "en": "Each package page shows what is included, what the client must provide and when the build ships.",
+              "ko": "패키지 페이지마다 포함 범위, 고객이 준비할 것, 납품 시점을 보여줍니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Scope check, then book the build",
+              "ko": "범위 점검 후 구축 예약"
+            },
+            "description": {
+              "en": "A free 20-minute check confirms the package fits; the fixed price does not change and the build is booked on the spot.",
+              "ko": "무료 20분 점검으로 적합 여부를 확인하고, 고정가는 그대로이며 그 자리에서 구축을 예약합니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "pkg",
+            "type": "page",
+            "label": {
+              "en": "Packages page",
+              "ko": "패키지 페이지"
+            },
+            "note": {
+              "en": "Fixed prices",
+              "ko": "고정가 표시"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q_fit",
+            "type": "logic",
+            "label": {
+              "en": "Fits a package?",
+              "ko": "패키지에 맞나?"
+            },
+            "note": {
+              "en": "From the answers",
+              "ko": "답변으로 판단"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "booked",
+            "type": "page",
+            "label": {
+              "en": "Build booked",
+              "ko": "구축 예약"
+            },
+            "note": {
+              "en": "Price locked",
+              "ko": "가격 확정"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "brief",
+            "type": "automation",
+            "label": {
+              "en": "Send scope brief",
+              "ko": "범위 브리프 발송"
+            },
+            "note": {
+              "en": "auto email",
+              "ko": "자동 메일"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "quote",
+            "type": "page",
+            "label": {
+              "en": "Fixed quote",
+              "ko": "고정 견적"
+            },
+            "note": {
+              "en": "Same price",
+              "ko": "같은 가격"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "action",
+            "label": {
+              "en": "Book scope check",
+              "ko": "범위 점검 예약"
+            },
+            "note": {
+              "en": "20-minute call",
+              "ko": "20분 통화"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "q_custom",
+            "type": "logic",
+            "label": {
+              "en": "Custom needed?",
+              "ko": "맞춤이 필요한가?"
+            },
+            "note": {
+              "en": "Check the scope",
+              "ko": "범위 확인"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "custom",
+            "type": "page",
+            "label": {
+              "en": "Discovery call",
+              "ko": "디스커버리 콜"
+            },
+            "note": {
+              "en": "For custom builds",
+              "ko": "맞춤 구축 상담"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "pkg",
+            "to": "q_fit"
+          },
+          {
+            "from": "q_fit",
+            "to": "booked",
+            "mark": "yes"
+          },
+          {
+            "from": "q_fit",
+            "to": "quote",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "quote",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "q_custom"
+          },
+          {
+            "from": "q_custom",
+            "to": "booked",
+            "mark": "yes"
+          },
+          {
+            "from": "q_custom",
+            "to": "custom",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "check",
+            "to": "brief",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Paid builds from packages",
+            "ko": "패키지 계약 전환"
+          },
+          "activity": {
+            "en": "See which packages turn into paid builds.",
+            "ko": "어떤 패키지가 유료 계약으로 이어지는지 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Package views",
+              "ko": "패키지 조회"
+            },
+            "activity": {
+              "en": "Record views and button clicks on each package page.",
+              "ko": "패키지별 조회와 버튼 클릭을 기록합니다."
+            },
+            "integration": "googleanalytics"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "A/B test",
+              "ko": "A/B 비교"
+            },
+            "activity": {
+              "en": "Show packages to half of new visitors for 4 weeks.",
+              "ko": "4주 동안 새 방문자의 절반에게만 패키지를 보여 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Weekly package report",
+              "ko": "주간 패키지 리포트"
+            },
+            "activity": {
+              "en": "Post views and bookings to Slack every Monday.",
+              "ko": "매주 월요일 조회와 예약 현황을 Slack으로 보냅니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-gmail",
+            "name": {
+              "en": "Scope request email",
+              "ko": "범위 점검 요청 메일"
+            },
+            "activity": {
+              "en": "Email the builder the details of each scope check.",
+              "ko": "범위 점검 신청 내용을 담당자에게 메일로 보냅니다."
+            },
+            "integration": "gmail"
+          }
+        ]
+      }
+    },
+    {
+      "id": "workflow-monitor",
+      "topic": {
+        "en": "Reliability",
+        "ko": "안정성·모니터링"
+      },
+      "title": {
+        "en": "Agent watches every live workflow",
+        "ko": "운영 워크플로를 Agent가 감시"
+      },
+      "problem": {
+        "en": "Automations stop without warning and nobody notices until work piles up or a booking is double-booked.",
+        "ko": "운영 중인 자동화가 경고 없이 멈추는데, 일이 쌓이거나 예약이 겹칠 때까지 아무도 모릅니다."
+      },
+      "feature": {
+        "en": "A daily agent check of every live workflow: failed runs are retried and one alert goes out.",
+        "ko": "매일 운영 워크플로를 점검하는 Agent가 실패한 실행을 재시도하고 한 번 알립니다."
+      },
+      "how": [
+        {
+          "en": "Every client workflow gets a daily health check from a monitoring agent.",
+          "ko": "모든 고객 워크플로를 모니터링 Agent가 매일 점검합니다."
+        },
+        {
+          "en": "A failed run is retried; a second failure sends one alert with the cause.",
+          "ko": "실패한 실행은 다시 시도하고, 또 실패하면 원인과 함께 알림을 보냅니다."
+        },
+        {
+          "en": "The client gets a one-page weekly health report.",
+          "ko": "고객에게는 주간 상태 리포트 한 장을 보냅니다."
+        }
+      ],
+      "flow": {
+        "en": "Daily check → Failure found → Retry → Alert",
+        "ko": "매일 점검 → 실패 감지 → 재시도 → 알림"
+      },
+      "success": {
+        "en": "Failure-free workflows",
+        "ko": "무중단 워크플로 비율"
+      },
+      "validation": {
+        "en": "Pilot · 10 clients · 6 weeks",
+        "ko": "고객 10곳 파일럿 · 6주"
+      },
+      "planTask": {
+        "id": "pm-workflow-monitor",
+        "en": "Launch the workflow monitoring agent",
+        "ko": "워크플로 모니터링 Agent 출시",
+        "kind": "monitoring",
+        "phase": 2,
+        "start": 30,
+        "end": 48,
+        "stepsEn": [
+          "Add a daily health check to every live workflow.",
+          "Send one alert with the cause and a one-page weekly report."
+        ],
+        "stepsKo": [
+          "모든 운영 워크플로에 매일 상태 점검을 붙입니다.",
+          "원인을 적은 알림 한 번과 주간 리포트 한 장을 보냅니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "Lost their n8n Cloud workspace; support could not restore it even after proof of ownership.",
+            "ko": "n8n 클라우드 워크스페이스를 잃었는데, 소유 증명을 보여도 지원팀이 복구하지 못했다는 후기."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/review/n8n.io",
+          "domain": "n8n.io",
+          "logo": "/brands/pm/logo-n8n-io.png"
+        },
+        {
+          "quote": {
+            "en": "Zapier disabled active Zaps and then could not reactivate them, breaking live campaigns.",
+            "ko": "활성 Zap이 꺼졌는데 다시 켜지지 않아 진행 중인 캠페인이 망가졌다는 후기."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/review/zapier.com",
+          "domain": "zapier.com",
+          "logo": "/brands/pm/logo-zapier-com.png"
+        },
+        {
+          "quote": {
+            "en": "Make is buggy and slow, and its Maia AI assistant did not help.",
+            "ko": "Make가 버그투성이고 느리며, Maia AI 도우미도 도움이 되지 않았다는 후기."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/review/make.com",
+          "domain": "make.com",
+          "logo": "/brands/pm/logo-make-com.png"
+        },
+        {
+          "quote": {
+            "en": "Sync just fails randomly with no warning. Someone manually checks all channels twice daily now, which is insane.",
+            "ko": "동기화가 경고 없이 무작위로 실패해, 이제 직원이 하루 두 번 모든 채널을 직접 확인한다는 글."
+          },
+          "source": "Reddit · r/askhotels",
+          "url": "https://www.reddit.com/r/askhotels/comments/1qxemjr/channel_manager_double_bookings_happen_weekly_is/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Agent watches live workflows",
+          "ko": "워크플로 Agent 감시"
+        },
+        "problem": {
+          "en": "Live automations fail silently and nobody notices.",
+          "ko": "자동화가 조용히 멈춰도 아무도 모릅니다."
+        },
+        "opportunity": {
+          "en": "Daily agent check with retry and one alert.",
+          "ko": "매일 점검해 재시도하고 한 번만 알립니다."
+        },
+        "detail": {
+          "en": "On Reddit, hotel staff said sync fails without warning and they check every channel by hand. With a daily agent check, they can catch failures before guests do.",
+          "ko": "레딧에서 호텔 직원이 동기화가 경고 없이 실패해 채널을 손으로 확인한다고 올렸습니다. 이에 따라, Agent가 매일 점검·재시도하는 해결책을 통해 장애를 고객보다 먼저 잡을 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-shield.svg",
+      "competitors": [
+        {
+          "name": "Automaly",
+          "domain": "automaly.io",
+          "logo": ""
+        },
+        {
+          "name": "CloudMotiv",
+          "domain": "cloudmotiv.ai",
+          "logo": ""
+        },
+        {
+          "name": "AutomateNexus",
+          "domain": "automatenexus.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Fix failures before they hurt",
+            "ko": "고객이 알기 전에 장애 해결"
+          },
+          "sub": {
+            "en": "workflow health",
+            "ko": "워크플로 상태"
+          },
+          "activity": {
+            "en": "A monitoring agent checks each live workflow daily, retries failed runs and alerts the owner with the cause.",
+            "ko": "Agent가 운영 워크플로를 매일 점검해 실패를 재시도하고, 원인과 함께 담당자에게 알립니다."
+          }
+        },
+        "children": [
+          {
+            "id": "daily-check",
+            "name": {
+              "en": "Daily health check",
+              "ko": "매일 상태 점검"
+            },
+            "activity": {
+              "en": "Checks each workflow ran and moved the expected data.",
+              "ko": "워크플로가 실행돼 데이터를 옮겼는지 확인합니다."
+            },
+            "icon": "agent"
+          },
+          {
+            "id": "retry",
+            "name": {
+              "en": "Retry or alert",
+              "ko": "재시도 또는 알림"
+            },
+            "activity": {
+              "en": "Retries one failed run, then alerts the owner with the cause.",
+              "ko": "실패한 실행을 한 번 재시도하고, 안 되면 원인과 함께 알립니다."
+            },
+            "icon": "retry"
+          },
+          {
+            "id": "report",
+            "name": {
+              "en": "Weekly health report",
+              "ko": "주간 상태 리포트"
+            },
+            "activity": {
+              "en": "One page per client: runs, failures, time saved.",
+              "ko": "고객별 한 장: 실행·실패·절감 시간."
+            },
+            "icon": "file"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Daily check, one retry, alert with cause, weekly report.",
+              "ko": "매일 점검, 1회 재시도, 원인 알림, 주간 리포트 한 장."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Check · retry · report",
+              "ko": "점검 · 재시도 · 주간 리포트"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Monitoring agent v1",
+              "ko": "모니터링 Agent"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Daily check on every live workflow",
+                  "ko": "운영 워크플로 매일 점검"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "One retry, then alert with the cause",
+                  "ko": "1회 재시도 후 원인 알림"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Weekly one-page health report",
+                  "ko": "주간 상태 리포트 한 장"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · automatic rollback",
+                  "ko": "나중 · 자동 되돌리기"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of live workflows running without failure.",
+              "ko": "운영 워크플로가 실패 없이 돌아가는 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Failure-free workflows",
+              "ko": "무중단 워크플로"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Failure-free share",
+              "ko": "무중단 비율"
+            },
+            "cardDesc": {
+              "en": "Workflows with no failure in the month.",
+              "ko": "한 달 동안 실패 없이 돈 워크플로 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Workflows with no failure this month",
+                  "ko": "이번 달 실패 없이 돈 워크플로"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with the month before launch",
+                  "ko": "출시 전달과 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · false alerts per week",
+                  "ko": "가드레일 · 주당 잘못된 알림"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Pilot with ten clients for six weeks.",
+              "ko": "고객 10곳에서 6주 동안 파일럿으로 확인합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Pilot · 10 clients · 6 weeks",
+              "ko": "고객 10곳 파일럿 · 6주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Ten-client pilot",
+              "ko": "고객 10곳 파일럿"
+            },
+            "cardDesc": {
+              "en": "Six weeks, half monitored first.",
+              "ko": "6주, 절반만 먼저 모니터링."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Turn on monitoring for 10 clients",
+                  "ko": "고객 10곳에 모니터링 적용"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Log every failure and retry",
+                  "ko": "실패·재시도 모두 기록"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if failures are caught first",
+                  "ko": "고객보다 먼저 장애를 잡으면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Too many alerts get ignored.",
+              "ko": "알림이 잦아 무시될 수 있음."
+            },
+            "fix": {
+              "en": "One alert per failure, with the cause.",
+              "ko": "실패당 원인을 적은 알림 하나만."
+            }
+          },
+          {
+            "risk": {
+              "en": "Retries duplicate a record.",
+              "ko": "재시도가 기록을 중복 생성할 수 있음."
+            },
+            "fix": {
+              "en": "Check the record before each retry.",
+              "ko": "재시도 전에 기록 존재를 확인합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "A monitoring agent checks every live workflow each day, retries a failed run once, and alerts the owner with the cause when it still fails.",
+          "ko": "모니터링 Agent가 운영 워크플로를 매일 점검하고, 실패한 실행을 한 번 재시도한 뒤 그래도 실패하면 원인과 함께 알립니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Daily check of live workflows",
+              "ko": "운영 워크플로 매일 점검"
+            },
+            "description": {
+              "en": "Each day the agent confirms every workflow ran and moved the expected records between systems.",
+              "ko": "매일 Agent가 모든 워크플로가 실행돼 시스템 사이에서 정상적으로 데이터를 옮겼는지 확인합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Retry once, then alert with cause",
+              "ko": "한 번 재시도 후 원인 알림"
+            },
+            "description": {
+              "en": "A failed run is retried once. If it fails again, the owner gets one alert naming the step and the cause.",
+              "ko": "실패한 실행은 한 번 재시도합니다. 또 실패하면 어느 단계가 왜 멈췄는지 적어 담당자에게 알립니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Weekly one-page health report",
+              "ko": "주간 상태 리포트 한 장"
+            },
+            "description": {
+              "en": "Clients see runs, failures and hours saved for the week on one page.",
+              "ko": "고객은 그 주의 실행·실패·절감 시간을 한 장으로 받습니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "wf",
+            "type": "page",
+            "label": {
+              "en": "Live workflow",
+              "ko": "운영 워크플로"
+            },
+            "note": {
+              "en": "e.g. channel sync",
+              "ko": "예: 채널 동기화"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q_ok",
+            "type": "logic",
+            "label": {
+              "en": "Ran as expected?",
+              "ko": "정상 실행됐나?"
+            },
+            "note": {
+              "en": "Daily check",
+              "ko": "매일 점검"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "healthy",
+            "type": "page",
+            "label": {
+              "en": "Marked healthy",
+              "ko": "정상 기록"
+            },
+            "note": {
+              "en": "Logged for report",
+              "ko": "리포트에 기록"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "automation",
+            "label": {
+              "en": "Daily health check",
+              "ko": "매일 상태 점검"
+            },
+            "note": {
+              "en": "agent · 07:00",
+              "ko": "매일 07:00"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "retry",
+            "type": "page",
+            "label": {
+              "en": "Retry the failed run",
+              "ko": "실패 실행 재시도"
+            },
+            "note": {
+              "en": "Once, same step",
+              "ko": "같은 단계 1회"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "alert",
+            "type": "action",
+            "label": {
+              "en": "Alert with cause",
+              "ko": "원인 알림 발송"
+            },
+            "note": {
+              "en": "Slack + email",
+              "ko": "Slack + 메일"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "q_again",
+            "type": "logic",
+            "label": {
+              "en": "Still failing?",
+              "ko": "아직 실패인가?"
+            },
+            "note": {
+              "en": "Check the retry",
+              "ko": "재시도 결과 확인"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "escalate",
+            "type": "page",
+            "label": {
+              "en": "Escalate to owner",
+              "ko": "담당자 에스컬레이션"
+            },
+            "note": {
+              "en": "Manual fallback",
+              "ko": "수동 대체 안내"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "wf",
+            "to": "q_ok"
+          },
+          {
+            "from": "q_ok",
+            "to": "healthy",
+            "mark": "yes"
+          },
+          {
+            "from": "q_ok",
+            "to": "retry",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "retry",
+            "to": "alert"
+          },
+          {
+            "from": "alert",
+            "to": "q_again"
+          },
+          {
+            "from": "q_again",
+            "to": "healthy",
+            "mark": "yes"
+          },
+          {
+            "from": "q_again",
+            "to": "escalate",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "alert",
+            "to": "check",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Workflows kept running",
+            "ko": "무중단 워크플로 비율"
+          },
+          "activity": {
+            "en": "Share of live workflows that run without a failure.",
+            "ko": "운영 워크플로 중 실패 없이 돌아간 비율을 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Run and failure log",
+              "ko": "실행·실패 기록"
+            },
+            "activity": {
+              "en": "Log every run, retry and alert.",
+              "ko": "모든 실행·재시도·알림을 기록합니다."
+            },
+            "integration": "grafana"
+          },
+          {
+            "id": "track-sentry",
+            "name": {
+              "en": "Errors to Sentry",
+              "ko": "Sentry 오류 수집"
+            },
+            "activity": {
+              "en": "Send unhandled workflow errors to Sentry.",
+              "ko": "처리되지 않은 워크플로 오류를 Sentry로 보냅니다."
+            },
+            "integration": "sentry"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Slack operations channel",
+              "ko": "Slack 운영 채널"
+            },
+            "activity": {
+              "en": "Post failures and daily health to Slack.",
+              "ko": "실패와 일일 상태를 Slack에 올립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "Pilot A/B",
+              "ko": "파일럿 비교"
+            },
+            "activity": {
+              "en": "Compare 10 monitored clients with 10 without.",
+              "ko": "모니터링 고객 10곳과 아닌 10곳을 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-calendar",
+            "name": {
+              "en": "Monthly review",
+              "ko": "월간 리뷰 일정"
+            },
+            "activity": {
+              "en": "Book the monthly reliability review.",
+              "ko": "월간 안정성 리뷰 일정을 잡습니다."
+            },
+            "integration": "calendar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "savings-report",
+      "topic": {
+        "en": "Client proof",
+        "ko": "고객 성과 증명"
+      },
+      "title": {
+        "en": "Show the hours saved every month",
+        "ko": "매달 절감 시간을 숫자로 보여주기"
+      },
+      "problem": {
+        "en": "Clients pay for automation but never see the hours it saved, so renewal comes down to a feeling.",
+        "ko": "자동화 비용은 내지만 절감 시간을 보지 못해, 갱신 여부가 막연한 느낌으로 결정됩니다."
+      },
+      "feature": {
+        "en": "A monthly one-page report per client: hours saved, cost replaced and which workflow did it.",
+        "ko": "고객별 월간 한 장 리포트: 절감 시간, 대체한 비용, 어떤 워크플로가 만들었는지."
+      },
+      "how": [
+        {
+          "en": "Every workflow logs the minutes it saves on each run.",
+          "ko": "모든 워크플로가 실행할 때마다 절감한 분을 기록합니다."
+        },
+        {
+          "en": "The agent turns the logs into a monthly one-page report.",
+          "ko": "Agent가 기록을 월간 한 장 리포트로 정리합니다."
+        },
+        {
+          "en": "The client checks the number, and it is added to the public case page.",
+          "ko": "고객이 숫자를 확인하고, 공개 사례 페이지에 더합니다."
+        }
+      ],
+      "flow": {
+        "en": "Workflow logs → Monthly report → Client check → Case page",
+        "ko": "워크플로 기록 → 월간 리포트 → 고객 확인 → 사례"
+      },
+      "success": {
+        "en": "Monthly reports opened",
+        "ko": "월간 리포트 확인율"
+      },
+      "validation": {
+        "en": "Report A/B · 8 weeks",
+        "ko": "리포트 A/B · 8주"
+      },
+      "planTask": {
+        "id": "pm-savings-report",
+        "en": "Ship the monthly hours-saved report",
+        "ko": "월간 절감 시간 리포트 출시",
+        "kind": "analytics",
+        "phase": 3,
+        "start": 50,
+        "end": 66,
+        "stepsEn": [
+          "Log the minutes each workflow saves on every run.",
+          "Send a one-page monthly report and ask the client to confirm it."
+        ],
+        "stepsKo": [
+          "워크플로가 실행마다 절감한 분을 기록합니다.",
+          "월간 한 장 리포트를 보내고 고객 확인을 받습니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "Every month I'm manually cross-referencing Shopify payouts against what hit the bank.",
+            "ko": "매달 Shopify 정산을 은행 입금과 직접 대조한다는 글."
+          },
+          "source": "Reddit · r/AskAccounting",
+          "url": "https://www.reddit.com/r/AskAccounting/comments/1vaab8h/any_bookkeeping_service_that_handles_shopify/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        },
+        {
+          "quote": {
+            "en": "Every one of those hand-offs is me being the integration between two products.",
+            "ko": "그 모든 인수인계를 내가 두 제품 사이의 연동 장치 역할로 하고 있다는 글."
+          },
+          "source": "Reddit · r/RealEstateTechnology",
+          "url": "https://www.reddit.com/r/RealEstateTechnology/comments/1w34s34/whats_the_biggest_tech_pain_point_for_you_in_2026/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        },
+        {
+          "quote": {
+            "en": "I need a Make.com automation that moves information automatically from a google sheet to my accounting software.",
+            "ko": "구글시트 정보를 회계 소프트웨어로 자동 전달하는 Make.com 자동화가 필요하다는 의뢰."
+          },
+          "source": "Freelancer · E-commerce",
+          "url": "https://www.freelancer.com/projects/Make-com/Automate-Store-Accounting-Data-Flow",
+          "domain": "freelancer.com",
+          "logo": "/brands/pm/logo-freelancer-com.png"
+        },
+        {
+          "quote": {
+            "en": "Re-check availability just before confirming, to prevent double bookings.",
+            "ko": "이중 예약을 막기 위해 확정 직전에 가용성을 다시 확인해 달라는 의뢰."
+          },
+          "source": "Freelancer · Hospitality",
+          "url": "https://www.freelancer.com/projects/api-integration/Channex-API-Integration-for-Hotel",
+          "domain": "freelancer.com",
+          "logo": "/brands/pm/logo-freelancer-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Hours saved, shown monthly",
+          "ko": "매달 절감 시간을 숫자로"
+        },
+        "problem": {
+          "en": "Clients never see the hours automation saved.",
+          "ko": "자동화가 절감한 시간을 고객은 보지 못합니다."
+        },
+        "opportunity": {
+          "en": "A monthly one-page report with confirmed numbers.",
+          "ko": "확인된 숫자가 담긴 월간 한 장 리포트를 보냅니다."
+        },
+        "detail": {
+          "en": "On Reddit, a store owner said payouts are reconciled by hand each month. With a monthly savings report, they can see what automation took off their desk.",
+          "ko": "레딧에서 스토어 운영자가 매달 정산을 손으로 대조한다고 올렸습니다. 이에 따라, 절감 시간을 매달 숫자로 보여주는 해결책을 통해 자동화가 덜어낸 일을 확인할 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-checklist.svg",
+      "competitors": [
+        {
+          "name": "Symplytics",
+          "domain": "symplytics.com",
+          "logo": "/brands/comp-symplytics.png"
+        },
+        {
+          "name": "XenonDev",
+          "domain": "xenondev.com",
+          "logo": "/brands/comp-xenondev.png"
+        },
+        {
+          "name": "Makeitfuture",
+          "domain": "makeitfuture.com",
+          "logo": "/brands/comp-makeitfuture.png"
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Savings shown with numbers",
+            "ko": "숫자로 보여주는 절감 효과"
+          },
+          "sub": {
+            "en": "confirmed savings",
+            "ko": "고객이 확인한 절감"
+          },
+          "activity": {
+            "en": "Every run logs the minutes it saves; the agent turns them into a monthly report the client confirms.",
+            "ko": "모든 실행이 절감한 분을 기록하고, Agent가 고객이 확인할 월간 리포트로 정리합니다."
+          }
+        },
+        "children": [
+          {
+            "id": "log",
+            "name": {
+              "en": "Log minutes saved",
+              "ko": "절감 분 기록"
+            },
+            "activity": {
+              "en": "Each run writes the minutes it saved.",
+              "ko": "실행마다 절감한 분을 남깁니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "report",
+            "name": {
+              "en": "Monthly one-page report",
+              "ko": "월간 한 장 리포트"
+            },
+            "activity": {
+              "en": "Hours saved, cost replaced and the workflows behind them.",
+              "ko": "절감 시간, 대체 비용, 해당 워크플로를 정리합니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "confirm",
+            "name": {
+              "en": "Client confirms",
+              "ko": "고객 확인"
+            },
+            "activity": {
+              "en": "The client checks the number before it goes public.",
+              "ko": "공개 전에 고객이 숫자를 확인합니다."
+            },
+            "icon": "shield"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Minute logging per run and a one-page monthly report.",
+              "ko": "실행당 분 기록과 월간 한 장 리포트."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Minute log · monthly report",
+              "ko": "분 기록 · 월간 리포트"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Monthly savings report",
+              "ko": "월간 절감 리포트"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Minutes-saved log on each run",
+                  "ko": "실행별 절감 분 기록"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "One-page monthly report",
+                  "ko": "월간 한 장 리포트"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Client confirmation step",
+                  "ko": "고객 확인 단계"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · public case page",
+                  "ko": "나중 · 공개 사례 페이지"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "How many clients open and confirm the report?",
+              "ko": "리포트를 열어 확인한 고객은 몇 곳인가."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Reports opened",
+              "ko": "리포트 확인율"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Report open rate",
+              "ko": "리포트 확인율"
+            },
+            "cardDesc": {
+              "en": "Clients who open and confirm.",
+              "ko": "리포트를 열어 확인한 고객 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Clients who confirm the numbers",
+                  "ko": "숫자를 확인한 고객"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with clients who get no report",
+                  "ko": "리포트를 받지 않은 고객과 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · savings the client disputes",
+                  "ko": "가드레일 · 이의 제기된 절감치"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "A/B on the report for eight weeks.",
+              "ko": "리포트를 8주 동안 A/B로 확인합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Report A/B · 8 weeks",
+              "ko": "리포트 A/B · 8주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Report A/B",
+              "ko": "리포트 A/B"
+            },
+            "cardDesc": {
+              "en": "Eight weeks, summary-only for half.",
+              "ko": "8주, 절반은 요약만."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Send the report to 20 clients",
+                  "ko": "고객 20곳에 리포트 발송"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Track opens and confirmations",
+                  "ko": "열람·확인 기록"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if renewals or referrals rise",
+                  "ko": "갱신·추천이 늘면 확대"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Savings numbers get disputed.",
+              "ko": "절감 수치에 이의가 제기될 수 있음."
+            },
+            "fix": {
+              "en": "Show the before and after count.",
+              "ko": "전후 작업 건수를 함께 보여줍니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Logging minutes slows a workflow.",
+              "ko": "기록 때문에 워크플로가 느려질 수 있음."
+            },
+            "fix": {
+              "en": "Record a fixed time per task type.",
+              "ko": "작업 유형별 고정 시간으로 기록합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "Every workflow logs the minutes it saves, the agent turns the logs into a monthly one-page report, and the client confirms the number before it is shown publicly.",
+          "ko": "모든 워크플로가 절감한 분을 기록하면 Agent가 월간 한 장 리포트로 만들고, 공개 전에 고객이 숫자를 확인합니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Log the minutes each run saves",
+              "ko": "실행이 절감한 분 기록"
+            },
+            "description": {
+              "en": "Each workflow writes how many minutes it saved for that task, using a fixed estimate per task type.",
+              "ko": "워크플로가 그 작업에서 절감한 분을 작업 유형별 고정 추정치로 기록합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Logs become a monthly report",
+              "ko": "기록을 월간 리포트로 정리"
+            },
+            "description": {
+              "en": "The agent totals hours saved, cost replaced and names the workflows that produced them, one page per client.",
+              "ko": "Agent가 절감 시간과 대체 비용을 합산하고 어떤 워크플로가 만들었는지 적어 고객별 한 장으로 만듭니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Client confirms, then public",
+              "ko": "고객 확인 후 공개"
+            },
+            "description": {
+              "en": "The client checks the number with one tap. Confirmed numbers can be added to a public case page.",
+              "ko": "고객이 한 번 눌러 숫자를 확인합니다. 확인된 숫자는 공개 사례 페이지에 올릴 수 있습니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "wf",
+            "type": "page",
+            "label": {
+              "en": "Workflow run",
+              "ko": "워크플로 실행"
+            },
+            "note": {
+              "en": "Minutes logged",
+              "ko": "분 기록"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q_ok",
+            "type": "logic",
+            "label": {
+              "en": "Numbers accepted?",
+              "ko": "숫자 확인됐나?"
+            },
+            "note": {
+              "en": "Client check",
+              "ko": "고객 확인"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "case",
+            "type": "page",
+            "label": {
+              "en": "Case page updated",
+              "ko": "사례 페이지 반영"
+            },
+            "note": {
+              "en": "Confirmed only",
+              "ko": "확인된 숫자만"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "report",
+            "type": "automation",
+            "label": {
+              "en": "Monthly report builder",
+              "ko": "월간 리포트 생성"
+            },
+            "note": {
+              "en": "runs · 1st of month",
+              "ko": "실행 · 매월 1일"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "send",
+            "type": "page",
+            "label": {
+              "en": "Report sent",
+              "ko": "리포트 발송"
+            },
+            "note": {
+              "en": "Email · one page",
+              "ko": "메일 · 한 장"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "review",
+            "type": "action",
+            "label": {
+              "en": "Client reviews",
+              "ko": "고객 검토"
+            },
+            "note": {
+              "en": "One tap to confirm",
+              "ko": "한 번 눌러 확인"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "q_fix",
+            "type": "logic",
+            "label": {
+              "en": "Numbers disputed?",
+              "ko": "이의가 있나?"
+            },
+            "note": {
+              "en": "Client reply",
+              "ko": "고객 회신"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "edit",
+            "type": "page",
+            "label": {
+              "en": "Re-count before sending",
+              "ko": "재집계 후 재발송"
+            },
+            "note": {
+              "en": "Next month",
+              "ko": "다음 달"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "wf",
+            "to": "q_ok"
+          },
+          {
+            "from": "q_ok",
+            "to": "case",
+            "mark": "yes"
+          },
+          {
+            "from": "q_ok",
+            "to": "send",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "send",
+            "to": "review"
+          },
+          {
+            "from": "review",
+            "to": "q_fix"
+          },
+          {
+            "from": "q_fix",
+            "to": "case",
+            "mark": "yes"
+          },
+          {
+            "from": "q_fix",
+            "to": "edit",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "review",
+            "to": "report",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Monthly reports opened",
+            "ko": "월간 리포트 확인율"
+          },
+          "activity": {
+            "en": "Share of clients who open and confirm the report.",
+            "ko": "리포트를 열어 확인한 고객 비율을 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-analytics",
+            "name": {
+              "en": "Report views",
+              "ko": "리포트 조회"
+            },
+            "activity": {
+              "en": "Track opens and link clicks on each report.",
+              "ko": "리포트 열람과 링크 클릭을 기록합니다."
+            },
+            "integration": "googleanalytics"
+          },
+          {
+            "id": "track-gmail",
+            "name": {
+              "en": "Report email",
+              "ko": "리포트 메일"
+            },
+            "activity": {
+              "en": "Email each client its monthly report.",
+              "ko": "고객에게 월간 리포트를 메일로 보냅니다."
+            },
+            "integration": "gmail"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "Report A/B",
+              "ko": "리포트 비교"
+            },
+            "activity": {
+              "en": "Send a summary-only report to half the clients.",
+              "ko": "절반에게는 요약만 있는 리포트를 보내 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-calendar",
+            "name": {
+              "en": "Monthly review",
+              "ko": "월간 리뷰 일정"
+            },
+            "activity": {
+              "en": "Book a short review when a report is confirmed.",
+              "ko": "리포트 확인 뒤 짧은 리뷰 일정을 잡습니다."
+            },
+            "integration": "calendar"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Savings posted in Slack",
+              "ko": "Slack 절감 공유"
+            },
+            "activity": {
+              "en": "Post confirmed savings to the client channel.",
+              "ko": "확인된 절감 수치를 고객 채널에 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    }
+  ]
+}

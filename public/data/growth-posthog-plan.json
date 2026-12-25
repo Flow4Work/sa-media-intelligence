@@ -1,0 +1,79 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://www.samedia.io/careers/automation-engineer",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "workflow_run_failed",
+      "Any n8n or Make execution ends in error",
+      "server",
+      "workflow_id,node,error_code"
+    ],
+    [
+      "workflow_run_succeeded",
+      "An automated run completes without error",
+      "server",
+      "workflow_id,duration_ms,run_type"
+    ],
+    [
+      "retry_recovered",
+      "A failed node succeeds after an automatic retry",
+      "server",
+      "workflow_id,attempts"
+    ],
+    [
+      "lead_routed",
+      "New lead is assigned to an owner by the routing workflow",
+      "server",
+      "lead_source,owner,response_time_s"
+    ],
+    [
+      "llm_classification_scored",
+      "LLM classifies an inbound message or record",
+      "server",
+      "model,label,confidence"
+    ],
+    [
+      "llm_classification_overridden",
+      "A human corrects an LLM label in the review queue",
+      "client",
+      "label,corrected_to,reviewer"
+    ],
+    [
+      "client_onboarding_step_completed",
+      "A client clears one onboarding step in the automated flow",
+      "server",
+      "client_id,step,days_elapsed"
+    ],
+    [
+      "report_delivered",
+      "Scheduled report is generated and sent to a client list",
+      "server",
+      "report_id,recipient_count,source_count"
+    ],
+    [
+      "integration_sync_completed",
+      "A platform-to-platform sync finishes",
+      "server",
+      "integration,records_synced,duration_ms"
+    ],
+    [
+      "automation_health_review_logged",
+      "Weekly health review checkpoint is recorded",
+      "client",
+      "week,workflows_checked,open_incidents"
+    ],
+    [
+      "manual_hours_avoided_logged",
+      "Estimated manual hours saved for a workflow this week",
+      "client",
+      "workflow_id,hours_saved,team"
+    ],
+    [
+      "workflow_documented",
+      "A runbook or integration map is published or updated",
+      "client",
+      "workflow_id,doc_type,version"
+    ]
+  ]
+}

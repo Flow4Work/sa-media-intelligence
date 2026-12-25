@@ -1,0 +1,272 @@
+{
+ "items": [
+  {
+   "id": "wf-shopify-order-slack",
+   "name": "Send real-time notifications for new Shopify orders to Slack",
+   "nameKo": "Shopify 신규 주문 Slack 실시간 알림",
+   "platform": "n8n",
+   "industry": "E-commerce & retail",
+   "industryKo": "이커머스·리테일",
+   "systems": [
+    "Shopify",
+    "Slack"
+   ],
+   "useCase": "When a new order is placed in Shopify, a webhook sends the order details as a formatted Slack message with customer info, order number, total and an admin link, so the team gets instant sales visibility.",
+   "useCaseKo": "Shopify에 새 주문이 접수되면 웹훅이 고객 정보·주문 번호·합계·관리자 링크를 담은 Slack 메시지를 즉시 발송해 팀이 판매 현황을 바로 본다.",
+   "url": "https://n8n.io/workflows/6109-send-real-time-notifications-for-new-shopify-orders-to-slack/",
+   "platformLogo": "/brands/companies/n8n.ico"
+  },
+  {
+   "id": "wf-shopify-daily-gemini",
+   "name": "Summarize daily Shopify orders with Gemini, Google Sheets, Gmail and Slack",
+   "nameKo": "Shopify 일일 주문을 Gemini로 요약해 시트·Gmail·Slack 전송",
+   "platform": "n8n",
+   "industry": "E-commerce & retail",
+   "industryKo": "이커머스·리테일",
+   "systems": [
+    "Shopify",
+    "Google Sheets",
+    "Gmail",
+    "Slack",
+    "Google Gemini"
+   ],
+   "useCase": "Every night the workflow pulls the day's Shopify orders, calculates revenue and fulfillment metrics, has Gemini write a daily summary, then logs it to Google Sheets and delivers it via Slack and Gmail.",
+   "useCaseKo": "매일 밤 당일 Shopify 주문을 가져와 매출·이행 지표를 계산하고, Gemini가 일일 요약을 작성해 시트에 기록한 뒤 Slack·Gmail로 전달한다.",
+   "url": "https://n8n.io/workflows/15693-summarize-daily-shopify-orders-with-gemini-google-sheets-gmail-and-slack",
+   "platformLogo": "/brands/companies/n8n.ico"
+  },
+  {
+   "id": "wf-shopify-weekly-inventory",
+   "name": "Run weekly inventories on Shopify sales",
+   "nameKo": "Shopify 판매 주간 재고 집계",
+   "platform": "n8n",
+   "industry": "E-commerce & retail",
+   "industryKo": "이커머스·리테일",
+   "systems": [
+    "Shopify",
+    "Google Sheets",
+    "Slack"
+   ],
+   "useCase": "Once a week the workflow fetches all Shopify orders, calculates their sales value into a Google Sheet, and posts a Slack notification with the result.",
+   "useCaseKo": "매주 Shopify 전체 주문을 가져와 판매 금액을 Google Sheet에 집계하고 결과를 Slack으로 알린다.",
+   "url": "https://n8n.io/workflows/1207-run-weekly-inventories-on-shopify-sales",
+   "platformLogo": "/brands/companies/n8n.ico"
+  },
+  {
+   "id": "wf-linkedin-content",
+   "name": "LinkedIn content creator system",
+   "nameKo": "LinkedIn 콘텐츠 제작 시스템",
+   "platform": "n8n",
+   "industry": "Marketing",
+   "industryKo": "마케팅",
+   "systems": [
+    "Google Sheets",
+    "Perplexity",
+    "OpenAI",
+    "Google Drive",
+    "LinkedIn"
+   ],
+   "useCase": "On a schedule the workflow researches trending topics with Perplexity, generates a branded LinkedIn post and image with AI, stores it in Google Sheets, and publishes it to LinkedIn twice a week.",
+   "useCaseKo": "주기적으로 Perplexity로 트렌드 주제를 조사하고 AI가 브랜드 톤의 LinkedIn 포스트와 이미지를 생성, 시트에 저장 후 주 2회 LinkedIn에 발행한다.",
+   "url": "https://n8n.io/workflows/6531-linkedin-content-creator-system",
+   "platformLogo": "/brands/companies/n8n.ico"
+  },
+  {
+   "id": "wf-social-buffer",
+   "name": "Generate and schedule social media posts with OpenAI, Google Sheets and Buffer",
+   "nameKo": "OpenAI·Google Sheets·Buffer로 소셜 포스트 생성·예약",
+   "platform": "n8n",
+   "industry": "Marketing",
+   "industryKo": "마케팅",
+   "systems": [
+    "Google Sheets",
+    "OpenAI",
+    "Buffer",
+    "Slack"
+   ],
+   "useCase": "Content ideas stored in a Google Sheet are turned into platform-optimized posts by OpenAI and scheduled to LinkedIn, X and Facebook via Buffer, with Slack alerts on failures.",
+   "useCaseKo": "시트에 모아둔 콘텐츠 아이디어를 OpenAI가 플랫폼별 포스트로 변환하고 Buffer로 LinkedIn·X·Facebook 예약 발행, 실패 시 Slack 알림.",
+   "url": "https://n8n.io/workflows/13265-generate-and-schedule-social-media-posts-with-openai-google-sheets-and-buffer",
+   "platformLogo": "/brands/companies/n8n.ico"
+  },
+  {
+   "id": "wf-apaleo-room",
+   "name": "Automatic room assignment prior to arrival in apaleo",
+   "nameKo": "apaleo 도착 전 객실 자동 배정",
+   "platform": "Make",
+   "industry": "Hospitality",
+   "industryKo": "호텔·숙박",
+   "systems": [
+    "apaleo",
+    "Tools"
+   ],
+   "useCase": "A set number of days before a guest's arrival, the workflow automatically assigns an available room unit to the confirmed reservation in the apaleo property-management system.",
+   "useCaseKo": "투숙객 도착 며칠 전에 apaleo PMS의 확정 예약에 배정 가능한 객실 유닛을 자동으로 할당한다.",
+   "url": "https://make.com/templates/10132-automation-automatic-room-assignment-prior-to-arrival",
+   "platformLogo": "/brands/companies/make.png"
+  },
+  {
+   "id": "wf-bamboohr-excel",
+   "name": "Add a BambooHR time off request to a Microsoft 365 Excel worksheet",
+   "nameKo": "BambooHR 휴가 신청을 Microsoft 365 Excel에 추가",
+   "platform": "Make",
+   "industry": "HR",
+   "industryKo": "인사",
+   "systems": [
+    "BambooHR",
+    "Microsoft 365 Excel"
+   ],
+   "useCase": "When a new time-off request is created in BambooHR, the workflow appends a row with the request details to a Microsoft 365 Excel worksheet.",
+   "useCaseKo": "BambooHR에 새 휴가 신청이 생성되면 요청 내역 행을 Microsoft 365 Excel 워크시트에 추가한다.",
+   "url": "https://make.com/templates/5130-add-a-bamboohr-time-off-request-to-a-microsoft-365-excel-worksheet",
+   "platformLogo": "/brands/companies/make.png"
+  },
+  {
+   "id": "wf-stripe-quickbooks",
+   "name": "Create a QuickBooks sales receipt from a Stripe charge",
+   "nameKo": "Stripe 결제로 QuickBooks 매출 전표 생성",
+   "platform": "Make",
+   "industry": "Finance",
+   "industryKo": "금융",
+   "systems": [
+    "Stripe",
+    "QuickBooks"
+   ],
+   "useCase": "When a new Stripe charge succeeds, the workflow creates a QuickBooks sales receipt, adding the customer first if it does not already exist, keeping the books in sync automatically.",
+   "useCaseKo": "Stripe 결제가 성공하면 QuickBooks 매출 전표를 생성하고, 없는 고객은 먼저 등록해 장부를 자동 동기화한다.",
+   "url": "https://make.com/templates/6344-create-a-quickbooks-sales-receipt-from-a-stripe-charge",
+   "platformLogo": "/brands/companies/make.png"
+  },
+  {
+   "id": "wf-email-onedrive",
+   "name": "Save attachments from new email to OneDrive",
+   "nameKo": "새 이메일 첨부파일을 OneDrive에 저장",
+   "platform": "Make",
+   "industry": "IT",
+   "industryKo": "IT",
+   "systems": [
+    "Email",
+    "OneDrive"
+   ],
+   "useCase": "When an email with an attachment arrives, the workflow saves each attachment to a specified OneDrive folder in its original format.",
+   "useCaseKo": "첨부파일이 있는 이메일이 오면 각 첨부파일을 원본 형식 그대로 지정 OneDrive 폴더에 저장한다.",
+   "url": "https://make.com/templates/4835-save-attachments-from-new-email-to-onedrive",
+   "platformLogo": "/brands/companies/make.png"
+  },
+  {
+   "id": "wf-zendesk-slack",
+   "name": "Send Slack notifications for new Zendesk tickets",
+   "nameKo": "Zendesk 신규 티켓 Slack 알림",
+   "platform": "Zapier",
+   "industry": "IT",
+   "industryKo": "IT",
+   "systems": [
+    "Zendesk",
+    "Slack"
+   ],
+   "useCase": "When a new ticket is opened in Zendesk, a message with the ticket information is posted to a chosen Slack channel so the help-desk team sees it without switching apps.",
+   "useCaseKo": "Zendesk에 새 티켓이 열리면 티켓 정보를 선택한 Slack 채널에 발송해 헬프데스크팀이 앱 전환 없이 확인한다.",
+   "url": "https://zapier.com/apps/slack/integrations/zendesk/2818/send-slack-notifications-for-new-zendesk-tickets",
+   "platformLogo": "/brands/companies/zapier.png"
+  },
+  {
+   "id": "wf-hubspot-deals-slack",
+   "name": "Send Slack messages for new HubSpot deals",
+   "nameKo": "HubSpot 신규 딜 Slack 알림",
+   "platform": "Zapier",
+   "industry": "Sales",
+   "industryKo": "영업",
+   "systems": [
+    "HubSpot",
+    "Slack"
+   ],
+   "useCase": "When a new deal is created in HubSpot, a Slack channel message instantly notifies the sales team about the new opportunity.",
+   "useCaseKo": "HubSpot에 새 딜이 생성되면 Slack 채널 메시지로 영업팀에 새 기회를 즉시 알린다.",
+   "url": "https://zapier.com/apps/hubspot/integrations/slack/255582995/send-slack-messages-for-new-hubspot-deals",
+   "platformLogo": "/brands/companies/zapier.png"
+  },
+  {
+   "id": "wf-salesforce-closed-slack",
+   "name": "Post Slack channel messages for new closed opportunities in Salesforce",
+   "nameKo": "Salesforce 종료 기회 Slack 채널 알림",
+   "platform": "Zapier",
+   "industry": "Sales",
+   "industryKo": "영업",
+   "systems": [
+    "Salesforce",
+    "Slack"
+   ],
+   "useCase": "When a Salesforce opportunity is marked closed, the workflow posts the deal details to a Slack channel so relevant teammates stay updated without manual status messages.",
+   "useCaseKo": "Salesforce 기회가 종료 처리되면 딜 내역을 Slack 채널에 발송해 수동 상태 보고 없이 팀이 공유한다.",
+   "url": "https://zapier.com/apps/salesforce/integrations/slack/63978/post-slack-channel-messages-for-new-closed-opportunities-in-salesforce",
+   "platformLogo": "/brands/companies/zapier.png"
+  },
+  {
+   "id": "wf-hubspot-contacts-slack",
+   "name": "Post Slack messages for new HubSpot contacts",
+   "nameKo": "HubSpot 신규 연락처 Slack 알림",
+   "platform": "Zapier",
+   "industry": "Marketing",
+   "industryKo": "마케팅",
+   "systems": [
+    "HubSpot",
+    "Slack"
+   ],
+   "useCase": "When a new contact is added to HubSpot, the workflow sends a Slack message so the team can respond to new leads right away.",
+   "useCaseKo": "HubSpot에 새 연락처가 추가되면 Slack 메시지를 보내 팀이 신규 리드에 바로 대응한다.",
+   "url": "https://zapier.com/apps/hubspot/integrations/slack/4665/post-slack-messages-for-new-hubspot-contacts",
+   "platformLogo": "/brands/companies/zapier.png"
+  },
+  {
+   "id": "wf-kajabi-kvcore",
+   "name": "Capture new real estate leads from Kajabi, add to Google Sheets, and create contacts in kvCORE",
+   "nameKo": "Kajabi 부동산 리드를 시트 기록·kvCORE 연락처 생성",
+   "platform": "Zapier",
+   "industry": "Real estate",
+   "industryKo": "부동산",
+   "systems": [
+    "Kajabi",
+    "Google Sheets",
+    "kvCORE"
+   ],
+   "useCase": "When a lead form is submitted in Kajabi, the workflow logs the lead to a Google Sheet and creates a contact in the kvCORE real-estate CRM for follow-up.",
+   "useCaseKo": "Kajabi 리드 폼이 제출되면 Google Sheet에 기록하고 kvCORE 부동산 CRM에 연락처를 생성해 후속 관리한다.",
+   "url": "https://zapier.com/templates/details/5896128f191abbc0332cd730df49f41a3f4aef55b56be692b09a890b4ccd3a39",
+   "platformLogo": "/brands/companies/zapier.png"
+  },
+  {
+   "id": "wf-o365-onedrive",
+   "name": "Save Office 365 email attachments to a specified OneDrive for Business folder",
+   "nameKo": "Office 365 이메일 첨부파일을 OneDrive for Business에 저장",
+   "platform": "Power Automate",
+   "industry": "IT",
+   "industryKo": "IT",
+   "systems": [
+    "Office 365 Outlook",
+    "OneDrive for Business"
+   ],
+   "useCase": "When an email arrives in Office 365 Outlook, the flow saves its attachments into a designated OneDrive for Business folder, with sender and subject conditions for sorting.",
+   "useCaseKo": "Office 365 Outlook에 이메일이 도착하면 발신자·제목 조건으로 분류해 지정 OneDrive for Business 폴더에 첨부파일을 저장한다.",
+   "url": "https://make.powerautomate.com/galleries/public/templates/177df3c050e611e78ced3beedb3cacd3",
+   "platformLogo": "/brands/companies/power-automate.png"
+  },
+  {
+   "id": "wf-forms-approval",
+   "name": "Start an approval when a response is submitted in Forms",
+   "nameKo": "Forms 응답 제출 시 승인 요청 시작",
+   "platform": "Power Automate",
+   "industry": "HR",
+   "industryKo": "인사",
+   "systems": [
+    "Microsoft Forms",
+    "Office 365 Users",
+    "Approvals",
+    "Microsoft Teams"
+   ],
+   "useCase": "When someone submits a Microsoft Forms response (e.g. a leave or access request), the flow looks up the approver via Office 365 Users and sends an approval request through Teams and email, returning the decision to the requester.",
+   "useCaseKo": "Microsoft Forms 응답(휴가·권한 신청 등)이 제출되면 Office 365 Users로 승인자를 찾아 Teams·이메일로 승인 요청을 보내고 결정을 신청자에게 반환한다.",
+   "url": "https://make.powerautomate.com/galleries/public/templates/107317dd6fac4d2db5276689560758ed",
+   "platformLogo": "/brands/companies/power-automate.png"
+  }
+ ]
+}

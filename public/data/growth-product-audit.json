@@ -1,0 +1,140 @@
+{
+  "checkedAt": "2026-12-23",
+  "source": "https://www.samedia.io",
+  "sourceRead": "2026-12-23T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 1000000000,
+  "perkOpens": 100,
+  "registeredUsers": 1000000000,
+  "livePerks": 50,
+  "monthlyVisitors": 0,
+  "monthlyOpens": 0,
+  "catalogueCount": 8,
+  "top": [],
+  "issues": [
+    {
+      "id": "enterprise-logos-unsupported",
+      "severity": "high",
+      "url": "https://www.samedia.io",
+      "title": "Homepage 'Enterprise Clients' logo wall (Nike, Apple, Tesla, Rolex, LVMH) is not backed by any case study or testimonial",
+      "titleKo": "홈페이지 'Enterprise Clients' 로고 월(나이키·애플·테슬라·롤렉스·LVMH)을 뒷받침하는 케이스 스터디나 후기가 없습니다",
+      "reproduce": "Open https://www.samedia.io and scroll to the CLIENTS block: the 'Enterprise Clients' strip lists Nike, Apple, Tesla, Spotify, Rolex, Gucci, LVMH, Louis Vuitton, Zara, Samsung, Netflix, Adidas, YSL, Airbnb, Emirates, Lamborghini. Then open https://www.samedia.io/case-studies (22 projects) and https://www.samedia.io/clients.",
+      "reproduceKo": "https://www.samedia.io 에서 CLIENTS 영역까지 스크롤하면 'Enterprise Clients' 줄에 나이키·애플·테슬라·스포티파이·롤렉스·구찌·LVMH·루이비통·자라·삼성·넷플릭스·아디다스·YSL·에어비앤비·에미레이츠·람보르기니가 나옵니다. 이어서 https://www.samedia.io/case-studies (22건)와 https://www.samedia.io/clients 를 엽니다.",
+      "observed": "Neither the 22 case studies nor the client testimonial page mentions Nike or Apple; every named client there is an SMB (James Li Realty, Meaghan Living Properties, Iron Key Capital, Progress Group, Squirrel Wallet, Waste Reduction Group, Aarav's Garage, Pulse...). The logos appear with no qualifier such as 'worked alongside' or 'featured in'.",
+      "observedKo": "케이스 스터디 22건과 고객 후기 페이지 어디에도 나이키나 애플이 나오지 않고, 실명 고객은 전부 중소기업(제임스 리 리얼티, 메건 리빙, 아이언키 캐피털, 프로그레스 그룹, 스쿼럴 월렛, 웨이스트 리덕션 그룹 등)입니다. 로고 옆에 '함께 작업' 같은 단서도 없습니다.",
+      "impact": "A B2B buyer comparing SA Media with a specialist automation agency reads the logo wall as borrowed credibility, which undercuts the 'transparency is non-negotiable' claim and makes the automation practice look like a marketing add-on.",
+      "impactKo": "전문 자동화 대행사와 SA Media를 비교하는 B2B 구매자는 이 로고 월을 빌린 신용으로 읽게 되고, '투명성은 타협 불가'라는 주장의 설득력이 떨어지며 자동화 조직이 마케팅 부가서비스처럼 보입니다.",
+      "recommendation": "Replace the logo wall with the 22 real case-study clients and their outcome lines (e.g. '100+ AI agents built for Progress Group'), or label the enterprise logos as media/press mentions with links.",
+      "recommendationKo": "로고 월을 실제 케이스 스터디 고객 22곳과 성과 문장(예: 프로그레스 그룹에 AI 에이전트 100+개 구축)으로 교체하거나, 대기업 로고는 언론·보도 노출로 라벨링하고 링크를 답니다.",
+      "screenshot": null
+    },
+    {
+      "id": "no-public-pricing",
+      "severity": "high",
+      "url": "https://www.samedia.io/services/ai-development-automation",
+      "title": "No published pricing anywhere, while every direct automation competitor publishes a starting price",
+      "titleKo": "가격을 어디에도 공개하지 않는데, 직접 경쟁 자동화 대행사는 모두 시작가를 공개합니다",
+      "reproduce": "Open any of the 17 /services/* pages. The only CTAs are 'Book a discovery call' and 'Start a project'; https://www.samedia.io/sitemap.xml (680 URLs) has no pricing page and the homepage HTML contains no price string.",
+      "reproduceKo": "/services/* 17개 페이지 중 아무거나 열면 CTA는 'Book a discovery call'과 'Start a project'뿐입니다. https://www.samedia.io/sitemap.xml (680개 URL)에도 가격 페이지가 없고 홈페이지 HTML에도 가격 표기가 없습니다.",
+      "observed": "The AI Development & Automation page quotes outcomes (35+ hours/week, $147K+/year eliminated) but no engagement size, floor price or package. Competitors in this session publish: XRAY $250/hr + $2,500 sprint + $15,000/mo, 2V Automation $2,000 discovery / $6,000–$24,000 per process, CloudMotiv from $1,500, AutomateNexus $500 pilot, Automaly £5,000 assessment / £10,000 build, flowmondo £370–£5,000 per process.",
+      "observedKo": "AI 개발·자동화 페이지는 성과(주당 35시간, 연 14.7만 달러 절감)만 제시하고 계약 규모·최소 금액·패키지가 없습니다. 이번 조사에서 경쟁사들은 XRAY 시간당 250달러·스프린트 2,500달러·월 15,000달러, 2V 오토메이션 디스커버리 2,000달러·프로세스당 6,000~24,000달러, 클라우드모티브(CloudMotiv) 1,500달러부터, 오토메이트넥서스 500달러 파일럿, 오토멀리(Automaly) 5,000파운드 진단·10,000파운드 구축, 플로몬도(flowmondo) 프로세스당 370~5,000파운드를 공개합니다.",
+      "impact": "Buyers who need a budget signal before booking a call bounce to price-publishing rivals; SA Media also cannot qualify leads, so sales calls get spent on prospects who cannot afford a custom build.",
+      "impactKo": "콜 전에 예산 신호를 원하는 구매자는 가격을 공개한 경쟁사로 이탈하고, SA Media는 리드를 검증하지 못해 영업 미팅이 커스텀 구축을 감당 못 하는 잠재고객에게 소모됩니다.",
+      "recommendation": "Publish at least a 'starting at' band per automation tier (e.g. Workflow Audit, Single Workflow Build, Automation Retainer) and keep custom pricing for multi-workflow programs.",
+      "recommendationKo": "자동화 티어별 최소 시작가(워크플로 감사, 단일 워크플로 구축, 자동화 리테일러)를 공개하고, 멀티 워크플로 프로그램만 커스텀 견적으로 남깁니다.",
+      "screenshot": null
+    },
+    {
+      "id": "footprint-inconsistent",
+      "severity": "medium",
+      "url": "https://www.samedia.io/why-sa-media",
+      "title": "City and continent footprint differs between pages (6 cities vs 'Toronto, New York and Dubai' vs '3 continents')",
+      "titleKo": "도시·대륙 규모가 페이지마다 다릅니다(6개 도시 vs '토론토·뉴욕·두바이' vs '3개 대륙')",
+      "reproduce": "Compare the FAQ answer on https://www.samedia.io/why-sa-media ('headquartered in Toronto with active operations in New York and Dubai... operating across three continents and three time zones') with the homepage header strip 'TORONTO / NEW YORK / DUBAI / SINGAPORE / MONACO / MIAMI' and the careers page line 'six cities worldwide'.",
+      "reproduceKo": "https://www.samedia.io/why-sa-media FAQ의 '토론토 본사, 뉴욕·두바이 운영… 3개 대륙·3개 시간대' 문장과 홈페이지 상단 'TORONTO / NEW YORK / DUBAI / SINGAPORE / MONACO / MIAMI', 채용 페이지의 '전 세계 6개 도시' 문구를 비교하면 서로 다릅니다.",
+      "observed": "The same site simultaneously claims 6 offices (4 continents worth of cities: North America, Europe, Middle East, Asia), 3 operating cities and '50+ Clients Across 3 continents'. The footer address lists only 200 Bay St, Toronto, ON M5J 2N8.",
+      "observedKo": "같은 사이트가 6개 도시(북미·유럽·중동·아시아), 3개 운영 도시, '3개 대륙 50+ 고객'을 동시에 주장합니다. 푸터 주소는 토론토 200 Bay St 한 곳뿐입니다.",
+      "impact": "Enterprise buyers and candidates vet the footprint; conflicting claims read as inflated scale and weaken the 'one team, one operating system' story.",
+      "impactKo": "기업 구매자와 지원자는 실제 거점을 확인해 보는데, 상충되는 주장은 규모를 부풀린 것으로 읽혀 '원팀·하나의 운영체계' 메시지를 약화시킵니다.",
+      "recommendation": "Pick one canonical line (e.g. 'HQ Toronto, client coverage across 6 markets') and use it in header, FAQ, careers and schema.",
+      "recommendationKo": "'본사 토론토, 6개 시장 커버'처럼 기준 문구를 하나 정해 헤더·FAQ·채용·스키마에 동일하게 사용합니다.",
+      "screenshot": null
+    },
+    {
+      "id": "efficiency-claims-no-proof",
+      "severity": "medium",
+      "url": "https://www.samedia.io/services/ai-development-automation",
+      "title": "Headline automation outcomes (35+ hrs/week, $147K+/yr, $10M+ value created) have no linked case study or method",
+      "titleKo": "자동화 대표 성과(주당 35시간+, 연 14.7만 달러+, 1,000만 달러 가치 창출)에 연결된 케이스 스터디나 산정 방식이 없습니다",
+      "reproduce": "Open https://www.samedia.io/services/ai-development-automation: OUTCOMES lists '35+ Hours per week recovered per client on average', '$147K+ Per year in manual work eliminated', '2× Client capacity'; the Zune Lab block adds '$10M+ Value created across projects', '$6M+ In projects delivered'. Follow the archive to /case-studies: the two automation projects (Media Time, Progress Group) do not report hours saved.",
+      "reproduceKo": "https://www.samedia.io/services/ai-development-automation 의 OUTCOMES에는 '고객당 주당 35시간 이상 회복', '연 14.7만 달러 이상 수작업 제거', '인력 증원 없이 처리량 2배'가 있고 Zune Lab 블록에는 '프로젝트 가치 1,000만 달러+', '납품 600만 달러+'가 있습니다. /case-studies 의 자동화 프로젝트 2건(미디어 타임, 프로그레스 그룹)에는 절감 시간 수치가 없습니다.",
+      "observed": "None of the figures carry a footnote, sample size, measurement window or client name; Progress Group is described as '100+ AI agents' and Media Time as '1M daily visits capacity' but neither is tied to the hours/dollar claim.",
+      "observedKo": "모든 수치에 각주·표본 수·측정 기간·고객명이 없습니다. 프로그레스 그룹은 'AI 에이전트 100+개', 미디어 타임은 '일 100만 방문 용량'으로 소개되지만 시간·금액 주장과 연결되지 않습니다.",
+      "impact": "The numbers are the strongest part of the automation pitch and the easiest to disbelieve; without a source link a sceptical buyer discounts the whole page.",
+      "impactKo": "이 수치는 자동화 제안의 가장 강한 부분이자 가장 믿기 어려운 부분입니다. 출처 링크가 없으면 회의적인 구매자는 페이지 전체를 할인해서 봅니다.",
+      "recommendation": "Attach each outcome to a named case study and state the baseline (hours before/after, measured over N weeks), or move unverifiable aggregates to a labelled 'internal average' note.",
+      "recommendationKo": "각 성과를 실명 케이스 스터디에 연결하고 기준값(전후 시간, N주 측정)을 명시하거나, 검증 불가한 평균치는 '내부 평균' 라벨을 붙입니다.",
+      "screenshot": null
+    },
+    {
+      "id": "blog-city-template-thin",
+      "severity": "low",
+      "url": "https://www.samedia.io/sitemap.xml",
+      "title": "592 of 680 sitemap URLs are templated city × industry blog posts, several with numeric duplicate slugs",
+      "titleKo": "사이트맵 680개 URL 중 592개가 도시×업종 템플릿 블로그이고, 숫자 접미사 중복 슬러그도 있습니다",
+      "reproduce": "Open https://www.samedia.io/sitemap.xml and look at /blog/*: slugs follow '{service}-{city}-{industry}-1', e.g. /blog/AIEO-optimization-toronto-real-estate-1, /blog/CRM-automation-toronto-restaurant-1, /blog/AI-automation-dubai-professional-services-1, /blog/media-buying-dubai-tech-1.",
+      "reproduceKo": "https://www.samedia.io/sitemap.xml 의 /blog/* 를 보면 '{서비스}-{도시}-{업종}-1' 형태 슬러그가 반복됩니다. 예: /blog/AIEO-optimization-toronto-real-estate-1, /blog/CRM-automation-toronto-restaurant-1, /blog/AI-automation-dubai-professional-services-1.",
+      "observed": "592 blog URLs against 17 service pages and 22 case studies, all sharing the same title pattern with a '-1' suffix, while the homepage blog block surfaces only a handful of guides.",
+      "observedKo": "서비스 페이지 17개, 케이스 스터디 22건에 비해 블로그 URL이 592개이고 모두 '-1' 접미사가 붙은 같은 제목 패턴입니다. 홈페이지 블로그 영역에는 소수 가이드만 노출됩니다.",
+      "impact": "Search engines and AI answer engines read mass templated pages as low-effort content, which dilutes the domain that the AIEO/GEO service is supposed to demonstrate.",
+      "impactKo": "검색엔진과 AI 답변 엔진은 대량 템플릿 페이지를 저품질 콘텐츠로 인식해, AIEO/GEO 서비스의 레퍼런스로 쓰려는 도메인 신뢰도를 떨어뜨립니다.",
+      "recommendation": "Consolidate the city×industry set into a few hub pages and 301 the rest, keeping the strongest 20–30 guides as proof of the AIEO/GEO method.",
+      "recommendationKo": "도시×업종 세트를 허브 페이지 몇 개로 통합하고 나머지는 301로 넘기며, 가장 강한 가이드 20~30개만 AIEO/GEO 방법론 증거로 남깁니다.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "social reach",
+      "labelKo": "소셜 도달",
+      "display": "1B+ Social Media Reach",
+      "value": 1000000000,
+      "sourceUrl": "https://www.samedia.io",
+      "quote": "1B+ Social Media Reach Across all managed channels"
+    },
+    {
+      "label": "creatives per month",
+      "labelKo": "월 제작 크리에이티브",
+      "display": "100+ Creatives Produced every month",
+      "value": 100,
+      "sourceUrl": "https://www.samedia.io",
+      "quote": "100+ Creatives Produced every month"
+    },
+    {
+      "label": "clients",
+      "labelKo": "고객사",
+      "display": "50+ Clients Across 3 continents",
+      "value": 50,
+      "sourceUrl": "https://www.samedia.io",
+      "quote": "50+ Clients Across 3 continents"
+    },
+    {
+      "label": "hours saved per client per week",
+      "labelKo": "고객사당 주당 절감 시간",
+      "display": "35+ Hours per week recovered per client on average",
+      "value": 35,
+      "sourceUrl": "https://www.samedia.io/services/ai-development-automation",
+      "quote": "35+ Hours per week recovered per client on average"
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "social reach",
+    "registeredUsersKo": "소셜 도달",
+    "perkOpensEn": "creatives per month",
+    "perkOpensKo": "월 제작 크리에이티브",
+    "livePerksEn": "clients",
+    "livePerksKo": "고객사",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

@@ -1,0 +1,417 @@
+{
+ "items": [
+  {
+   "id": "huel",
+   "company": "Huel",
+   "companyKo": "휠(Huel)",
+   "industry": "E-commerce & retail",
+   "industryKo": "이커머스·리테일",
+   "country": "United Kingdom",
+   "process": "Replaced standalone SaaS tools with ~200 n8n workflows connecting AI assistants to data pipelines, reporting, content and finance processes across the business.",
+   "processKo": "데이터 파이프라인·리포팅·콘텐츠·재무 전반을 n8n 워크플로 약 200개로 연결하고 AI 어시스턴트를 붙여 개별 SaaS 도구를 대체했다.",
+   "platform": "n8n",
+   "tech": [
+    "n8n",
+    "OpenAI LLM",
+    "Airtable",
+    "Slack"
+   ],
+   "outcomes": [
+    "£100K+ annual software license costs eliminated",
+    "~1,000 hours of manual work saved in nine months",
+    "100+ employees actively building automations"
+   ],
+   "outcomesKo": [
+    "연간 소프트웨어 라이선스 £100K+ 절감",
+    "9개월간 수작업 약 1,000시간 절약",
+    "직원 100명+ 자동화 빌딩 참여"
+   ],
+   "year": 2025,
+   "sourceName": "n8n Case Study",
+   "sourceUrl": "https://n8n.io/case-studies/huel",
+   "logo": "/brands/companies/huel.png"
+  },
+  {
+   "id": "delivery-hero",
+   "company": "Delivery Hero",
+   "companyKo": "딜리버리 히어로",
+   "industry": "Technology",
+   "industryKo": "기술·SaaS",
+   "country": "Germany",
+   "process": "Automated employee account recovery in Okta and Google Workspace — including manager approval — with a single n8n workflow for ~800 monthly requests.",
+   "processKo": "Okta·Google Workspace 직원 계정 복구를 매니저 승인까지 포함해 단일 n8n 워크플로로 자동화(월 약 800건).",
+   "platform": "n8n",
+   "tech": [
+    "n8n",
+    "Okta",
+    "Jira",
+    "Google Workspace"
+   ],
+   "outcomes": [
+    "200 hours per month of employee lockout time eliminated",
+    "Average account-recovery time cut from 35 to 20 minutes"
+   ],
+   "outcomesKo": [
+    "매월 직원 계정 잠금 시간 200시간 제거",
+    "계정 복구 평균 35분→20분"
+   ],
+   "year": 2025,
+   "sourceName": "n8n Case Study",
+   "sourceUrl": "https://n8n.io/case-studies/delivery-hero/",
+   "logo": "/brands/companies/delivery-hero.png"
+  },
+  {
+   "id": "vodafone-uk",
+   "company": "Vodafone UK",
+   "companyKo": "브다폰 UK",
+   "industry": "Telecom",
+   "industryKo": "통신",
+   "country": "United Kingdom",
+   "process": "Automated cybersecurity SOAR workflows for monitoring critical feeds, alert triage and Telecom Security Act compliance across engineering and CSOC teams.",
+   "processKo": "핵심 피드 모니터링·경보 분류·통신보안법 컴플라이언스 등 사이버보안 SOAR 워크플로를 자동화.",
+   "platform": "n8n",
+   "tech": [
+    "n8n",
+    "Bounteous (implementation)"
+   ],
+   "outcomes": [
+    "5,000+ person-days of work saved across 33 workflows",
+    "£2.2M in costs avoided",
+    "~£300K per month ongoing savings in 2025"
+   ],
+   "outcomesKo": [
+    "33개 워크플로로 5,000+ 인일 절약",
+    "£2.2M 비용 회피",
+    "2025년 월 약 £300K 지속 절감"
+   ],
+   "year": 2025,
+   "sourceName": "n8n Case Study",
+   "sourceUrl": "https://n8n.io/case-studies/vodafone",
+   "logo": "/brands/companies/vodafone.png"
+  },
+  {
+   "id": "kroo-bank",
+   "company": "Kroo Bank",
+   "companyKo": "크루뱅크",
+   "industry": "Finance",
+   "industryKo": "금융",
+   "country": "United Kingdom",
+   "process": "Automated employee onboarding/offboarding across five platforms, incident response and AI-assisted cleanup of a messy reconciliation dataset without developers.",
+   "processKo": "5개 플랫폼 입·퇴사 온보딩, 장애 대응, AI 기반 정산 데이터 정리를 개발자 없이 자동화.",
+   "platform": "Make",
+   "tech": [
+    "Make",
+    "AI by Make",
+    "Slack",
+    "Google Workspace Admin"
+   ],
+   "outcomes": [
+    "Incident response time cut from 20–30 minutes to 2–3 minutes",
+    "Up to 500 hours saved on one AI reconciliation scenario",
+    "450 scenarios built, 120 live across the business"
+   ],
+   "outcomesKo": [
+    "장애 대응 20–30분→2–3분",
+    "AI 정산 정리 시나리오 하나로 최대 500시간 절약",
+    "시나리오 450개 구축·120개 라이브"
+   ],
+   "year": 2026,
+   "sourceName": "Make Success Story",
+   "sourceUrl": "https://www.make.com/en/success-stories/kroo-bank-make",
+   "logo": "/brands/companies/kroo-bank.png"
+  },
+  {
+   "id": "franklincovey",
+   "company": "FranklinCovey",
+   "companyKo": "프랭클린코비",
+   "industry": "Professional services",
+   "industryKo": "전문 서비스",
+   "country": "United States",
+   "process": "Replaced a 15-year-old legacy integration service bus and automated workflows across HR, finance and operations on Make.",
+   "processKo": "15년 된 레거시 통합 서비스 버스를 교체하고 HR·재무·운영 워크플로를 Make로 자동화.",
+   "platform": "Make",
+   "tech": [
+    "Make"
+   ],
+   "outcomes": [
+    "One HR process reduced from 30 days to 2 hours",
+    "$60,000 annual software expense avoided",
+    "Hundreds of thousands of dollars saved in operational costs"
+   ],
+   "outcomesKo": [
+    "HR 프로세스 30일→2시간",
+    "연 $60K 소프트웨어 비용 절감",
+    "운영 비용 수십만 달러 절감"
+   ],
+   "year": 2025,
+   "sourceName": "Make Success Story",
+   "sourceUrl": "https://www.make.com/en/success-stories/franklin-covey-make-success-story",
+   "logo": "/brands/companies/franklincovey.png"
+  },
+  {
+   "id": "mercari-us",
+   "company": "Mercari (US marketplace)",
+   "companyKo": "메루카리(US 마켓)",
+   "industry": "E-commerce & retail",
+   "industryKo": "이커머스·리테일",
+   "country": "United States",
+   "process": "Built a ~90-step AI support orchestration on Zapier that classifies, answers and fully resolves customer support tickets from ~120,000 monthly volume.",
+   "processKo": "월 12만 건 지원 티켓을 분류·답변·해결까지 처리하는 약 90단계 AI 지원 오케스트레이션을 Zapier로 구축.",
+   "platform": "Zapier",
+   "tech": [
+    "Zapier",
+    "AI by Zapier",
+    "Google Sheets",
+    "Apps Script",
+    "Dixa"
+   ],
+   "outcomes": [
+    "~47,000 tickets per month fully resolved by AI with no human response",
+    "3,000+ support agent hours freed up monthly",
+    "97% of tickets receive an automated first reply"
+   ],
+   "outcomesKo": [
+    "월 약 47,000건 티켓을 AI가 사람 개입 없이 완전 해결",
+    "월 3,000시간+ 상담 인력 절약",
+    "티켓 97% 자동 첫 응답"
+   ],
+   "year": 2025,
+   "sourceName": "Zapier Customer Story",
+   "sourceUrl": "https://zapier.com/customer-stories/mercari",
+   "logo": "/brands/companies/mercari.png"
+  },
+  {
+   "id": "vendasta",
+   "company": "Vendasta",
+   "companyKo": "벤다스타",
+   "industry": "Technology",
+   "industryKo": "기술·SaaS",
+   "country": "Canada",
+   "process": "AI summarizes sales call transcripts via Zapier, writes key takeaways to the CRM and auto-drafts personalized follow-up emails for 20 reps.",
+   "processKo": "영업 콜 녹취를 AI가 요약해 CRM에 기록하고, 영업 20명의 개인화 후속 이메일 초안을 자동 생성.",
+   "platform": "Zapier",
+   "tech": [
+    "Zapier",
+    "AI by Zapier",
+    "ChatGPT",
+    "CRM"
+   ],
+   "outcomes": [
+    "$1M in potential revenue recovered",
+    "282+ working days of sales admin saved annually",
+    "1,200 minutes (20 hours) of rep work saved daily"
+   ],
+   "outcomesKo": [
+    "회수한 잠재 매출 $1M",
+    "연 282일+ 영업 어드민 절약",
+    "매일 20시간 영업 업무 절약"
+   ],
+   "year": 2025,
+   "sourceName": "Zapier Customer Story",
+   "sourceUrl": "https://zapier.com/customer-stories/vendasta",
+   "logo": "/brands/companies/vendasta.png"
+  },
+  {
+   "id": "lotte-hotels",
+   "company": "Lotte Hotels & Resorts",
+   "companyKo": "롯데호텔&리조트",
+   "industry": "Hospitality",
+   "industryKo": "호텔·숙박",
+   "country": "South Korea",
+   "process": "RPA automatically confirms reservations made on external booking platforms, enters them into the hotel reservation system and refines reservation databases.",
+   "processKo": "외부 예약 플랫폼의 예약을 RPA가 자동 확인·호텔 예약 시스템 입력·예약 DB 정제까지 처리.",
+   "platform": "Power Automate",
+   "tech": [
+    "Power Automate (RPA)",
+    "Microsoft Power Platform"
+   ],
+   "outcomes": [
+    "10,000 work hours saved per year across 17 hotels",
+    "50,000+ reservation records processed automatically (previously 25 staff working nearly a month)"
+   ],
+   "outcomesKo": [
+    "17개 호텔에서 연 10,000시간 절약",
+    "예약 레코드 50,000+건 자동 처리(기존엔 25명이 한 달 근무 분량)"
+   ],
+   "year": 2024,
+   "sourceName": "Microsoft Customer Stories",
+   "sourceUrl": "https://www.microsoft.com/en/customers/story/1804624062321190625-lotte-hotels-and-resorts-azure-ai-studio-travel-and-transportation-en-korea",
+   "logo": "/brands/companies/lotte-hotel.png"
+  },
+  {
+   "id": "corelogic-apac",
+   "company": "CoreLogic (Asia Pacific)",
+   "companyKo": "코어로직 APAC",
+   "industry": "Real estate",
+   "industryKo": "부동산",
+   "country": "Australia",
+   "process": "Migrated its RPA estate to Power Automate desktop and cloud flows to automate property-data operations for the Australian and New Zealand business.",
+   "processKo": "호주·뉴질랜드 부동산 데이터 운영을 위해 기존 RPA 자산을 Power Automate 데스크톱·클라우드 플로로 전환.",
+   "platform": "Power Automate",
+   "tech": [
+    "Power Automate",
+    "Microsoft Power Platform"
+   ],
+   "outcomes": [
+    "50,000+ hours of manual work saved annually (goal: 100,000 hours)",
+    "5x reduction in automation platform costs",
+    "Migration completed 25x faster than forecast pace"
+   ],
+   "outcomesKo": [
+    "연 50,000시간+ 수작업 절감(목표 100,000시간)",
+    "자동화 플랫폼 비용 5배 절감",
+    "이전 속도 예상 대비 25배 빠른 완료"
+   ],
+   "year": 2025,
+   "sourceName": "Microsoft Customer Stories",
+   "sourceUrl": "https://www.microsoft.com/en/customers/story/22687-corelogic-asia-pacific-power-automate",
+   "logo": "/brands/companies/corelogic.png"
+  },
+  {
+   "id": "games-global",
+   "company": "Games Global",
+   "companyKo": "게임스 글로벌",
+   "industry": "Technology",
+   "industryKo": "기술·SaaS",
+   "country": "Isle of Man",
+   "process": "Employees built automations in workshops for on-call approvals, employee onboarding, vendor approvals, regulatory reporting and security audits.",
+   "processKo": "온콜 승인·입사 온보딩·벤더 승인·규제 보고·보안 감사를 워크숍 방식으로 직원이 직접 자동화.",
+   "platform": "Power Automate",
+   "tech": [
+    "Power Automate",
+    "Copilot Studio",
+    "Microsoft Power Platform"
+   ],
+   "outcomes": [
+    "22,370 hours saved per year",
+    "€163,000 saved by reclaiming unused software licenses",
+    "5,434 annual hours saved in the first workshop alone"
+   ],
+   "outcomesKo": [
+    "연 22,370시간 절약",
+    "미사용 라이선스 회수로 €163K 절감",
+    "첫 워크숍만으로 연 5,434시간 절약"
+   ],
+   "year": 2025,
+   "sourceName": "Microsoft Customer Stories",
+   "sourceUrl": "https://www.microsoft.com/en/customers/story/23332-games-global-microsoft-copilot-studio",
+   "logo": "/brands/companies/games-global.png"
+  },
+  {
+   "id": "raben-group",
+   "company": "Raben Group",
+   "companyKo": "라벤 그룹",
+   "industry": "Logistics",
+   "industryKo": "물류",
+   "country": "Poland",
+   "process": "RPA robots create spot freight offers and run 200 back-office automations across transport and warehouse management systems.",
+   "processKo": "RPA 로봇이 스팟 화물 견적을 생성하고 TMS·WMS 전반의 백오피스 자동화 200건을 운용.",
+   "platform": "UiPath",
+   "tech": [
+    "UiPath"
+   ],
+   "outcomes": [
+    "€6M+ cost reduction per year",
+    "Spot offer creation cut from 15 minutes to 21 seconds (~100,000 offers/month)",
+    "78,815 working days of manual tasks automated"
+   ],
+   "outcomesKo": [
+    "연간 €6M+ 비용 절감",
+    "스팟 견적 15분→21초(월 약 10만 건)",
+    "78,815 인일 수작업 자동화"
+   ],
+   "year": 2023,
+   "sourceName": "UiPath Case Study",
+   "sourceUrl": "https://www.uipath.com/resources/automation-case-studies/raben-group-saves-millions-through-automation",
+   "logo": "/brands/companies/raben.png"
+  },
+  {
+   "id": "fab",
+   "company": "First Abu Dhabi Bank",
+   "companyKo": "제1아부다비은행",
+   "industry": "Finance",
+   "industryKo": "금융",
+   "country": "United Arab Emirates",
+   "process": "An intelligent-automation CoE runs 110 software robots across banking back-office processes such as relationship-manager reallocation and ID verification.",
+   "processKo": "지능 자동화 CoE가 RM 재배치·여권/신분 검증 등 은행 백오피스 전반을 소프트웨어 로봇 110대로 운용.",
+   "platform": "UiPath",
+   "tech": [
+    "UiPath",
+    "UiPath Automation Suite"
+   ],
+   "outcomes": [
+    "1.3 million hours of work saved",
+    "AED 210M+ in staffing and other cost savings",
+    "56% reduction in average handling times across 9.2M+ transactions"
+   ],
+   "outcomesKo": [
+    "130만 시간 작업 절약",
+    "인건비 등 AED 210M+ 절감",
+    "920만+ 거래 평균 처리시간 56% 단축"
+   ],
+   "year": 2023,
+   "sourceName": "UiPath Case Study",
+   "sourceUrl": "https://www.uipath.com/resources/automation-case-studies/first-abu-dhabi-bank-fab",
+   "logo": "/brands/companies/fab.png"
+  },
+  {
+   "id": "pah-nhs",
+   "company": "Princess Alexandra Hospital NHS Trust",
+   "companyKo": "프린세스 알렉산드라 병원(NHS)",
+   "industry": "Healthcare",
+   "industryKo": "헬스케어",
+   "country": "United Kingdom",
+   "process": "Automated four finance processes: accounts payable journal uploads, monthly journal creation, NHS Professionals invoicing and pharmacy invoice processing.",
+   "processKo": "AP 저널 업로드·월간 저널 생성·NHS Professionals 인보이싱·약국 인보이스 처리 등 재무 프로세스 4건을 자동화.",
+   "platform": "UiPath",
+   "tech": [
+    "UiPath",
+    "Oracle",
+    "NHS SBS (partner)"
+   ],
+   "outcomes": [
+    "Finance processing time cut by up to 50%",
+    "Error rates reduced from 5% to 1%",
+    "33% ROI in year one with up to 20,000 pharmacy invoices automated annually"
+   ],
+   "outcomesKo": [
+    "재무 처리시간 최대 50% 단축",
+    "오류율 5%→1%",
+    "1년차 ROI 33%·연 2만 건 약국 인보이스 자동화"
+   ],
+   "year": 2023,
+   "sourceName": "UiPath Case Study",
+   "sourceUrl": "https://www.uipath.com/resources/automation-case-studies/princess-alexandra-hospital-cuts-finance-processing-time",
+   "logo": "/brands/companies/pah-nhs.png"
+  },
+  {
+   "id": "cargill",
+   "company": "Cargill",
+   "companyKo": "카길",
+   "industry": "Manufacturing",
+   "industryKo": "제조",
+   "country": "United States",
+   "process": "Agentic AI automates animal-nutrition order processing, handling thousands of unique customer order formats end to end.",
+   "processKo": "애그리컬처 영양제 주문 처리를 에이전틱 AI로 자동화 — 수천 건의 고객별 주문 포맷을 엔드투엔드로 처리.",
+   "platform": "Automation Anywhere",
+   "tech": [
+    "Automation Anywhere",
+    "Automation Co-Pilot (Agentic AI)"
+   ],
+   "outcomes": [
+    "$10–15M saved annually with one process",
+    "70% of the entire order process automated",
+    "Order processing time under 1 minute per order"
+   ],
+   "outcomesKo": [
+    "단일 프로세스로 연 $10–15M 절감",
+    "주문 프로세스 전체의 70% 자동화",
+    "주문당 처리시간 1분 미만"
+   ],
+   "year": 2025,
+   "sourceName": "Automation Anywhere Customer Story",
+   "sourceUrl": "https://www.automationanywhere.com/resources/customer-stories/cargill-apa",
+   "logo": "/brands/companies/cargill.png"
+  }
+ ]
+}

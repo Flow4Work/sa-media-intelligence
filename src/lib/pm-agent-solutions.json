@@ -1,0 +1,2564 @@
+{
+  "proposals": [
+    {
+      "id": "workflow-audit",
+      "topic": {
+        "en": "Workflow audit",
+        "ko": "워크플로 진단"
+      },
+      "title": {
+        "en": "Audit workflows before the rebuild",
+        "ko": "재구축 전에 워크플로 전체 진단"
+      },
+      "problem": {
+        "en": "After a platform move, nobody knows which of 29 workflows still matter, so the rebuild starts blind.",
+        "ko": "플랫폼을 옮기면 29개 워크플로 중 무엇이 필요한지 몰라 재구축이 막연하게 시작됩니다."
+      },
+      "feature": {
+        "en": "A one-week audit maps every workflow, flags duplicates and prices the rebuild.",
+        "ko": "일주일 진단으로 모든 워크플로를 정리하고 중복을 걸러 재구축 범위와 가격을 제시합니다."
+      },
+      "how": [
+        {
+          "en": "Connect read-only access and list every live workflow and its owner.",
+          "ko": "읽기 전용 권한으로 모든 운영 워크플로와 담당자를 목록화합니다."
+        },
+        {
+          "en": "Flag dead and duplicate workflows; mark the ones worth rebuilding.",
+          "ko": "죽은 워크플로와 중복을 표시하고 재구축할 것만 남깁니다."
+        },
+        {
+          "en": "Deliver a rebuild plan with a fixed price per workflow.",
+          "ko": "워크플로별 고정가가 적힌 재구축 계획을 드립니다."
+        }
+      ],
+      "flow": {
+        "en": "Access → Workflow map → Duplicate flags → Rebuild plan",
+        "ko": "권한 연결 → 워크플로 지도 → 중복 표시 → 재구축 계획"
+      },
+      "success": {
+        "en": "Workflows kept from audit",
+        "ko": "진단 후 유지 워크플로"
+      },
+      "validation": {
+        "en": "5-client audit · 4 weeks",
+        "ko": "고객 5곳 진단 · 4주"
+      },
+      "planTask": {
+        "id": "pm-workflow-audit",
+        "en": "Sell a one-week workflow audit",
+        "ko": "1주 워크플로 진단 상품 출시",
+        "kind": "planning",
+        "phase": 0,
+        "start": 8,
+        "end": 20,
+        "stepsEn": [
+          "Write the audit checklist and rebuild-plan template.",
+          "Offer the audit to five past clients."
+        ],
+        "stepsKo": [
+          "진단 점검표와 재구축 계획 템플릿을 만듭니다.",
+          "기존 고객 5곳에 진단을 제안합니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "Audit before the rebuild",
+          "ko": "재구축 전에 진단 먼저"
+        },
+        "problem": {
+          "en": "29 workflows, no one knows which still matter.",
+          "ko": "29개 워크플로 중 무엇이 필요한지 모릅니다."
+        },
+        "opportunity": {
+          "en": "One-week audit that prices the rebuild.",
+          "ko": "일주일 진단으로 재구축 범위와 가격을 정합니다."
+        },
+        "detail": {
+          "en": "A broker moving to Zoho One asked for a review of its 29 workflows. With a one-week audit, they can keep only what matters and price the rebuild.",
+          "ko": "브로커가 Zoho One으로 옮기며 워크플로 29개를 먼저 재점검해 달라고 했습니다. 이에 따라, 일주일 진단하는 해결책을 통해 필요한 것만 남기고 재구축 비용을 정할 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-checklist.svg",
+      "competitors": [
+        {
+          "name": "XRAY.Tech",
+          "domain": "xray.tech",
+          "logo": ""
+        },
+        {
+          "name": "2V Automation",
+          "domain": "2vautomation.ai",
+          "logo": ""
+        },
+        {
+          "name": "Automaly",
+          "domain": "automaly.io",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Audit keeps what matters",
+            "ko": "필요한 워크플로만 남김"
+          },
+          "sub": {
+            "en": "workflow inventory",
+            "ko": "워크플로 목록"
+          },
+          "activity": {
+            "en": "A one-week audit maps every live workflow, flags duplicates and prices the rebuilds worth doing.",
+            "ko": "일주일 진단으로 모든 워크플로를 정리하고 죽은 것·중복을 걸러, 가치 있는 재구축만 가격을 매깁니다."
+          }
+        },
+        "children": [
+          {
+            "id": "map",
+            "name": {
+              "en": "Workflow map",
+              "ko": "워크플로 지도"
+            },
+            "activity": {
+              "en": "Every workflow, owner, trigger and the data it moves.",
+              "ko": "워크플로·담당자·트리거·옮기는 데이터를 적습니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "flags",
+            "name": {
+              "en": "Duplicate flags",
+              "ko": "중복 표시"
+            },
+            "activity": {
+              "en": "Dead or overlapping workflows are marked to retire.",
+              "ko": "죽었거나 겹치는 워크플로는 폐기 표시합니다."
+            },
+            "icon": "funnel"
+          },
+          {
+            "id": "plan",
+            "name": {
+              "en": "Rebuild plan",
+              "ko": "재구축 계획"
+            },
+            "activity": {
+              "en": "Fixed price per workflow and an order of work.",
+              "ko": "워크플로별 고정가와 작업 순서를 제시합니다."
+            },
+            "icon": "wallet"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "One-week audit of every live workflow with rebuild prices.",
+              "ko": "운영 워크플로 전체를 일주일 진단하고 재구축 가격표를 냅니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Map · flags · rebuild price",
+              "ko": "지도 · 중복 · 재구축 가격"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "One-week workflow audit",
+              "ko": "1주 워크플로 진단"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Read-only access to the workflow tool",
+                  "ko": "워크플로 툴 읽기 전용 권한"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Workflow map with owner and trigger",
+                  "ko": "담당자·트리거가 적힌 지도"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Rebuild list with fixed price",
+                  "ko": "고정가가 붙은 재구축 목록"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · automated diagram export",
+                  "ko": "나중 · 다이어그램 자동 내보내기"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "How many audited workflows move into the rebuild?",
+              "ko": "진단한 워크플로 중 재구축으로 이어지는 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Audit → rebuild rate",
+              "ko": "진단 → 재구축 전환"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Audit → rebuild rate",
+              "ko": "진단 → 재구축 전환율"
+            },
+            "cardDesc": {
+              "en": "Audited workflows that get rebuilt.",
+              "ko": "진단 후 재구축된 워크플로 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Audited workflows that get rebuilt",
+                  "ko": "재구축으로 이어진 워크플로"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with discovery calls alone",
+                  "ko": "디스커버리 콜만 한 경우와 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · audit that finds nothing",
+                  "ko": "가드레일 · 아무것도 못 찾은 진단"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Run the audit for five clients over four weeks.",
+              "ko": "고객 5곳에 4주 동안 진단을 진행합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "5 clients · 4 weeks",
+              "ko": "고객 5곳 · 4주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Five-client audit",
+              "ko": "고객 5곳 진단"
+            },
+            "cardDesc": {
+              "en": "Four weeks, fixed audit fee.",
+              "ko": "4주, 진단비 고정."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Offer the audit to 5 past clients",
+                  "ko": "기존 고객 5곳에 진단 제안"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Track rebuilds sold after each audit",
+                  "ko": "진단 후 계약된 재구축 기록"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if most audits lead to a rebuild",
+                  "ko": "진단 대부분이 재구축으로 이어지면"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "The audit feels like a sales call.",
+              "ko": "진단을 영업 통화로 느낄 수 있음."
+            },
+            "fix": {
+              "en": "Deliver the map even if no rebuild.",
+              "ko": "재구축 없이도 지도를 먼저 드립니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Read-only access is slow to get.",
+              "ko": "읽기 전용 권한 승인이 늦어질 수 있음."
+            },
+            "fix": {
+              "en": "Start with exported logs.",
+              "ko": "내보낸 로그로 먼저 시작합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 450,
+        "outcome": {
+          "en": "With read-only access, the auditor maps every live workflow, flags duplicates and hands over a rebuild plan with a fixed price per workflow.",
+          "ko": "읽기 전용 권한을 받아 모든 운영 워크플로를 정리하고 중복을 걸러, 워크플로별 고정가가 담긴 재구축 계획을 전달합니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Connect read-only access",
+              "ko": "읽기 전용 권한 연결"
+            },
+            "description": {
+              "en": "The client grants read-only access; the auditor lists each workflow, its owner, trigger and the data it moves.",
+              "ko": "고객이 읽기 전용 권한을 주면 모든 워크플로의 담당자·트리거·옮기는 데이터를 목록화합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Map, score and flag duplicates",
+              "ko": "정리·점수·중복 표시"
+            },
+            "description": {
+              "en": "Every workflow gets a score; dead and overlapping ones are marked to retire.",
+              "ko": "워크플로마다 점수를 매기고, 죽었거나 겹치는 것은 폐기 표시를 합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Rebuild plan with fixed prices",
+              "ko": "고정가 재구축 계획"
+            },
+            "description": {
+              "en": "The client receives a one-week plan with the rebuild order and a fixed price per workflow.",
+              "ko": "재구축 순서와 워크플로별 고정가가 담긴 일주일 계획을 받습니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "access",
+            "type": "page",
+            "label": {
+              "en": "Read-only access",
+              "ko": "읽기 전용 권한"
+            },
+            "note": {
+              "en": "Workflow tool",
+              "ko": "워크플로 툴"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q_live",
+            "type": "logic",
+            "label": {
+              "en": "Workflow still live?",
+              "ko": "아직 쓰는 워크플로?"
+            },
+            "note": {
+              "en": "Logs + owner",
+              "ko": "실행 기록·담당자"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "keep",
+            "type": "page",
+            "label": {
+              "en": "Keep in rebuild",
+              "ko": "재구축 대상 유지"
+            },
+            "note": {
+              "en": "With fixed price",
+              "ko": "고정가와 함께"
+            },
+            "x": 26,
+            "y": 240,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "audit",
+            "type": "automation",
+            "label": {
+              "en": "Audit scan",
+              "ko": "진단 스캔"
+            },
+            "note": {
+              "en": "weekly · logs",
+              "ko": "주간 · 실행 기록"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "map",
+            "type": "page",
+            "label": {
+              "en": "Workflow map",
+              "ko": "워크플로 지도"
+            },
+            "note": {
+              "en": "owner · trigger",
+              "ko": "담당자·트리거"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "q_dup",
+            "type": "logic",
+            "label": {
+              "en": "Duplicate or dead?",
+              "ko": "중복이거나 죽었나?"
+            },
+            "note": {
+              "en": "Same data, same trigger",
+              "ko": "같은 데이터·트리거"
+            },
+            "x": 368,
+            "y": 232,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "retire",
+            "type": "page",
+            "label": {
+              "en": "Mark to retire",
+              "ko": "폐기 표시"
+            },
+            "note": {
+              "en": "No owner or runs",
+              "ko": "담당자·실행 없음"
+            },
+            "x": 352,
+            "y": 356,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "access",
+            "to": "q_live"
+          },
+          {
+            "from": "q_live",
+            "to": "keep",
+            "mark": "yes"
+          },
+          {
+            "from": "q_live",
+            "to": "map",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "map",
+            "to": "q_dup"
+          },
+          {
+            "from": "q_dup",
+            "to": "keep",
+            "mark": "yes"
+          },
+          {
+            "from": "q_dup",
+            "to": "retire",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "map",
+            "to": "audit",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                150
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Workflows kept from audit",
+            "ko": "진단 후 유지 워크플로"
+          },
+          "activity": {
+            "en": "Share of audited workflows that go into the rebuild.",
+            "ko": "진단한 워크플로 중 재구축으로 이어진 비율을 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-notes",
+            "name": {
+              "en": "Audit notes",
+              "ko": "진단 기록"
+            },
+            "activity": {
+              "en": "Keep every audit checklist in one shared doc.",
+              "ko": "진단 점검표를 한 문서에 모읍니다."
+            },
+            "integration": "notion"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Audit channel",
+              "ko": "진단 채널"
+            },
+            "activity": {
+              "en": "Post each audit's findings to Slack.",
+              "ko": "진단 결과를 Slack에 올립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-calendar",
+            "name": {
+              "en": "Rebuild kickoff",
+              "ko": "재구축 킥오프"
+            },
+            "activity": {
+              "en": "Book the rebuild kickoff after the audit.",
+              "ko": "진단 뒤 재구축 킥오프 일정을 잡습니다."
+            },
+            "integration": "calendar"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "Pricing A/B",
+              "ko": "가격 비교"
+            },
+            "activity": {
+              "en": "Compare the audit fee as a credit with a flat fee.",
+              "ko": "진단비를 구축비에서 차감하는 방식과 별도 요금을 비교합니다."
+            },
+            "icon": "flask"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rebuild-handover",
+      "topic": {
+        "en": "Rebuild & handover",
+        "ko": "재구축·인수인계"
+      },
+      "title": {
+        "en": "Rebuild with a documented handover",
+        "ko": "문서까지 넘겨주는 재구축"
+      },
+      "problem": {
+        "en": "A rebuild that only the agency understands becomes a black box the client cannot audit or extend.",
+        "ko": "대행사만 이해하는 재구축은 고객이 감사하거나 확장할 수 없는 블랙박스가 됩니다."
+      },
+      "feature": {
+        "en": "Each rebuilt workflow ships with an integration map, a test checklist and a plain-language note.",
+        "ko": "재구축한 워크플로마다 연동 지도, 테스트 점검표, 쉬운 설명을 함께 넘깁니다."
+      },
+      "how": [
+        {
+          "en": "Rebuild the workflows kept from the audit, one fixed price each.",
+          "ko": "진단에서 남긴 워크플로를 하나씩 고정가로 재구축합니다."
+        },
+        {
+          "en": "For each one, write an integration map and a test checklist.",
+          "ko": "각 워크플로의 연동 지도와 테스트 점검표를 작성합니다."
+        },
+        {
+          "en": "Hand over the map, checklist and owner note at launch.",
+          "ko": "출시 때 지도·점검표·담당자 메모를 함께 넘깁니다."
+        }
+      ],
+      "flow": {
+        "en": "Kept workflows → Rebuild → Test checklist → Handover",
+        "ko": "유지 워크플로 → 재구축 → 테스트 점검표 → 인수인계"
+      },
+      "success": {
+        "en": "Client-owned workflows",
+        "ko": "고객이 직접 다루는 비율"
+      },
+      "validation": {
+        "en": "5 rebuilds · 8 weeks",
+        "ko": "재구축 5건 · 8주"
+      },
+      "planTask": {
+        "id": "pm-rebuild-handover",
+        "en": "Ship rebuilt workflows with handover docs",
+        "ko": "문서 포함 재구축 납품 출시",
+        "kind": "building",
+        "phase": 1,
+        "start": 22,
+        "end": 40,
+        "stepsEn": [
+          "Write the integration map and test checklist template.",
+          "Add the handover pack to every rebuild quote."
+        ],
+        "stepsKo": [
+          "연동 지도와 테스트 점검표 템플릿을 만듭니다.",
+          "모든 재구축 견적에 인수인계 묶음을 붙입니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "Rebuild with handover docs",
+          "ko": "문서와 함께 재구축 납품"
+        },
+        "problem": {
+          "en": "A rebuild nobody else can audit is a black box.",
+          "ko": "아무도 검토할 수 없는 재구축은 블랙박스입니다."
+        },
+        "opportunity": {
+          "en": "Ship a map, test checklist and owner note.",
+          "ko": "연동 지도·테스트 점검표·담당자 메모를 함께 넘깁니다."
+        },
+        "detail": {
+          "en": "A broker asked for 29 workflows to be rebuilt. With a documented rebuild, they can audit each workflow and edit it without calling the agency.",
+          "ko": "브로커가 플랫폼 이전 뒤 워크플로 29개를 재구축해 달라고 했습니다. 이에 따라, 문서까지 넘기는 해결책을 통해 각 워크플로를 직접 점검하고 고칠 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-wrench.svg",
+      "competitors": [
+        {
+          "name": "XenonDev",
+          "domain": "xenondev.com",
+          "logo": "/brands/comp-xenondev.png"
+        },
+        {
+          "name": "flowmondo",
+          "domain": "flowmondo.com",
+          "logo": ""
+        },
+        {
+          "name": "Symplytics",
+          "domain": "symplytics.com",
+          "logo": "/brands/comp-symplytics.png"
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Rebuild so the client owns it",
+            "ko": "고객이 직접 다루는 재구축"
+          },
+          "sub": {
+            "en": "handover pack",
+            "ko": "인수인계 묶음"
+          },
+          "activity": {
+            "en": "Each rebuilt workflow ships with an integration map, a test checklist and a note naming its owner.",
+            "ko": "재구축한 워크플로마다 연동 지도, 테스트 점검표, 담당자를 적은 짧은 메모를 함께 넘깁니다."
+          }
+        },
+        "children": [
+          {
+            "id": "rebuild",
+            "name": {
+              "en": "Rebuild workflow",
+              "ko": "워크플로 재구축"
+            },
+            "activity": {
+              "en": "Rebuild one workflow at a fixed price.",
+              "ko": "워크플로 하나를 고정가로 재구축합니다."
+            },
+            "icon": "play"
+          },
+          {
+            "id": "docs",
+            "name": {
+              "en": "Map + test checklist",
+              "ko": "지도·테스트 점검표"
+            },
+            "activity": {
+              "en": "Document systems, data direction and test cases.",
+              "ko": "시스템·데이터 방향·테스트 항목을 문서로 남깁니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "handover",
+            "name": {
+              "en": "Handover session",
+              "ko": "인수인계 세션"
+            },
+            "activity": {
+              "en": "Walk the owner through the map and checklist.",
+              "ko": "담당자에게 지도와 점검표를 함께 보며 설명합니다."
+            },
+            "icon": "send"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Rebuilt workflows with a map, test checklist and owner note.",
+              "ko": "연동 지도·테스트 점검표·담당자 메모가 붙은 재구축."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Map · test list · owner note",
+              "ko": "지도 · 점검표 · 담당자 메모"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Documented rebuild",
+              "ko": "문서 포함 재구축"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Integration map per workflow",
+                  "ko": "워크플로별 연동 지도"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Test checklist with edge cases",
+                  "ko": "예외까지 담은 테스트 점검표"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Owner note in plain words",
+                  "ko": "쉬운 말로 쓴 담당자 메모"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · client editing workshop",
+                  "ko": "나중 · 고객 편집 워크숍"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "How many rebuilt workflows does the client edit alone?",
+              "ko": "재구축한 워크플로를 고객이 혼자 고치는 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Client edits without help",
+              "ko": "고객 무지원 수정"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Client edit rate",
+              "ko": "고객 수정 비율"
+            },
+            "cardDesc": {
+              "en": "Rebuilds edited without the agency.",
+              "ko": "대행사 도움 없이 고친 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Rebuilds the client edits alone",
+                  "ko": "고객이 혼자 고친 재구축"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with rebuilds without docs",
+                  "ko": "문서 없는 재구축과 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · support tickets after launch",
+                  "ko": "가드레일 · 출시 후 문의 건수"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Run five rebuilds over eight weeks.",
+              "ko": "8주 동안 재구축 5건으로 확인합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "5 rebuilds · 8 weeks",
+              "ko": "재구축 5건 · 8주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Five rebuilds",
+              "ko": "재구축 5건"
+            },
+            "cardDesc": {
+              "en": "Eight weeks, docs on every one.",
+              "ko": "8주, 전부 문서와 함께."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Add the handover pack to 5 rebuilds",
+                  "ko": "재구축 5건에 인수인계 묶음 적용"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Count edits done without help",
+                  "ko": "도움 없이 고친 횟수 기록"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if edits without help rise",
+                  "ko": "무지원 수정이 늘면 확대"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Docs go stale after edits.",
+              "ko": "첫 수정 뒤 문서가 낡을 수 있음."
+            },
+            "fix": {
+              "en": "Link docs to the workflow version.",
+              "ko": "문서를 워크플로 버전에 연결합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Writing docs delays the launch.",
+              "ko": "문서 작성이 출시를 늦출 수 있음."
+            },
+            "fix": {
+              "en": "Write the map while building.",
+              "ko": "구축하면서 지도를 같이 씁니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 450,
+        "outcome": {
+          "en": "Kept workflows are rebuilt at a fixed price and delivered with an integration map, a test checklist and a handover session, so the client can audit and edit them.",
+          "ko": "남긴 워크플로를 고정가로 재구축하고 연동 지도·테스트 점검표·인수인계 세션과 함께 넘겨, 고객이 직접 점검하고 고칠 수 있게 합니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Pick kept workflows and price each",
+              "ko": "유지 워크플로 선정·가격 확정"
+            },
+            "description": {
+              "en": "The workflows kept from the audit are listed with a fixed price and a rebuild order.",
+              "ko": "진단에서 남긴 워크플로를 고정가와 재구축 순서와 함께 정리합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Rebuild and write the docs",
+              "ko": "재구축하며 문서 작성"
+            },
+            "description": {
+              "en": "Each workflow is rebuilt while its integration map and test checklist are written.",
+              "ko": "워크플로를 재구축하면서 연동 지도와 테스트 점검표를 같이 작성합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Test, hand over, watch errors",
+              "ko": "테스트·인수인계·오류 감시"
+            },
+            "description": {
+              "en": "Tests must pass before launch; the client gets a handover session and errors are watched for two weeks.",
+              "ko": "출시 전 테스트를 통과해야 하며, 인수인계 세션 뒤 2주 동안 오류를 지켜봅니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "kept",
+            "type": "page",
+            "label": {
+              "en": "Kept workflows",
+              "ko": "유지 워크플로"
+            },
+            "note": {
+              "en": "From the audit",
+              "ko": "진단에서 남긴 것"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q_done",
+            "type": "logic",
+            "label": {
+              "en": "Rebuilt and tested?",
+              "ko": "재구축·테스트 완료?"
+            },
+            "note": {
+              "en": "Checklist run",
+              "ko": "점검표 실행"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "live",
+            "type": "page",
+            "label": {
+              "en": "Live with docs",
+              "ko": "문서와 함께 운영"
+            },
+            "note": {
+              "en": "Map · checklist",
+              "ko": "지도·점검표"
+            },
+            "x": 26,
+            "y": 240,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "build",
+            "type": "automation",
+            "label": {
+              "en": "Build pipeline",
+              "ko": "구축 파이프라인"
+            },
+            "note": {
+              "en": "staging → tests",
+              "ko": "스테이징 → 테스트"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "tests",
+            "type": "page",
+            "label": {
+              "en": "Test checklist",
+              "ko": "테스트 점검표"
+            },
+            "note": {
+              "en": "Happy + edge cases",
+              "ko": "정상·예외 경로"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "q_pass",
+            "type": "logic",
+            "label": {
+              "en": "All pass?",
+              "ko": "모두 통과했나?"
+            },
+            "note": {
+              "en": "Data matches",
+              "ko": "데이터 일치"
+            },
+            "x": 368,
+            "y": 232,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "fix",
+            "type": "page",
+            "label": {
+              "en": "Fix and retest",
+              "ko": "수정 후 재테스트"
+            },
+            "note": {
+              "en": "Before launch",
+              "ko": "출시 전에"
+            },
+            "x": 352,
+            "y": 356,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "kept",
+            "to": "q_done"
+          },
+          {
+            "from": "q_done",
+            "to": "live",
+            "mark": "yes"
+          },
+          {
+            "from": "q_done",
+            "to": "tests",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "tests",
+            "to": "q_pass"
+          },
+          {
+            "from": "q_pass",
+            "to": "live",
+            "mark": "yes"
+          },
+          {
+            "from": "q_pass",
+            "to": "fix",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "tests",
+            "to": "build",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                150
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Client-owned workflows",
+            "ko": "고객이 직접 고치는 비율"
+          },
+          "activity": {
+            "en": "Share of rebuilt workflows the client edits without help.",
+            "ko": "재구축한 워크플로 중 고객이 도움 없이 고친 비율을 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-notes",
+            "name": {
+              "en": "Handover docs",
+              "ko": "인수인계 문서"
+            },
+            "activity": {
+              "en": "Keep each map and checklist in Notion.",
+              "ko": "지도와 점검표를 Notion에 보관합니다."
+            },
+            "integration": "notion"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Launch notice",
+              "ko": "출시 알림"
+            },
+            "activity": {
+              "en": "Post the handover link at launch in Slack.",
+              "ko": "출시 때 인수인계 링크를 Slack에 올립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-sentry",
+            "name": {
+              "en": "Post-launch errors",
+              "ko": "출시 후 오류"
+            },
+            "activity": {
+              "en": "Watch rebuilt workflows in Sentry for two weeks.",
+              "ko": "재구축 워크플로 오류를 2주 동안 Sentry로 봅니다."
+            },
+            "integration": "sentry"
+          },
+          {
+            "id": "track-gmail",
+            "name": {
+              "en": "Handover summary email",
+              "ko": "인수인계 요약 메일"
+            },
+            "activity": {
+              "en": "Email the owner the summary and checklist.",
+              "ko": "담당자에게 요약과 점검표를 메일로 보냅니다."
+            },
+            "integration": "gmail"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "Docs A/B",
+              "ko": "문서 유무 비교"
+            },
+            "activity": {
+              "en": "Compare rebuilds with and without the handover pack.",
+              "ko": "인수인계 묶음이 있는 재구축과 없는 재구축을 비교합니다."
+            },
+            "icon": "flask"
+          }
+        ]
+      }
+    },
+    {
+      "id": "client-log",
+      "topic": {
+        "en": "Client memory",
+        "ko": "고객 기억"
+      },
+      "title": {
+        "en": "Client log from chat and sheets",
+        "ko": "왓츠앱·시트를 고객 기록 하나로"
+      },
+      "problem": {
+        "en": "Repeat-client history lives in WhatsApp, sheets and staff memory, and walks out when staff leave.",
+        "ko": "단골 고객 정보가 와츠앱·시트·직원 기억에 흩어져, 직원이 나가면 함께 사라집니다."
+      },
+      "feature": {
+        "en": "A shared client log: purchase history, preferences and next follow-up for each regular.",
+        "ko": "단골마다 구매 이력·취향·다음 연락 시점을 담은 공용 고객 기록 한 곳."
+      },
+      "how": [
+        {
+          "en": "Connect the shop's WhatsApp, Sheets and order list.",
+          "ko": "매장의 와츠앱·구글시트·주문 목록을 연결합니다."
+        },
+        {
+          "en": "Each purchase adds one record: what they bought and what they prefer.",
+          "ko": "구매할 때마다 무엇을 샀고 어떤 취향인지 한 줄씩 쌓입니다."
+        },
+        {
+          "en": "Staff open one page before a visit and see the last note.",
+          "ko": "직원은 방문 전 한 페이지에서 최근 메모를 봅니다."
+        }
+      ],
+      "flow": {
+        "en": "Purchase → One client record → Staff view → Next visit",
+        "ko": "구매 → 고객 기록 한 줄 → 직원 확인 → 다음 방문"
+      },
+      "success": {
+        "en": "Regulars with a record",
+        "ko": "기록이 있는 단골 비율"
+      },
+      "validation": {
+        "en": "3 stores · 6 weeks",
+        "ko": "매장 3곳 · 6주"
+      },
+      "planTask": {
+        "id": "pm-client-log",
+        "en": "Launch the shared client log",
+        "ko": "공용 고객 기록 출시",
+        "kind": "building",
+        "phase": 1,
+        "start": 24,
+        "end": 42,
+        "stepsEn": [
+          "Connect WhatsApp, Sheets and the order list.",
+          "Give staff one mobile page per client."
+        ],
+        "stepsKo": [
+          "와츠앱·시트·주문 목록을 연결합니다.",
+          "직원용 모바일 고객 페이지를 만듭니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "One shared client log",
+          "ko": "고객 기록 한 곳에"
+        },
+        "problem": {
+          "en": "Regulars' history is scattered across chat apps.",
+          "ko": "단골 정보가 채팅앱·시트에 흩어져 있습니다."
+        },
+        "opportunity": {
+          "en": "One log built from WhatsApp, Sheets and orders.",
+          "ko": "와츠앱·시트·주문에서 고객 기록을 한 곳에 모읍니다."
+        },
+        "detail": {
+          "en": "On Reddit, a luxury shop said client details live in WhatsApp, sheets and staff memory. With one shared log, they can keep that history when staff leave.",
+          "ko": "레딧에서 럭셔리 매장이 단골 정보가 와츠앱·시트·직원 기억에 흩어져 있다고 올렸습니다. 이에 따라, 고객 기록을 한 곳에 모으는 해결책을 통해 직원이 나가도 이력을 지킬 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-card.svg",
+      "competitors": [
+        {
+          "name": "HubSpot",
+          "domain": "hubspot.com",
+          "logo": ""
+        },
+        {
+          "name": "Makeitfuture",
+          "domain": "makeitfuture.com",
+          "logo": "/brands/comp-makeitfuture.png"
+        },
+        {
+          "name": "Symplytics",
+          "domain": "symplytics.com",
+          "logo": "/brands/comp-symplytics.png"
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Client history in one place",
+            "ko": "고객 이력이 한 곳에 남음"
+          },
+          "sub": {
+            "en": "client record",
+            "ko": "고객 기록"
+          },
+          "activity": {
+            "en": "Every purchase adds one record from WhatsApp, Sheets and orders, so staff see the last note before a visit.",
+            "ko": "구매할 때마다 와츠앱·시트·주문에서 만든 기록이 쌓여, 어느 직원이든 방문 전 최근 메모를 봅니다."
+          }
+        },
+        "children": [
+          {
+            "id": "capture",
+            "name": {
+              "en": "Capture from chat",
+              "ko": "채팅에서 수집"
+            },
+            "activity": {
+              "en": "Pull client notes and orders from WhatsApp and Sheets.",
+              "ko": "와츠앱·시트에서 고객 메모와 주문을 모읍니다."
+            },
+            "icon": "agent"
+          },
+          {
+            "id": "record",
+            "name": {
+              "en": "One client record",
+              "ko": "고객 기록 한 건"
+            },
+            "activity": {
+              "en": "Purchase history, preferences and the next follow-up.",
+              "ko": "구매 이력·취향·다음 연락 시점을 담습니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "staff-view",
+            "name": {
+              "en": "Staff view before visit",
+              "ko": "방문 전 직원 확인"
+            },
+            "activity": {
+              "en": "One mobile page shows the last notes.",
+              "ko": "모바일 한 페이지에서 최근 메모를 봅니다."
+            },
+            "icon": "send"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "One record per regular, filled from WhatsApp and orders.",
+              "ko": "와츠앱·주문에서 채워지는 단골별 공용 기록 하나."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Log from chat · staff view",
+              "ko": "채팅 수집 · 직원 화면"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Shared client log",
+              "ko": "공용 고객 기록"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "WhatsApp and Sheets import",
+                  "ko": "와츠앱·시트 가져오기"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "One record with history and preference",
+                  "ko": "이력·취향이 담긴 기록 하나"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Mobile page for staff before a visit",
+                  "ko": "방문 전 직원용 모바일 페이지"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · loyalty points view",
+                  "ko": "나중 · 적립 포인트 화면"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "How many regulars have a filled record?",
+              "ko": "단골 중 기록이 채워진 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Regulars with a record",
+              "ko": "기록이 있는 단골"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Record coverage",
+              "ko": "기록 확보율"
+            },
+            "cardDesc": {
+              "en": "Regulars with history and preference.",
+              "ko": "이력과 취향이 있는 단골 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Regulars with history and preference",
+                  "ko": "이력·취향이 있는 단골"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with the paper notebook",
+                  "ko": "종이 수첩과 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · notes copied wrongly",
+                  "ko": "가드레일 · 잘못 복사된 메모"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Run in three stores for six weeks.",
+              "ko": "매장 3곳에서 6주 동안 진행합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "3 stores · 6 weeks",
+              "ko": "매장 3곳 · 6주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Three-store pilot",
+              "ko": "매장 3곳 파일럿"
+            },
+            "cardDesc": {
+              "en": "Six weeks, one record per regular.",
+              "ko": "6주, 단골마다 기록 하나."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Import chats and orders for 3 stores",
+                  "ko": "매장 3곳의 채팅·주문 가져오기"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Count records filled per regular",
+                  "ko": "단골별 기록 충실도 기록"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if staff open it before visits",
+                  "ko": "방문 전에 직원이 열면 확대"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Import pulls private messages.",
+              "ko": "사적인 메시지까지 가져올 수 있음."
+            },
+            "fix": {
+              "en": "Keep only purchase-related lines.",
+              "ko": "구매 관련 대화만 남깁니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Staff skip the mobile page.",
+              "ko": "직원이 모바일 페이지를 안 볼 수 있음."
+            },
+            "fix": {
+              "en": "Show the last note at check-in.",
+              "ko": "접객 시 최근 메모를 먼저 띄웁니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "WhatsApp notes, Sheets and orders feed one client record, and any staff member sees the latest note and next follow-up before the next visit.",
+          "ko": "와츠앱 메모, 시트, 주문이 하나의 고객 기록으로 모이고, 다음 방문 전에 어느 직원이든 최근 메모와 다음 연락 시점을 봅니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Connect WhatsApp, Sheets, orders",
+              "ko": "와츠앱·시트·주문 연결"
+            },
+            "description": {
+              "en": "The shop grants access to its WhatsApp Business export, Sheets and order list.",
+              "ko": "매장의 와츠앱 비즈니스 내보내기, 시트, 주문 목록에 접근 권한을 받습니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Build one record per regular",
+              "ko": "단골마다 기록 한 건 생성"
+            },
+            "description": {
+              "en": "Each purchase adds a record: what was bought, preferences and the next follow-up date.",
+              "ko": "구매마다 무엇을 샀고 어떤 취향인지, 다음 연락 날짜가 기록에 쌓입니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Staff check record before visits",
+              "ko": "방문 전 직원이 기록 확인"
+            },
+            "description": {
+              "en": "A mobile page shows the last notes and the next follow-up date before the client arrives.",
+              "ko": "고객이 오기 전에 모바일 페이지로 최근 메모와 다음 연락 날짜를 봅니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "visit",
+            "type": "page",
+            "label": {
+              "en": "Next visit",
+              "ko": "다음 방문"
+            },
+            "note": {
+              "en": "walk-in or booked",
+              "ko": "예약 또는 방문"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q_known",
+            "type": "logic",
+            "label": {
+              "en": "Client known?",
+              "ko": "아는 고객인가?"
+            },
+            "note": {
+              "en": "Search one page",
+              "ko": "한 페이지에서 검색"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "served",
+            "type": "page",
+            "label": {
+              "en": "Served with history",
+              "ko": "이력 보고 응대"
+            },
+            "note": {
+              "en": "Last note + preference",
+              "ko": "최근 메모·취향"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "sync",
+            "type": "automation",
+            "label": {
+              "en": "Chat and order sync",
+              "ko": "채팅·주문 동기화"
+            },
+            "note": {
+              "en": "WhatsApp · Sheets",
+              "ko": "와츠앱 · 시트"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "record",
+            "type": "page",
+            "label": {
+              "en": "Client record",
+              "ko": "고객 기록"
+            },
+            "note": {
+              "en": "History · preference",
+              "ko": "이력·취향"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "note",
+            "type": "action",
+            "label": {
+              "en": "Add staff note",
+              "ko": "직원 메모 추가"
+            },
+            "note": {
+              "en": "One line after visit",
+              "ko": "방문 뒤 한 줄"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "q_more",
+            "type": "logic",
+            "label": {
+              "en": "Next visit booked?",
+              "ko": "다음 방문 예약됐나?"
+            },
+            "note": {
+              "en": "From the note",
+              "ko": "메모에서 확인"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "follow",
+            "type": "page",
+            "label": {
+              "en": "Next follow-up",
+              "ko": "다음 연락 예정"
+            },
+            "note": {
+              "en": "Date + reminder",
+              "ko": "날짜·알림"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "visit",
+            "to": "q_known"
+          },
+          {
+            "from": "q_known",
+            "to": "served",
+            "mark": "yes"
+          },
+          {
+            "from": "q_known",
+            "to": "record",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "record",
+            "to": "note"
+          },
+          {
+            "from": "note",
+            "to": "q_more"
+          },
+          {
+            "from": "q_more",
+            "to": "served",
+            "mark": "yes"
+          },
+          {
+            "from": "q_more",
+            "to": "follow",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "note",
+            "to": "sync",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Regulars with a record",
+            "ko": "기록이 있는 단골 비율"
+          },
+          "activity": {
+            "en": "Share of repeat clients with a filled record.",
+            "ko": "단골 고객 중 기록이 채워진 비율을 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-sheet",
+            "name": {
+              "en": "Weekly record check",
+              "ko": "주간 기록 점검"
+            },
+            "activity": {
+              "en": "Count clients with history, preference and next date.",
+              "ko": "이력·취향·다음 날짜가 모두 있는 고객을 셉니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Store manager digest",
+              "ko": "매장 관리자 요약"
+            },
+            "activity": {
+              "en": "Send each store a weekly digest in Slack.",
+              "ko": "매장별 주간 요약을 Slack으로 보냅니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-calendar",
+            "name": {
+              "en": "Follow-up reminders",
+              "ko": "연락 예정 알림"
+            },
+            "activity": {
+              "en": "Put each next follow-up on the store calendar.",
+              "ko": "다음 연락 시점을 매장 캘린더에 올립니다."
+            },
+            "integration": "calendar"
+          },
+          {
+            "id": "track-gmail",
+            "name": {
+              "en": "Client follow-up email",
+              "ko": "고객 연락 메일"
+            },
+            "activity": {
+              "en": "Draft the follow-up email from the last note.",
+              "ko": "최근 메모로 고객 연락 메일 초안을 만듭니다."
+            },
+            "integration": "gmail"
+          }
+        ]
+      }
+    },
+    {
+      "id": "followup-agent",
+      "topic": {
+        "en": "Client follow-up",
+        "ko": "고객 후속 연락"
+      },
+      "title": {
+        "en": "Agent drafts the next follow-up",
+        "ko": "Agent가 다음 연락 초안 작성"
+      },
+      "problem": {
+        "en": "After a visit or order, nobody has time to write the next follow-up, so regulars drift away.",
+        "ko": "방문·주문 뒤 다음 연락을 쓸 시간이 없어 단골이 조용히 떠납니다."
+      },
+      "feature": {
+        "en": "From the client record, an agent writes the next follow-up and books the send date.",
+        "ko": "고객 기록으로 Agent가 다음 연락을 쓰고, 보낼 날짜를 캘린더에 올립니다."
+      },
+      "how": [
+        {
+          "en": "The client record says what was bought and when to reach out.",
+          "ko": "고객 기록에 무엇을 샀고 언제 연락할지 적혀 있습니다."
+        },
+        {
+          "en": "An agent drafts a short personal message for the staff to approve.",
+          "ko": "Agent가 짧고 개인적인 메시지 초안을 써서 직원 확인을 받습니다."
+        },
+        {
+          "en": "On the date, the message is sent and the record is updated.",
+          "ko": "정해진 날에 메시지를 보내고 기록을 갱신합니다."
+        }
+      ],
+      "flow": {
+        "en": "Client record → Draft follow-up → Staff approve → Send",
+        "ko": "고객 기록 → 연락 초안 → 직원 승인 → 발송"
+      },
+      "success": {
+        "en": "Follow-ups sent on time",
+        "ko": "제때 보낸 연락 비율"
+      },
+      "validation": {
+        "en": "2 stores · 6 weeks",
+        "ko": "매장 2곳 · 6주"
+      },
+      "planTask": {
+        "id": "pm-followup-agent",
+        "en": "Launch the follow-up drafting agent",
+        "ko": "후속 연락 초안 Agent 출시",
+        "kind": "building",
+        "phase": 2,
+        "start": 42,
+        "end": 58,
+        "stepsEn": [
+          "Draft follow-up messages from the client record.",
+          "Add staff approval before anything is sent."
+        ],
+        "stepsKo": [
+          "고객 기록으로 연락 초안을 만듭니다.",
+          "보내기 전에 직원 승인 단계를 넣습니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "Agent drafts next follow-up",
+          "ko": "Agent가 연락 초안"
+        },
+        "problem": {
+          "en": "Staff never have time to write the next follow-up.",
+          "ko": "다음 연락을 쓸 시간이 항상 부족합니다."
+        },
+        "opportunity": {
+          "en": "Record-based drafts with a send date.",
+          "ko": "기록으로 초안을 쓰고 보낼 날짜를 잡습니다."
+        },
+        "detail": {
+          "en": "On Reddit, a luxury shop said client details sit in chat apps and memory. With an agent drafting the next follow-up, they can stay in touch.",
+          "ko": "레딧에서 럭셔리 매장이 고객 정보가 채팅앱과 직원 기억에만 있다고 했습니다. 이에 따라, 다음 연락 초안을 쓰는 해결책을 통해 기억에 기대지 않고 단골과 연락을 이어갈 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-rocket.svg",
+      "competitors": [
+        {
+          "name": "HubSpot",
+          "domain": "hubspot.com",
+          "logo": ""
+        },
+        {
+          "name": "Makeitfuture",
+          "domain": "makeitfuture.com",
+          "logo": "/brands/comp-makeitfuture.png"
+        },
+        {
+          "name": "XenonDev",
+          "domain": "xenondev.com",
+          "logo": "/brands/comp-xenondev.png"
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Follow-ups go out on time",
+            "ko": "후속 연락을 제때 보냄"
+          },
+          "sub": {
+            "en": "draft and send",
+            "ko": "초안과 발송"
+          },
+          "activity": {
+            "en": "From the client record, an agent drafts the next follow-up and staff approve the send date.",
+            "ko": "고객 기록으로 Agent가 다음 연락 초안을 쓰고, 직원이 승인하면 보낼 날짜가 캘린더에 잡힙니다."
+          }
+        },
+        "children": [
+          {
+            "id": "draft",
+            "name": {
+              "en": "Agent drafts message",
+              "ko": "Agent가 메시지 초안"
+            },
+            "activity": {
+              "en": "Writes two lines from the last purchase and note.",
+              "ko": "최근 구매와 메모로 두 줄을 씁니다."
+            },
+            "icon": "agent"
+          },
+          {
+            "id": "approve",
+            "name": {
+              "en": "Staff approves",
+              "ko": "직원 승인"
+            },
+            "activity": {
+              "en": "One tap to edit or approve before sending.",
+              "ko": "보내기 전에 한 번 눌러 고치거나 승인합니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "send",
+            "name": {
+              "en": "Send and update record",
+              "ko": "발송·기록 갱신"
+            },
+            "activity": {
+              "en": "Sends on the date and logs it in the record.",
+              "ko": "정해진 날에 보내고 기록에 남깁니다."
+            },
+            "icon": "send"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Agent drafts the follow-up, staff approve, the date is booked.",
+              "ko": "Agent가 초안을 쓰고 직원이 승인하면 날짜가 잡힙니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Draft · approve · schedule",
+              "ko": "초안 · 승인 · 일정"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Follow-up drafting agent",
+              "ko": "연락 초안 Agent"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Draft written from the client record",
+                  "ko": "고객 기록으로 쓰는 초안"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "One-tap staff approval",
+                  "ko": "한 번 누르는 직원 승인"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Send date on the calendar",
+                  "ko": "캘린더에 보낼 날짜 등록"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · auto-send after 4 hours",
+                  "ko": "나중 · 4시간 뒤 자동 발송"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "How many due follow-ups go out on time?",
+              "ko": "예정된 연락 중 제때 나간 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Sent on time",
+              "ko": "제때 발송"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "On-time send rate",
+              "ko": "제때 발송 비율"
+            },
+            "cardDesc": {
+              "en": "Due follow-ups sent on the date.",
+              "ko": "예정일에 보낸 연락 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Due follow-ups sent on the date",
+                  "ko": "예정일에 보낸 연락"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with manual reminders",
+                  "ko": "수동 알림과 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · drafts edited or rejected",
+                  "ko": "가드레일 · 수정·거절된 초안"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Run in two stores for six weeks.",
+              "ko": "매장 2곳에서 6주 동안 진행합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "2 stores · 6 weeks",
+              "ko": "매장 2곳 · 6주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Two-store pilot",
+              "ko": "매장 2곳 파일럿"
+            },
+            "cardDesc": {
+              "en": "Six weeks, drafts on every follow-up.",
+              "ko": "6주, 모든 연락에 초안 적용."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Draft 50 follow-ups for 2 stores",
+                  "ko": "매장 2곳의 연락 50건 초안 작성"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Track approval and send dates",
+                  "ko": "승인과 발송일 기록"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if on-time sends beat manual",
+                  "ko": "제때 발송이 수동보다 많으면 확대"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Generic drafts feel impersonal.",
+              "ko": "상투적인 초안은 개인적이지 않음."
+            },
+            "fix": {
+              "en": "Start from the last purchase note.",
+              "ko": "최근 구매 메모에서 출발합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "A wrong message goes out.",
+              "ko": "잘못된 메시지가 나갈 수 있음."
+            },
+            "fix": {
+              "en": "Staff approval is always required.",
+              "ko": "직원 승인을 항상 거칩니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "From the client record, an agent drafts the next follow-up, staff approve it with one tap, and the message goes out on the planned date.",
+          "ko": "고객 기록으로 Agent가 다음 연락 초안을 쓰고, 직원이 한 번 눌러 승인하면 정해진 날에 메시지가 나갑니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Record says when to reach out",
+              "ko": "기록이 연락 시점을 알려줌"
+            },
+            "description": {
+              "en": "The client record holds the next follow-up date; when it arrives, a draft is requested.",
+              "ko": "고객 기록에 다음 연락 날짜가 있고, 그날이 되면 초안을 요청합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Agent drafts, staff approve",
+              "ko": "Agent 초안·직원 승인"
+            },
+            "description": {
+              "en": "The agent writes two personal lines from the last purchase and note; staff edit or approve with one tap.",
+              "ko": "Agent가 최근 구매와 메모로 두 줄을 쓰고, 직원은 한 번 눌러 고치거나 승인합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Send and log the result",
+              "ko": "발송하고 결과 기록"
+            },
+            "description": {
+              "en": "On the planned date the message is sent and the client record is updated.",
+              "ko": "정해진 날에 메시지를 보내고 고객 기록을 갱신합니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "due",
+            "type": "page",
+            "label": {
+              "en": "Follow-up due",
+              "ko": "연락 예정"
+            },
+            "note": {
+              "en": "From client record",
+              "ko": "고객 기록에서"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q_ok",
+            "type": "logic",
+            "label": {
+              "en": "Draft approved?",
+              "ko": "초안 승인됐나?"
+            },
+            "note": {
+              "en": "One tap by staff",
+              "ko": "직원이 한 번"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "sent",
+            "type": "page",
+            "label": {
+              "en": "Sent on time",
+              "ko": "제때 발송"
+            },
+            "note": {
+              "en": "Logged in record",
+              "ko": "기록에 남김"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "draft",
+            "type": "automation",
+            "label": {
+              "en": "Agent drafts",
+              "ko": "Agent 초안 작성"
+            },
+            "note": {
+              "en": "From the record",
+              "ko": "기록으로 작성"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "review",
+            "type": "page",
+            "label": {
+              "en": "Staff review",
+              "ko": "직원 검토"
+            },
+            "note": {
+              "en": "Edit or approve",
+              "ko": "고치거나 승인"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "approve",
+            "type": "action",
+            "label": {
+              "en": "Staff approves",
+              "ko": "직원 승인"
+            },
+            "note": {
+              "en": "One tap",
+              "ko": "한 번 누름"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "q_more",
+            "type": "logic",
+            "label": {
+              "en": "Send on the date?",
+              "ko": "날짜에 보내나?"
+            },
+            "note": {
+              "en": "Check the draft",
+              "ko": "초안 확인"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "hold",
+            "type": "page",
+            "label": {
+              "en": "Hold next day",
+              "ko": "다음 날로 보류"
+            },
+            "note": {
+              "en": "If staff edits",
+              "ko": "직원이 고치면"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "due",
+            "to": "q_ok"
+          },
+          {
+            "from": "q_ok",
+            "to": "sent",
+            "mark": "yes"
+          },
+          {
+            "from": "q_ok",
+            "to": "review",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "review",
+            "to": "approve"
+          },
+          {
+            "from": "approve",
+            "to": "q_more"
+          },
+          {
+            "from": "q_more",
+            "to": "sent",
+            "mark": "yes"
+          },
+          {
+            "from": "q_more",
+            "to": "hold",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "approve",
+            "to": "draft",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Follow-ups sent on time",
+            "ko": "제때 보낸 연락 비율"
+          },
+          "activity": {
+            "en": "Share of due follow-ups approved and sent on the date.",
+            "ko": "예정된 연락 중 제때 승인·발송된 비율을 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-gmail",
+            "name": {
+              "en": "Draft and send email",
+              "ko": "메일 초안·발송"
+            },
+            "activity": {
+              "en": "Draft in Gmail and send after approval.",
+              "ko": "Gmail에 초안을 만들고 승인 뒤 발송합니다."
+            },
+            "integration": "gmail"
+          },
+          {
+            "id": "track-calendar",
+            "name": {
+              "en": "Follow-up calendar",
+              "ko": "연락 일정"
+            },
+            "activity": {
+              "en": "Put the send date on Google Calendar.",
+              "ko": "보낼 날짜를 Google Calendar에 올립니다."
+            },
+            "integration": "calendar"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Approval queue",
+              "ko": "승인 대기 알림"
+            },
+            "activity": {
+              "en": "Ping staff in Slack when a draft is ready.",
+              "ko": "초안이 준비되면 Slack으로 직원에게 알립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "Draft A/B",
+              "ko": "초안 비교"
+            },
+            "activity": {
+              "en": "Compare agent drafts with staff-written messages.",
+              "ko": "Agent 초안과 직원 작성 메시지를 비교합니다."
+            },
+            "icon": "flask"
+          }
+        ]
+      }
+    }
+  ]
+}

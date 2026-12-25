@@ -1,0 +1,218 @@
+{
+  "collectedAt": "2026-12-23",
+  "source": "Project Scout — live Freelancer.com projects + SAM.gov + UK Contracts Finder notices",
+  "sample": {
+    "scanned": 682,
+    "relevant": 153,
+    "tracked": 29
+  },
+  "monthly": {
+    "metric": "n8n npm downloads",
+    "metricKo": "n8n npm 다운로드",
+    "sourceUrl": "https://www.npmjs.com/package/n8n",
+    "api": "https://api.npmjs.org/downloads/range/2025-12-01:2026-12-22/n8n",
+    "months": [
+      {
+        "period": "2025-12",
+        "visits": 262127
+      },
+      {
+        "period": "2026-01",
+        "visits": 467443
+      },
+      {
+        "period": "2026-02",
+        "visits": 296071
+      },
+      {
+        "period": "2026-03",
+        "visits": 336047
+      },
+      {
+        "period": "2026-04",
+        "visits": 316266
+      },
+      {
+        "period": "2026-05",
+        "visits": 362714
+      },
+      {
+        "period": "2026-06",
+        "visits": 326955
+      },
+      {
+        "period": "2026-07",
+        "visits": 387700
+      },
+      {
+        "period": "2026-08",
+        "visits": 585662
+      },
+      {
+        "period": "2026-09",
+        "visits": 425022
+      },
+      {
+        "period": "2026-10",
+        "visits": 663225
+      },
+      {
+        "period": "2026-11",
+        "visits": 508990
+      }
+    ],
+    "target": 750000,
+    "targetNote": "Proposed 90-day target for monthly n8n downloads (+47% on Nov 2026)",
+    "targetNoteKo": "월간 n8n 다운로드 90일 제안 목표 (2026년 11월 대비 +47%)"
+  },
+  "industries": [
+    {
+      "id": "technology",
+      "en": "Technology",
+      "ko": "기술·SaaS",
+      "count": 10,
+      "share": 34.5
+    },
+    {
+      "id": "e-commerce",
+      "en": "E-commerce",
+      "ko": "이커머스",
+      "count": 7,
+      "share": 24.1
+    },
+    {
+      "id": "professional-services",
+      "en": "Professional services",
+      "ko": "전문 서비스",
+      "count": 5,
+      "share": 17.2
+    },
+    {
+      "id": "public-sector",
+      "en": "Public sector",
+      "ko": "공공 부문",
+      "count": 3,
+      "share": 10.3
+    },
+    {
+      "id": "other",
+      "en": "Other",
+      "ko": "기타",
+      "count": 4,
+      "share": 13.8
+    }
+  ],
+  "industryGaps": {
+    "en": "Named in the posting, 0 of 29 tracked projects",
+    "ko": "공고에 명시된 산업, 추적 프로젝트 29건 중 0건",
+    "rows": [
+      {
+        "en": "Real estate",
+        "ko": "부동산",
+        "count": 0
+      },
+      {
+        "en": "Fintech",
+        "ko": "핀테크",
+        "count": 0
+      },
+      {
+        "en": "Hospitality",
+        "ko": "호스피탈리티",
+        "count": 0
+      },
+      {
+        "en": "Luxury",
+        "ko": "럭셔리",
+        "count": 0
+      }
+    ]
+  },
+  "workflows": [
+    {
+      "en": "AI & LLM workflows",
+      "ko": "AI·LLM 워크플로",
+      "count": 74,
+      "share": 48.4,
+      "shortEn": "AI/LLM",
+      "shortKo": "AI·LLM"
+    },
+    {
+      "en": "Platform integrations",
+      "ko": "플랫폼 연동",
+      "count": 39,
+      "share": 25.5,
+      "shortEn": "Integr.",
+      "shortKo": "연동"
+    },
+    {
+      "en": "Internal ops tooling",
+      "ko": "내부 운영 툴링",
+      "count": 19,
+      "share": 12.4,
+      "shortEn": "Ops",
+      "shortKo": "운영"
+    },
+    {
+      "en": "Reporting & analytics",
+      "ko": "리포팅·분석",
+      "count": 7,
+      "share": 4.6,
+      "shortEn": "Report",
+      "shortKo": "리포트"
+    },
+    {
+      "en": "CRM automation",
+      "ko": "CRM 자동화",
+      "count": 6,
+      "share": 3.9,
+      "shortEn": "CRM",
+      "shortKo": "CRM"
+    },
+    {
+      "en": "Data pipelines & scraping",
+      "ko": "데이터 파이프라인·수집",
+      "count": 6,
+      "share": 3.9,
+      "shortEn": "Data",
+      "shortKo": "데이터"
+    },
+    {
+      "en": "Lead routing & outreach",
+      "ko": "리드 라우팅·아웃리치",
+      "count": 1,
+      "share": 0.7,
+      "shortEn": "Leads",
+      "shortKo": "리드"
+    },
+    {
+      "en": "Client onboarding & booking",
+      "ko": "온보딩·예약 플로",
+      "count": 1,
+      "share": 0.7,
+      "shortEn": "Onboard",
+      "shortKo": "온보딩"
+    }
+  ],
+  "workflowNote": {
+    "en": "Primary workflow family per project (n=153 relevant live listings)",
+    "ko": "프로젝트별 주 워크플로 유형 (관련 공개 공고 153건)"
+  },
+  "stack": {
+    "ai": {
+      "count": 74,
+      "share": 48.4
+    },
+    "noCode": {
+      "count": 18,
+      "share": 11.8
+    },
+    "note": "Share of 153 live automation listings mentioning AI/LLM or n8n/Make/Zapier"
+  },
+  "budget": {
+    "stated": 27,
+    "total": 29,
+    "share": 93.1,
+    "target": 95
+  }
+}

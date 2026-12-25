@@ -1,0 +1,86 @@
+{
+  "collectedAt": "2026-12-23",
+  "source": "Competitor pricing pages",
+  "items": [
+    {
+      "name": "XRAY.Tech",
+      "domain": "xray.tech",
+      "url": "https://www.xray.tech/pricing",
+      "price": "$250/hr; $2,500 Solution Design Sprint; $15,000/mo managed; $3,000/seat training",
+      "noteEn": "Workflow automation consultancy (Zapier/Make/Airtable) that publishes a transparent rate card: design sprint, hourly blocks and a managed retainer.",
+      "noteKo": "Zapier·Make·Airtable 자동화 컨설팅사로, 설계 스프린트·시간제 블록·월 관리 리테일러 요금표를 투명하게 공개합니다."
+    },
+    {
+      "name": "Luhhu",
+      "domain": "luhhu.com",
+      "url": "https://luhhu.com/",
+      "price": "",
+      "noteEn": "Zapier Gold Solution Partner shop that builds and fixes Zapier automation for SMBs; 100+ clients helped, same-day quotes, no pricing published.",
+      "noteKo": "Zapier Gold 솔루션 파트너로 중소기업용 Zapier 자동화 구축·수리를 하며 100개 이상 고객을 지원했습니다. 당일 견적, 가격 비공개."
+    },
+    {
+      "name": "2V Automation",
+      "domain": "2vautomation.ai",
+      "url": "https://www.2vautomation.ai/pricing",
+      "price": "$2,000 discovery week; $6,000–$24,000 per process",
+      "noteEn": "n8n-first AI automation agency for $1M+ revenue businesses; every engagement starts with a paid discovery week and fixed-price process builds.",
+      "noteKo": "연매출 1M달러 이상 기업을 위한 n8n 전문 AI 자동화 대행사로, 유료 디스커버리 주간과 고정가 프로세스 구축으로 시작합니다."
+    },
+    {
+      "name": "flowmondo",
+      "domain": "flowmondo.com",
+      "url": "https://www.flowmondo.com/pricing",
+      "price": "£370–£5,000 per process; £199/session; £2,500/mo partnership; £395/mo",
+      "noteEn": "UK Zapier Platinum / Make partner agency selling fixed-price automation processes, sessions and an ongoing partnership retainer.",
+      "noteKo": "영국 기반 Zapier Platinum·Make 파트너 대행사로, 고정가 자동화 프로세스와 세션, 월 파트너십 리테일러를 판매합니다."
+    },
+    {
+      "name": "CloudMotiv",
+      "domain": "cloudmotiv.ai",
+      "url": "https://cloudmotiv.ai/pricing",
+      "price": "From $1,500 first workflow; $5,000–$20,000 multi-workflow; $500/mo support",
+      "noteEn": "AI consulting for 10–500 person SMBs in legal, healthcare, accounting, real estate and construction; free 30-minute audit, then a fixed quote.",
+      "noteKo": "법무·헬스케어·회계·부동산·건설 분야 10~500인 중소기업 대상 AI 컨설팅으로, 무료 30분 감사 후 고정가 견적을 제시합니다."
+    },
+    {
+      "name": "AutomateNexus",
+      "domain": "automatenexus.com",
+      "url": "https://automatenexus.com/pricing",
+      "price": "$500 pilot; $3,500–$7,500 per system; $350/mo optional",
+      "noteEn": "Productised AI automation agency for small businesses: $500 pilot, speed-to-lead and 'paper-to-paid' systems on Zapier, Make or n8n.",
+      "noteKo": "중소기업용 상품화된 AI 자동화 대행사로, 500달러 파일럿과 스피드투리드·페이퍼투페이드 시스템(Zapier·Make·n8n)을 제공합니다."
+    },
+    {
+      "name": "Automaly",
+      "domain": "automaly.io",
+      "url": "https://automaly.io/pricing",
+      "price": "£5,000 assessment; £10,000 build; £2,000/mo fractional AI lead; £250/mo monitoring",
+      "noteEn": "UK AI & automation consultancy for growing businesses and B2B sales teams; ROI assessment credited against the build, plus a monthly senior AI lead.",
+      "noteKo": "영국 AI·자동화 컨설팅사로 ROI 진단비를 구축비에 크레딧하고, 월 단위 시니어 AI 리드 파트타임 옵션을 제공합니다."
+    },
+    {
+      "name": "XenonDev",
+      "domain": "xenondev.com",
+      "url": "https://xenondev.com/pricing",
+      "price": "From $3,000 per workflow; AI agents from $8,000; custom software from $20,000",
+      "noteEn": "Offshore AI automation and product development company (listed as Lahore, Pakistan–based) selling fixed-start workflow builds, AI agents and custom software.",
+      "noteKo": "라호르(파키스탄) 기반으로 소개되는 오프쇼어 AI 자동화·제품 개발사로, 워크플로 구축·AI 에이전트·커스텀 소프트웨어를 고정 시작가로 판매합니다."
+    },
+    {
+      "name": "Makeitfuture",
+      "domain": "makeitfuture.com",
+      "url": "https://www.makeitfuture.com/solutions/make-com-expert-partner",
+      "price": "",
+      "noteEn": "Make.com Platinum partner and n8n expert partner doing CRM/ERP and AI agent builds across Make, n8n, Airtable, Zapier and HubSpot; pricing on request.",
+      "noteKo": "Make.com 플래티넘·n8n 파트너로 Make·n8n·Airtable·Zapier·HubSpot 전반의 CRM·ERP·AI 에이전트 구축을 하며 가격은 문의 시 제공합니다."
+    },
+    {
+      "name": "Symplytics",
+      "domain": "symplytics.com",
+      "url": "https://symplytics.com/",
+      "price": "",
+      "noteEn": "Toronto-based n8n Expert Partner selling a 'company brain' and build sprints to manufacturers, distributors and logistics firms; no published pricing.",
+      "noteKo": "토론토 기반 n8n 엑스퍼트 파트너로 제조·유통·물류 기업에 '컴퍼니 브레인'과 구축 스프린트를 판매하며 가격은 비공개입니다."
+    }
+  ]
+}

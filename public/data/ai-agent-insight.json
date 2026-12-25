@@ -1,0 +1,21 @@
+{
+  "collectedAt": "2026-12-24",
+  "insightEn": "Competitors are moving from custom builds to fixed-scope packages and published ROI cases, while the industries SA Media already serves (hospitality, e-commerce, real estate) show the lowest measured AI use and the most manual-sync complaints. The gap is not demand — it is a packaged offer with proof.",
+  "insightKo": "경쟁사는 맞춤 구축에서 고정가 패키지와 공개된 ROI 사례로 이동하고 있고, SA Media의 고객 산업(호스피탈리티·이커머스·부동산)은 측정된 AI 활용도가 가장 낮고 수작업 동기화 불만이 가장 많은 곳입니다. 부족한 것은 수요가 아니라 증거가 붙은 패키지 제안입니다.",
+  "suggestions": [
+    {
+      "id": "A",
+      "titleEn": "Package hotel channel sync and store-to-accounting as fixed-price offers",
+      "titleKo": "호텔 채널 동기화·스토어→회계 동기화를 고정가 상품으로 묶기",
+      "bodyEn": "Both complaints repeat across collected public posts. Sell them as scoped, fixed-price builds with a monitoring retainer.",
+      "bodyKo": "수집된 공개 글에서 두 문제가 반복됩니다. 범위와 가격이 정해진 구축에 모니터링 리테이너를 붙여 판매하세요."
+    },
+    {
+      "id": "B",
+      "titleEn": "Publish one quantified client case in a new vertical first",
+      "titleKo": "새 버티컬에서 수치가 붙은 고객 사례 하나를 먼저 공개",
+      "bodyEn": "XenonDev and Symplytics already publish before/after numbers in HR and finance. Pick one vertical, such as onboarding, and lead with a measured result.",
+      "bodyKo": "XenonDev·Symplytics가 HR·재무에서 전후 수치 사례를 먼저 내고 있습니다. 온보딩 같은 버티컬 하나를 골라 측정 결과로 먼저 진입하세요."
+    }
+  ]
+}

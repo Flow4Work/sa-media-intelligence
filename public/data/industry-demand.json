@@ -1,0 +1,60 @@
+{
+  "collectedAt": "2026-12-24",
+  "source": "U.S. Census Bureau — Business Trends and Outlook Survey (BTOS)",
+  "sourceUrl": "https://www.census.gov/hfp/btos/downloads/Sector.xlsx",
+  "period": "2026.11",
+  "periodNote": "Business Trends and Outlook Survey, 16–29 Nov 2026 wave (published 17 Dec 2026)",
+  "definition": "Share of U.S. businesses (all sizes, private sector) that answered Yes to: \"In the last two weeks, did this business use Super Intelligence or SI (formerly referred to as Artificial Intelligence or AI) in any of its business functions?\" by NAICS sector. National all-business average in the same wave: 24.7% (National.xlsx). BTOS asks about use in the prior two weeks, not firm-wide adoption.",
+  "definitionKo": "미국 민간기업(규모 무관)이 최근 2주간 '업무 기능에 AI(현재 명칭은 Super Intelligence/SI, 구 AI)를 사용했는가'라는 질문에 '예'라고 답한 비율을 NAICS 산업별로 집계. 같은 회차 전국 평균은 24.7%(National.xlsx). 특정 시점 도입률이 아니라 직전 2주 사용률.",
+  "nationalAverage": 24.7,
+  "industries": [
+    {
+      "id": "technology",
+      "en": "Technology",
+      "ko": "테크·정보통신",
+      "value": 48.7,
+      "note": "NAICS 51 Information - share of businesses that used AI (SI) in any business function in the last two weeks. Highest of all BTOS sectors.",
+      "noteKo": "NAICS 51 정보업 - 최근 2주간 업무에 AI(SI)를 사용한 기업 비율. BTOS 섹터 중 최고치."
+    },
+    {
+      "id": "professional-services",
+      "en": "Professional services",
+      "ko": "전문 서비스",
+      "value": 43.2,
+      "note": "NAICS 54 Professional, scientific, and technical services - share of businesses that used AI (SI) in any business function in the last two weeks.",
+      "noteKo": "NAICS 54 전문·과학·기술 서비스업 - 최근 2주간 업무에 AI(SI)를 사용한 기업 비율."
+    },
+    {
+      "id": "financial-services",
+      "en": "Financial services",
+      "ko": "금융·핀테크",
+      "value": 36.5,
+      "note": "NAICS 52 Finance and insurance - share of businesses that used AI (SI) in any business function in the last two weeks. Fintech is inside this sector (BTOS does not split fintech separately).",
+      "noteKo": "NAICS 52 금융 및 보험업 - 최근 2주간 업무에 AI(SI)를 사용한 기업 비율. 핀테크는 이 섹터에 포함(별도 구분 없음)."
+    },
+    {
+      "id": "real-estate",
+      "en": "Real estate",
+      "ko": "부동산",
+      "value": 29.9,
+      "note": "NAICS 53 Real estate and rental and leasing - share of businesses that used AI (SI) in any business function in the last two weeks. Sector label includes rental and leasing.",
+      "noteKo": "NAICS 53 부동산 및 임대업 - 최근 2주간 업무에 AI(SI)를 사용한 기업 비율. 임대업이 포함된 섹터 수치."
+    },
+    {
+      "id": "ecommerce-retail",
+      "en": "E-commerce & retail",
+      "ko": "이커머스·리테일",
+      "value": 20.2,
+      "note": "NAICS 44-45 Retail trade - share of businesses that used AI (SI) in any business function in the last two weeks. Covers store-based and online retailers; BTOS publishes no separate e-commerce-only AI rate.",
+      "noteKo": "NAICS 44-45 소매업 - 최근 2주간 업무에 AI(SI)를 사용한 기업 비율. 오프라인·온라인 소매업을 모두 포함하며 이커머스만 따로 집계한 AI 사용률은 BTOS에 없음."
+    },
+    {
+      "id": "hospitality",
+      "en": "Hospitality",
+      "ko": "호스피탈리티",
+      "value": 12,
+      "note": "NAICS 72 Accommodation and food services - share of businesses that used AI (SI) in any business function in the last two weeks. Hotels and restaurants combined; hotels-only not published separately in BTOS.",
+      "noteKo": "NAICS 72 숙박 및 음식점업 - 최근 2주간 업무에 AI(SI)를 사용한 기업 비율. 호텔+외식 통합 수치이며 호텔만 따로 공표되지 않음."
+    }
+  ]
+}

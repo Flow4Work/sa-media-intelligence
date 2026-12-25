@@ -1,0 +1,21 @@
+{
+  "brand": "SA Media",
+  "domain": "samedia.io",
+  "markets": [
+    "US",
+    "EU"
+  ],
+  "jobRole": "Automation Engineer",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-23T14:45:22.213Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}

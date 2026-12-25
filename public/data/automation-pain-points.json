@@ -1,0 +1,83 @@
+{
+  "collectedAt": "2026-12-23",
+  "total": 31,
+  "source": "Trustpilot low-star reviews of automation platforms",
+  "sourceUrl": "https://www.trustpilot.com/",
+  "companies": {
+    "Zapier": 6,
+    "Make": 7,
+    "n8n": 6,
+    "IFTTT": 6,
+    "Pabbly": 6
+  },
+  "topics": [
+    {
+      "id": "pricing",
+      "en": "Billing & cancellations",
+      "ko": "요금·해지",
+      "count": 14,
+      "share": 45.2
+    },
+    {
+      "id": "reliability",
+      "en": "Reliability",
+      "ko": "안정성",
+      "count": 6,
+      "share": 19.4
+    },
+    {
+      "id": "trust",
+      "en": "Trust",
+      "ko": "신뢰",
+      "count": 5,
+      "share": 16.1
+    },
+    {
+      "id": "support",
+      "en": "Support response",
+      "ko": "고객 지원",
+      "count": 4,
+      "share": 12.9
+    },
+    {
+      "id": "onboarding",
+      "en": "Onboarding",
+      "ko": "온보딩",
+      "count": 1,
+      "share": 3.2
+    },
+    {
+      "id": "value",
+      "en": "Value",
+      "ko": "가성비",
+      "count": 1,
+      "share": 3.2
+    }
+  ],
+  "quotes": [
+    {
+      "company": "Pabbly",
+      "rating": 1,
+      "date": "2026-12-17",
+      "en": "A Pabbly Subscription Billing customer says their API key was exposed in a December 2026 security incident and logs could not show whether customer data was read.",
+      "ko": "Pabbly Subscription Billing 사용자가 2026년 12월 보안 사고로 API 키가 노출됐고 고객 데이터 조회 여부조차 확인되지 않았다고 주장한다.",
+      "url": "https://www.trustpilot.com/review/www.pabbly.com"
+    },
+    {
+      "company": "Zapier",
+      "rating": 1,
+      "date": "2026-12-08",
+      "en": "A charity says its annual subscription auto-renewed and Zapier refused a refund even though they contacted support within 48 hours.",
+      "ko": "자선단체가 연간 구독 자동 갱신 후 48시간 안에 연락했는데도 환불을 거부당했다고 전한다.",
+      "url": "https://www.trustpilot.com/review/zapier.com"
+    },
+    {
+      "company": "Pabbly",
+      "rating": 2,
+      "date": "2026-11-30",
+      "en": "A buyer says Pabbly is buggy, a lifetime Black Friday deal turned into an annual plan and support refused a refund on the renewal.",
+      "ko": "Pabbly가 버그투성이고 블랙프라이데이 평생 요금제가 연간 결제로 바뀌었으며 갱신 환불도 거부당했다고 한다.",
+      "url": "https://www.trustpilot.com/review/www.pabbly.com"
+    }
+  ]
+}

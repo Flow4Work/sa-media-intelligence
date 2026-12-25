@@ -1,0 +1,636 @@
+{
+  "checkedAt": "2026-12-23",
+  "contentPages": [
+    [
+      "SA Media — Global Marketing Agency & Media Firm",
+      "SA Media 홈 — 글로벌 마케팅·미디어 대행사",
+      "https://www.samedia.io"
+    ],
+    [
+      "AI Development & Automation",
+      "AI 개발·자동화 서비스",
+      "https://www.samedia.io/services/ai-development-automation"
+    ],
+    [
+      "AI Agent Building",
+      "AI 에이전트 구축 서비스",
+      "https://www.samedia.io/services/ai-agent-building"
+    ],
+    [
+      "Email & CRM Automation",
+      "이메일·CRM 자동화 서비스",
+      "https://www.samedia.io/services/email-crm-automation"
+    ],
+    [
+      "Case Studies — 22 projects",
+      "케이스 스터디 22건",
+      "https://www.samedia.io/case-studies"
+    ],
+    [
+      "Partnerships — Strategic Partner Network",
+      "파트너십 — 전략 파트너 네트워크",
+      "https://www.samedia.io/partnerships"
+    ],
+    [
+      "Team — Leadership",
+      "팀 — 리더십",
+      "https://www.samedia.io/team"
+    ],
+    [
+      "Careers — Automation Engineer",
+      "채용 — Automation Engineer",
+      "https://www.samedia.io/careers/automation-engineer"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "XRAY.Tech",
+      "price": "$250/hr; $2,500 Solution Design Sprint; $15,000/mo managed; $3,000/seat training",
+      "free": [
+        "Workflow automation consultancy (Zapier/Make/Airtable) that publishes a transparent rate card: design sprint, hourly blocks and a managed retainer.",
+        "Zapier·Make·Airtable 자동화 컨설팅사로, 설계 스프린트·시간제 블록·월 관리 리테일러 요금표를 투명하게 공개합니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.xray.tech/pricing",
+      "note": [
+        "Workflow automation consultancy (Zapier/Make/Airtable) that publishes a transparent rate card: design sprint, hourly blocks and a managed retainer.",
+        "Zapier·Make·Airtable 자동화 컨설팅사로, 설계 스프린트·시간제 블록·월 관리 리테일러 요금표를 투명하게 공개합니다."
+      ]
+    },
+    {
+      "name": "Luhhu",
+      "price": "—",
+      "free": [
+        "Zapier Gold Solution Partner shop that builds and fixes Zapier automation for SMBs; 100+ clients helped, same-day quotes, no pricing published.",
+        "Zapier Gold 솔루션 파트너로 중소기업용 Zapier 자동화 구축·수리를 하며 100개 이상 고객을 지원했습니다. 당일 견적, 가격 비공개."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://luhhu.com/",
+      "note": [
+        "Zapier Gold Solution Partner shop that builds and fixes Zapier automation for SMBs; 100+ clients helped, same-day quotes, no pricing published.",
+        "Zapier Gold 솔루션 파트너로 중소기업용 Zapier 자동화 구축·수리를 하며 100개 이상 고객을 지원했습니다. 당일 견적, 가격 비공개."
+      ]
+    },
+    {
+      "name": "2V Automation",
+      "price": "$2,000 discovery week; $6,000–$24,000 per process",
+      "free": [
+        "n8n-first AI automation agency for $1M+ revenue businesses; every engagement starts with a paid discovery week and fixed-price process builds.",
+        "연매출 1M달러 이상 기업을 위한 n8n 전문 AI 자동화 대행사로, 유료 디스커버리 주간과 고정가 프로세스 구축으로 시작합니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.2vautomation.ai/pricing",
+      "note": [
+        "n8n-first AI automation agency for $1M+ revenue businesses; every engagement starts with a paid discovery week and fixed-price process builds.",
+        "연매출 1M달러 이상 기업을 위한 n8n 전문 AI 자동화 대행사로, 유료 디스커버리 주간과 고정가 프로세스 구축으로 시작합니다."
+      ]
+    },
+    {
+      "name": "flowmondo",
+      "price": "£370–£5,000 per process; £199/session; £2,500/mo partnership; £395/mo",
+      "free": [
+        "UK Zapier Platinum / Make partner agency selling fixed-price automation processes, sessions and an ongoing partnership retainer.",
+        "영국 기반 Zapier Platinum·Make 파트너 대행사로, 고정가 자동화 프로세스와 세션, 월 파트너십 리테일러를 판매합니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.flowmondo.com/pricing",
+      "note": [
+        "UK Zapier Platinum / Make partner agency selling fixed-price automation processes, sessions and an ongoing partnership retainer.",
+        "영국 기반 Zapier Platinum·Make 파트너 대행사로, 고정가 자동화 프로세스와 세션, 월 파트너십 리테일러를 판매합니다."
+      ]
+    },
+    {
+      "name": "CloudMotiv",
+      "price": "From $1,500 first workflow; $5,000–$20,000 multi-workflow; $500/mo support",
+      "free": [
+        "AI consulting for 10–500 person SMBs in legal, healthcare, accounting, real estate and construction; free 30-minute audit, then a fixed quote.",
+        "법무·헬스케어·회계·부동산·건설 분야 10~500인 중소기업 대상 AI 컨설팅으로, 무료 30분 감사 후 고정가 견적을 제시합니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://cloudmotiv.ai/pricing",
+      "note": [
+        "AI consulting for 10–500 person SMBs in legal, healthcare, accounting, real estate and construction; free 30-minute audit, then a fixed quote.",
+        "법무·헬스케어·회계·부동산·건설 분야 10~500인 중소기업 대상 AI 컨설팅으로, 무료 30분 감사 후 고정가 견적을 제시합니다."
+      ]
+    },
+    {
+      "name": "AutomateNexus",
+      "price": "$500 pilot; $3,500–$7,500 per system; $350/mo optional",
+      "free": [
+        "Productised AI automation agency for small businesses: $500 pilot, speed-to-lead and 'paper-to-paid' systems on Zapier, Make or n8n.",
+        "중소기업용 상품화된 AI 자동화 대행사로, 500달러 파일럿과 스피드투리드·페이퍼투페이드 시스템(Zapier·Make·n8n)을 제공합니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://automatenexus.com/pricing",
+      "note": [
+        "Productised AI automation agency for small businesses: $500 pilot, speed-to-lead and 'paper-to-paid' systems on Zapier, Make or n8n.",
+        "중소기업용 상품화된 AI 자동화 대행사로, 500달러 파일럿과 스피드투리드·페이퍼투페이드 시스템(Zapier·Make·n8n)을 제공합니다."
+      ]
+    },
+    {
+      "name": "Automaly",
+      "price": "£5,000 assessment; £10,000 build; £2,000/mo fractional AI lead; £250/mo monitoring",
+      "free": [
+        "UK AI & automation consultancy for growing businesses and B2B sales teams; ROI assessment credited against the build, plus a monthly senior AI lead.",
+        "영국 AI·자동화 컨설팅사로 ROI 진단비를 구축비에 크레딧하고, 월 단위 시니어 AI 리드 파트타임 옵션을 제공합니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://automaly.io/pricing",
+      "note": [
+        "UK AI & automation consultancy for growing businesses and B2B sales teams; ROI assessment credited against the build, plus a monthly senior AI lead.",
+        "영국 AI·자동화 컨설팅사로 ROI 진단비를 구축비에 크레딧하고, 월 단위 시니어 AI 리드 파트타임 옵션을 제공합니다."
+      ]
+    },
+    {
+      "name": "XenonDev",
+      "price": "From $3,000 per workflow; AI agents from $8,000; custom software from $20,000",
+      "free": [
+        "Offshore AI automation and product development company (listed as Lahore, Pakistan–based) selling fixed-start workflow builds, AI agents and custom software.",
+        "라호르(파키스탄) 기반으로 소개되는 오프쇼어 AI 자동화·제품 개발사로, 워크플로 구축·AI 에이전트·커스텀 소프트웨어를 고정 시작가로 판매합니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://xenondev.com/pricing",
+      "note": [
+        "Offshore AI automation and product development company (listed as Lahore, Pakistan–based) selling fixed-start workflow builds, AI agents and custom software.",
+        "라호르(파키스탄) 기반으로 소개되는 오프쇼어 AI 자동화·제품 개발사로, 워크플로 구축·AI 에이전트·커스텀 소프트웨어를 고정 시작가로 판매합니다."
+      ]
+    },
+    {
+      "name": "Makeitfuture",
+      "price": "—",
+      "free": [
+        "Make.com Platinum partner and n8n expert partner doing CRM/ERP and AI agent builds across Make, n8n, Airtable, Zapier and HubSpot; pricing on request.",
+        "Make.com 플래티넘·n8n 파트너로 Make·n8n·Airtable·Zapier·HubSpot 전반의 CRM·ERP·AI 에이전트 구축을 하며 가격은 문의 시 제공합니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.makeitfuture.com/solutions/make-com-expert-partner",
+      "note": [
+        "Make.com Platinum partner and n8n expert partner doing CRM/ERP and AI agent builds across Make, n8n, Airtable, Zapier and HubSpot; pricing on request.",
+        "Make.com 플래티넘·n8n 파트너로 Make·n8n·Airtable·Zapier·HubSpot 전반의 CRM·ERP·AI 에이전트 구축을 하며 가격은 문의 시 제공합니다."
+      ]
+    },
+    {
+      "name": "Symplytics",
+      "price": "—",
+      "free": [
+        "Toronto-based n8n Expert Partner selling a 'company brain' and build sprints to manufacturers, distributors and logistics firms; no published pricing.",
+        "토론토 기반 n8n 엑스퍼트 파트너로 제조·유통·물류 기업에 '컴퍼니 브레인'과 구축 스프린트를 판매하며 가격은 비공개입니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://symplytics.com/",
+      "note": [
+        "Toronto-based n8n Expert Partner selling a 'company brain' and build sprints to manufacturers, distributors and logistics firms; no published pricing.",
+        "토론토 기반 n8n 엑스퍼트 파트너로 제조·유통·물류 기업에 '컴퍼니 브레인'과 구축 스프린트를 판매하며 가격은 비공개입니다."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "N8n.io – Workflow automation alternative to Zapier",
+        "N8n.io – Workflow automation alternative to Zapier"
+      ],
+      "url": "https://news.ycombinator.com/item?id=21191676",
+      "note": [
+        "Launch-day HN post positioning n8n as a workflow automation alternative to Zapier. (728 points, 196 comments on HN)",
+        "n8n을 Zapier 대체 워크플로 자동화 도구로 소개한 공개 글이다. (HN 기준 728포인트, 댓글 196개)"
+      ]
+    },
+    {
+      "title": [
+        "Show HN: Sim – Apache-2.0 n8n alternative",
+        "Show HN: Sim – Apache-2.0 n8n alternative"
+      ],
+      "url": "https://news.ycombinator.com/item?id=46234186",
+      "note": [
+        "Show HN for Sim, an Apache-2.0 alternative to n8n. (240 points, 61 comments on HN)",
+        "n8n의 Apache-2.0 대체 오픈소스 Sim을 소개하는 글이다. (HN 기준 240포인트, 댓글 61개)"
+      ]
+    },
+    {
+      "title": [
+        "n8n.io - A powerful workflow automation tool",
+        "n8n.io - A powerful workflow automation tool"
+      ],
+      "url": "https://news.ycombinator.com/item?id=37274052",
+      "note": [
+        "HN thread on n8n as a flexible workflow automation tool. (237 points, 99 comments on HN)",
+        "n8n을 유연한 워크플로 자동화 도구로 소개한 스레드다. (HN 기준 237포인트, 댓글 99개)"
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/sa-mediaio",
+      "kind": [
+        "Official company page",
+        "공식 회사 페이지"
+      ]
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/samedia.io",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "X (Twitter)",
+      "url": "https://x.com/samedia_saim",
+      "kind": [
+        "Founder-linked official handle",
+        "창업자 명의 공식 계정"
+      ]
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@SAMediaSaim",
+      "kind": [
+        "Official channel",
+        "공식 채널"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Automated lead routing for one client",
+        "클라이언트 리드 라우팅 자동화 시범"
+      ],
+      "body": [
+        "The posting lists lead routing, CRM enrichment and follow-up sequences as core client projects, and SA Media's AI service page already sells an intelligent routing system. Those leads are still triaged by hand across email and Slack.",
+        "공고는 리드 라우팅·CRM 보강·후속 시퀀스를 핵심 고객 프로젝트로 꼽고, AI 서비스 페이지도 지능형 라우팅을 판매합니다. 그런데도 문의는 이메일과 슬랙에서 아직 수작업으로 분류됩니다."
+      ],
+      "hypothesis": [
+        "Routing every new lead within five minutes raises first-response rate and frees account time.",
+        "모든 신규 리드를 5분 안에 배분하면 첫 응답률이 오르고 계정 담당자의 시간이 줄어듭니다."
+      ],
+      "test": [
+        "Run the routing workflow on one client's live lead inbox for two weeks and compare response time against the prior two weeks.",
+        "한 고객사 실제 리드 인박스에 라우팅 워크플로를 2주 돌리고 직전 2주와 응답 시간을 비교합니다."
+      ],
+      "kpi": [
+        "Median first response time under 5 minutes",
+        "첫 응답 소요 중간값 5분 이하"
+      ],
+      "guardrail": [
+        "No lead is dropped or assigned twice and every assignment can be undone.",
+        "리드 누락·중복 배분 0건, 모든 배분은 되돌릴 수 있어야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "manual-lead-routing",
+          "manual-processes"
+        ],
+        "reviewTopics": [
+          "lead routing",
+          "response time"
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Client onboarding intake automation",
+        "고객 온보딩 접수 자동화"
+      ],
+      "body": [
+        "SA Media's AI service page promises an onboarding system that turns a 3-week manual process into a 4-hour pipeline, and the posting names client onboarding flows as a core project type.",
+        "SA Media AI 서비스 페이지는 3주 걸리던 온보딩을 4시간 파이프라인으로 바꾼다고 소개하고, 공고도 고객 온보딩 흐름을 핵심 프로젝트로 꼽습니다."
+      ],
+      "hypothesis": [
+        "Automating intake, reminders and handoff notices cuts elapsed onboarding time and manual follow-ups.",
+        "접수·리마인더·인계 알림을 자동화하면 온보딩 소요 시간과 수동 후속 연락이 줄어듭니다."
+      ],
+      "test": [
+        "Run one new client through the automated intake flow and time each step against the manual checklist.",
+        "신규 고객 한 곳을 자동 접수 흐름으로 진행시키고 단계별 시간을 수동 체크리스트와 비교합니다."
+      ],
+      "kpi": [
+        "Elapsed time from signed contract to complete intake",
+        "계약 후 접수 완료까지 걸린 시간"
+      ],
+      "guardrail": [
+        "No client record is created twice and every step logs who approved it.",
+        "고객 레코드 중복 생성 0건, 각 단계는 승인자를 기록합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "manual-onboarding-intake",
+          "manual-processes"
+        ],
+        "reviewTopics": [
+          "onboarding time",
+          "follow-up"
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Weekly reporting pipeline for clients",
+        "고객 주간 리포트 자동화"
+      ],
+      "body": [
+        "The posting names reporting pipelines first in its project list and the AI service page sells automated reporting that pulls multi-source data and delivers scheduled client reports. Building them by hand each week is the current gap.",
+        "공고는 프로젝트 목록 맨 앞에 리포트 파이프라인을 들고, AI 서비스 페이지도 다출처 데이터를 모아 예약 발송하는 리포트 자동화를 판매합니다. 지금은 매주 손으로 만드는 것이 격차입니다."
+      ],
+      "hypothesis": [
+        "One scheduled pipeline removes the weekly manual assembly and keeps every number traceable.",
+        "예약 파이프라인 하나면 주간 수작업 조립이 사라지고 모든 숫자가 추적 가능해집니다."
+      ],
+      "test": [
+        "Ship the report for two clients for two weeks and compare build time and errors with the manual version.",
+        "고객 두 곳의 리포트를 2주간 자동 발송하고 수동 방식과 작성 시간·오류를 비교합니다."
+      ],
+      "kpi": [
+        "Reports delivered on schedule without manual assembly",
+        "수작업 조립 없이 제시간에 발송된 리포트 수"
+      ],
+      "guardrail": [
+        "Every number in a report traces back to a source query.",
+        "리포트의 모든 숫자는 원천 쿼리로 추적 가능해야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "manual-reporting",
+          "manual-processes"
+        ],
+        "reviewTopics": [
+          "reporting time",
+          "data accuracy"
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "LLM message triage with human review",
+        "사람 검수를 붙인 LLM 문의 분류"
+      ],
+      "body": [
+        "The posting's bonus list asks for LLM classification and intelligent routing, and the AI service page sells ticket routing with AI classification, escalation triggers and SLA monitoring. Today messages are read and sorted by people.",
+        "공고의 우대 항목은 LLM 분류와 지능형 라우팅을 요구하고, AI 서비스 페이지도 AI 분류·에스컬레이션·SLA 감시가 붙은 문의 라우팅을 판매합니다. 지금은 사람이 읽고 나눕니다."
+      ],
+      "hypothesis": [
+        "An LLM classifier with a human review queue sorts messages faster without losing accuracy.",
+        "사람 검수 큐를 붙인 LLM 분류기는 정확도를 지키면서 분류를 빠르게 합니다."
+      ],
+      "test": [
+        "Label one week of real messages with the classifier and compare against human labels and override rate.",
+        "실제 메시지 일주일치를 분류기로 라벨링해 사람 라벨과 수정 비율을 비교합니다."
+      ],
+      "kpi": [
+        "Share of messages labeled correctly on first pass",
+        "1차 분류에서 올바르게 분류된 메시지 비율"
+      ],
+      "guardrail": [
+        "Low-confidence labels always go to a human queue.",
+        "신뢰도가 낮은 라벨은 항상 사람 큐로 보냅니다."
+      ],
+      "evidence": {
+        "audit": [
+          "manual-message-triage",
+          "no-llm-routing"
+        ],
+        "reviewTopics": [
+          "response time",
+          "AI accuracy"
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Error alerts and retries on every workflow",
+        "모든 워크플로에 오류 알림과 재시도"
+      ],
+      "body": [
+        "The posting stresses error handling, edge cases, data integrity and monitoring live automations, so reliability has to be built into every flow rather than added after a failure.",
+        "공고는 오류 처리·예외·데이터 정합성·실시간 모니터링을 강조합니다. 안정성은 장애 후가 아니라 모든 흐름에 먼저 넣어야 합니다."
+      ],
+      "hypothesis": [
+        "Retries plus Slack alerts cut silent failures and mean time to recovery.",
+        "재시도와 슬랙 알림을 붙이면 조용한 실패와 평균 복구 시간이 줄어듭니다."
+      ],
+      "test": [
+        "Inject a forced failure in one workflow and measure time to alert, time to recovery and data integrity.",
+        "워크플로 하나에 강제 실패를 넣어 알림까지 걸린 시간, 복구 시간, 데이터 정합성을 측정합니다."
+      ],
+      "kpi": [
+        "Share of live workflows with alerting and retry enabled",
+        "알림·재시도가 켜진 가동 워크플로 비율"
+      ],
+      "guardrail": [
+        "Alerts stay under 10 per day so real failures are not buried.",
+        "실제 장애가 묻히지 않도록 하루 알림을 10건 이하로 유지합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "no-error-handling",
+          "no-monitoring"
+        ],
+        "reviewTopics": [
+          "reliability",
+          "failed runs"
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Platform evaluation radar",
+        "자동화 플랫폼 평가 레이더"
+      ],
+      "body": [
+        "The posting asks the engineer to research and evaluate new automation platforms, and its FAQ says SA Media picks between n8n, Make and Zapier per client context. There is no shared, scored record of those choices yet.",
+        "공고는 새 자동화 플랫폼 조사를 요구하고, FAQ는 고객 상황에 따라 n8n·Make·Zapier를 고른다고 밝힙니다. 아직 그 선택을 점수로 남긴 기록이 없습니다."
+      ],
+      "hypothesis": [
+        "A monthly scored scan shortens platform decisions and catches cheaper or more reliable options earlier.",
+        "매달 점수화해 스캔하면 플랫폼 결정이 빨라지고 더 싸거나 안정적인 선택지를 일찍 찾습니다."
+      ],
+      "test": [
+        "Score three real client cases on n8n, Make and Zapier for cost, reliability and maintainability, then review monthly.",
+        "실제 고객 사례 세 건을 n8n·Make·Zapier로 비용·안정성·유지보수 관점에서 점수화하고 매달 검토합니다."
+      ],
+      "kpi": [
+        "Evaluated tools with a scored recommendation per month",
+        "월별 점수 기반 권고가 붙은 평가 도구 수"
+      ],
+      "guardrail": [
+        "No tool is piloted on a client before a security check.",
+        "보안 점검 전에는 고객사에 어떤 도구도 시험하지 않습니다."
+      ],
+      "evidence": {
+        "audit": [
+          "no-platform-benchmark",
+          "tool-sprawl"
+        ],
+        "reviewTopics": [
+          "tool choice",
+          "cost"
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "n8n",
+      "name": [
+        "n8n",
+        "n8n"
+      ],
+      "color": "#4f6d8f",
+      "match": "\\bn8n\\b"
+    },
+    {
+      "id": "make-zapier",
+      "name": [
+        "Make / Zapier",
+        "Make·Zapier"
+      ],
+      "color": "#7a5f9e",
+      "match": "\\b(zapier|make\\.com|integromat)\\b"
+    },
+    {
+      "id": "crm-automation",
+      "name": [
+        "CRM automation",
+        "CRM 자동화"
+      ],
+      "color": "#b06a4a",
+      "match": "(crm (automation|enrichment|sync)|hubspot|salesforce|airtable)"
+    },
+    {
+      "id": "lead-routing",
+      "name": [
+        "Lead routing",
+        "리드 라우팅"
+      ],
+      "color": "#3f8f8f",
+      "match": "(lead (routing|allocation|assignment|scoring)|follow-up sequence)"
+    },
+    {
+      "id": "llm-workflow",
+      "name": [
+        "AI / LLM workflow",
+        "AI·LLM 워크플로"
+      ],
+      "color": "#a35b7a",
+      "match": "\\b(llm|gpt|openai|claude|gemini|ai agent|ai automation|data classification|intelligent routing)\\b"
+    },
+    {
+      "id": "api-integration",
+      "name": [
+        "API integration",
+        "API 연동"
+      ],
+      "color": "#8a7a4a",
+      "match": "(\\bapi\\b|webhook|oauth|rest api|integration)"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#6b7280",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "n8n",
+    "make-zapier",
+    "crm-automation",
+    "lead-routing",
+    "llm-workflow",
+    "api-integration",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "checkedAt": "2026-12-26",
+  "source": "SA Media, XRAY.Tech, Flowmondo and 2V Automation service and pricing pages, checked 2026-12-26",
+  "sourceKo": "SA Media·XRAY.Tech·Flowmondo·2V Automation 서비스·가격 페이지, 2026-12-26 확인",
+  "basis": "Automation agency offer compared on the capabilities named in the SA Media Automation Engineer posting (n8n/Make/Zapier, APIs and custom code, AI/LLM workflows, monitoring) plus published pricing.",
+  "basisKo": "SA Media Automation Engineer 공고에 명시된 역량(n8n·Make·Zapier, API·커스텀 코드, AI·LLM 워크플로, 모니터링)과 가격 공개 여부를 기준으로 자동화 대행사 제안을 비교.",
+  "columns": [
+    { "id": "ours", "name": "SA Media", "url": "https://www.samedia.io/services/ai-development-automation" },
+    { "id": "xray", "name": "XRAY.Tech", "url": "https://www.xray.tech/pricing" },
+    { "id": "flowmondo", "name": "Flowmondo", "url": "https://www.flowmondo.com/pricing" },
+    { "id": "2v", "name": "2V Automation", "url": "https://www.2vautomation.ai/pricing/" }
+  ],
+  "rows": [
+    {
+      "id": "platforms",
+      "label": "Platforms",
+      "labelKo": "플랫폼",
+      "cells": {
+        "ours": {
+          "v": "yes",
+          "note": "Automation pipelines on Make, Zapier and n8n; FAQ: \"We primarily use n8n, Make, and Zapier\".",
+          "noteKo": "Make·Zapier·n8n 자동화 파이프라인. FAQ: \"주로 n8n, Make, Zapier를 사용\"."
+        },
+        "xray": {
+          "v": "yes",
+          "note": "Low-code specialists in Zapier, Make, n8n and Pipedream; the platform is picked per workflow.",
+          "noteKo": "Zapier·Make·n8n·Pipedream 전문. 워크플로마다 플랫폼을 선택."
+        },
+        "flowmondo": {
+          "v": "yes",
+          "note": "Zapier, Make and n8n; Zapier Platinum, Make Silver and Airtable Gold partner.",
+          "noteKo": "Zapier·Make·n8n 지원. Zapier Platinum·Make Silver·Airtable Gold 파트너."
+        },
+        "2v": {
+          "v": "partial",
+          "note": "n8n-first (certified n8n Expert Partner); Zapier/Make work is limited to migrations to n8n.",
+          "noteKo": "n8n 중심(n8n Expert Partner 인증). Zapier·Make는 n8n 이전 작업만."
+        }
+      }
+    },
+    {
+      "id": "custom",
+      "label": "Custom code",
+      "labelKo": "커스텀 코드",
+      "cells": {
+        "ours": {
+          "v": "yes",
+          "note": "Custom Python or Node.js scripts plus API integrations for every tool in the stack.",
+          "noteKo": "커스텀 Python·Node.js 스크립트와 스택 내 모든 툴의 API 연동."
+        },
+        "xray": {
+          "v": "yes",
+          "note": "Writes code against an API and builds custom modules when no ready-made connector covers the job.",
+          "noteKo": "커넥터가 없으면 API에 직접 코드를 쓰고 커스텀 모듈을 제작."
+        },
+        "flowmondo": {
+          "v": "yes",
+          "note": "\"Custom code where it earns its place\" plus a custom software development service.",
+          "noteKo": "\"필요한 곳엔 커스텀 코드\" + 커스텀 소프트웨어 개발 서비스."
+        },
+        "2v": {
+          "v": "yes",
+          "note": "Custom internal software and portals built on Laravel, plus direct API integrations.",
+          "noteKo": "Laravel 기반 커스텀 내부 소프트웨어·포털, 직접 API 연동."
+        }
+      }
+    },
+    {
+      "id": "ai",
+      "label": "AI agents",
+      "labelKo": "AI 에이전트",
+      "cells": {
+        "ours": {
+          "v": "yes",
+          "note": "AI Agent Building service; LLM integration (OpenAI, Anthropic, Gemini) and RAG setup.",
+          "noteKo": "AI Agent Building 서비스. LLM 연동(OpenAI·Anthropic·Gemini)과 RAG 구축."
+        },
+        "xray": {
+          "v": "yes",
+          "note": "Builds AI agents and AI steps inside existing automations, with a person approving the output.",
+          "noteKo": "기존 자동화 안에 AI 에이전트·AI 단계를 구축. 결과는 사람이 승인."
+        },
+        "flowmondo": {
+          "v": "yes",
+          "note": "Dedicated AI agent development service; OpenAI, Anthropic and Google Gemini models.",
+          "noteKo": "AI 에이전트 개발 전용 서비스. OpenAI·Anthropic·Gemini 모델 사용."
+        },
+        "2v": {
+          "v": "yes",
+          "note": "AI agent development service: agents with tools, memory and guardrails.",
+          "noteKo": "AI 에이전트 개발 서비스. 툴·메모리·가드레일을 갖춘 에이전트."
+        }
+      }
+    },
+    {
+      "id": "monitoring",
+      "label": "Monitoring",
+      "labelKo": "모니터링",
+      "cells": {
+        "ours": {
+          "v": "yes",
+          "note": "Ongoing Monitoring & Optimization included; monitoring configured for every deployed workflow.",
+          "noteKo": "Ongoing Monitoring & Optimization 포함. 배포한 모든 워크플로에 모니터링 설정."
+        },
+        "xray": {
+          "v": "yes",
+          "note": "Maintenance from $2,500/mo: monitoring, fixes and small improvements.",
+          "noteKo": "유지보수 월 2,500달러부터: 모니터링·수정·소규모 개선."
+        },
+        "flowmondo": {
+          "v": "yes",
+          "note": "Care plans from £395/mo: system health monitoring and expedited support.",
+          "noteKo": "Care 플랜 월 395파운드부터: 시스템 상태 모니터링·우선 지원."
+        },
+        "2v": {
+          "v": "partial",
+          "note": "Optional maintenance agreed after a build goes live; no plan or price published.",
+          "noteKo": "구축 후 선택형 유지보수 협의. 공개된 플랜·가격 없음."
+        }
+      }
+    },
+    {
+      "id": "pricing",
+      "label": "Pricing",
+      "labelKo": "가격 공개",
+      "cells": {
+        "ours": {
+          "v": "no",
+          "note": "No prices on the site; every engagement starts with a discovery meeting.",
+          "noteKo": "사이트에 가격 없음. 모든 프로젝트가 디스커버리 미팅으로 시작."
+        },
+        "xray": {
+          "v": "yes",
+          "note": "$2,500 Solution Design Sprint; $15,000/mo Workflow Transformation; $250/hr.",
+          "noteKo": "솔루션 설계 스프린트 2,500달러, 월 15,000달러, 시간당 250달러."
+        },
+        "flowmondo": {
+          "v": "yes",
+          "note": "Fixed-price builds £370–£5,000; sessions £199; care plans from £395/mo.",
+          "noteKo": "고정가 구축 370~5,000파운드, 세션 199파운드, 케어 플랜 월 395파운드부터."
+        },
+        "2v": {
+          "v": "yes",
+          "note": "$2,000 discovery week; $6,000–$24,000 per project, quoted before it starts.",
+          "noteKo": "디스커버리 주간 2,000달러, 프로젝트당 6,000~24,000달러(착수 전 견적)."
+        }
+      }
+    }
+  ]
+}

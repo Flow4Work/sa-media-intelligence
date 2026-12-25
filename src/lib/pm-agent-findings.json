@@ -1,0 +1,237 @@
+{
+  "intro": {
+    "en": "Buyer posts and competitor reviews show two problems our product opportunities do not cover yet.",
+    "ko": "구매자 공개 글과 경쟁사 리뷰를 보면, 제품 기회가 아직 다루지 않은 문제가 두 가지 있습니다."
+  },
+  "question": {
+    "en": "What problems are buyers still hitting that our product opportunities miss?",
+    "ko": "제품 기회가 아직 다루지 못한 문제가 더 있을까요?"
+  },
+  "approachQuestion": {
+    "en": "How should we solve it? Pick a way below and I will draft the solution and blueprint.",
+    "ko": "이 문제, 어떤 방법으로 풀어볼까요? 아래에서 고르면 해결안과 설계안을 만듭니다."
+  },
+  "pickProblem": {
+    "en": "Pick the problem to solve first, and I will draft the solution and blueprint.",
+    "ko": "먼저 풀 문제를 고르면, 해결안과 실행 설계를 만들어 드립니다."
+  },
+  "otherApproach": {
+    "en": "Design with another approach",
+    "ko": "다른 해결 방법으로 설계해보기"
+  },
+  "sourceLabel": {
+    "en": "Original",
+    "ko": "원문"
+  },
+  "resultLead": {
+    "en": "Drafted the solution and the design in this direction. It is added to Product opportunities on the left and opened in the Execution blueprint.",
+    "ko": "이 방향으로 해결안과 설계안을 만들었습니다. 왼쪽 제품 기회에 추가했고, 가운데 실행 설계에 열어 두었습니다."
+  },
+  "another": {
+    "en": "Design for another problem",
+    "ko": "다른 문제점으로 설계해보기"
+  },
+  "findings": [
+    {
+      "id": "workflow-rebuild",
+      "letter": "A",
+      "title": {
+        "en": "Platform move leaves 29 workflows to rebuild",
+        "ko": "플랫폼을 옮기면 워크플로 29개를 다시 만들어야 함"
+      },
+      "summary": {
+        "en": "A platform move breaks workflows nobody has mapped, so the rebuild starts from zero.",
+        "ko": "정리해 둔 지도 없이 플랫폼을 옮기면 워크플로를 처음부터 다시 만들어야 합니다."
+      },
+      "quote": {
+        "en": "Workflow redevelopment – Review our 29 active workflows, remove redundant processes and rebuild essential automations.",
+        "ko": "활성 워크플로 29개를 검토해 중복을 없애고 꼭 필요한 자동화만 다시 구축해 달라는 의뢰."
+      },
+      "source": {
+        "name": "Fintech broker",
+        "where": "Freelancer",
+        "kind": {
+          "en": "Project brief",
+          "ko": "의뢰 글"
+        },
+        "date": "2026-12-23",
+        "url": "https://www.freelancer.com/projects/zoho/Zoho-One-Migration-Optimisation-Partner",
+        "logo": "/brands/pm/logo-freelancer-com.png"
+      },
+      "why": {
+        "en": "After a move from HubSpot to Zoho One, a brokerage has 29 active workflows and no clear picture of which still matter. Without a map, the rebuild quote is guesswork and workflows quietly die in the move.",
+        "ko": "HubSpot에서 Zoho One으로 옮기면서 활성 워크플로 29개가 남았지만 무엇이 필요한지 정리돼 있지 않습니다. 지도가 없으면 재구축 견적은 추측이 되고, 이전 과정에서 워크플로가 조용히 사라집니다."
+      },
+      "approaches": [
+        {
+          "letter": "A",
+          "proposalId": "workflow-audit",
+          "title": {
+            "en": "Audit the 29 workflows before any rebuild",
+            "ko": "재구축 전에 워크플로 29개부터 진단"
+          },
+          "rationale": {
+            "en": "With read-only access, one week maps every workflow, its owner and trigger, flags duplicates and prices only the rebuilds that matter.",
+            "ko": "읽기 전용 권한으로 일주일 동안 모든 워크플로의 담당자·트리거·데이터를 정리하고 중복을 걸러, 필요한 재구축만 가격을 매깁니다."
+          },
+          "benchmark": [
+            {
+              "name": "2V Automation",
+              "text": {
+                "en": "Starts every engagement with a paid $2,000 discovery week before quoting fixed-price process builds.",
+                "ko": "모든 계약을 유료 디스커버리 주간(2,000달러)으로 시작한 뒤 프로세스별 고정가 구축을 제시합니다."
+              }
+            },
+            {
+              "name": "XRAY.Tech",
+              "text": {
+                "en": "Publishes a $2,500 Solution Design Sprint and $250/hr blocks before any managed retainer.",
+                "ko": "관리 리테일러 전에 설계 스프린트 2,500달러와 시간당 250달러 블록을 공개합니다."
+              }
+            },
+            {
+              "name": "Automaly",
+              "text": {
+                "en": "Charges a £5,000 ROI assessment that is credited against the build if the client proceeds.",
+                "ko": "구축으로 이어지면 구축비에서 차감되는 5,000파운드 ROI 진단을 받습니다."
+              }
+            }
+          ],
+          "hint": {
+            "ko": "읽기 전용 권한만 주면 일주일 안에 29개를 정리해요.",
+            "en": "Grant read-only access; in a week all 29 are mapped."
+          }
+        },
+        {
+          "letter": "B",
+          "proposalId": "rebuild-handover",
+          "title": {
+            "en": "Rebuild each workflow and hand over the map",
+            "ko": "하나씩 재구축하고 지도까지 인수인계"
+          },
+          "rationale": {
+            "en": "Every rebuilt workflow ships with an integration map, a test checklist and an owner note, so the client can audit and edit it after the move.",
+            "ko": "재구축한 워크플로마다 연동 지도·테스트 점검표·담당자 메모를 붙여, 이전 뒤에도 고객이 직접 점검하고 고칠 수 있게 합니다."
+          },
+          "benchmark": [
+            {
+              "name": "XenonDev",
+              "text": {
+                "en": "Sells workflow builds from $3,000 and published an n8n HR onboarding case built in four weeks that cut 3 hours to 4 minutes per hire.",
+                "ko": "워크플로 구축을 3,000달러부터 팔며, n8n으로 4주 만에 만든 HR 온보딩 사례(채용당 3시간→4분)를 공개했습니다."
+              }
+            },
+            {
+              "name": "flowmondo",
+              "text": {
+                "en": "Prices each automation process at £370–£5,000 and sells sessions and a monthly partnership retainer.",
+                "ko": "자동화 프로세스마다 370~5,000파운드의 고정가와 세션, 월 파트너십 리테일러를 운영합니다."
+              }
+            }
+          ],
+          "hint": {
+            "ko": "하나씩 다시 만들고 연동 지도·점검표를 함께 드려요.",
+            "en": "Rebuild one by one, with a map and checklist handed over."
+          }
+        }
+      ]
+    },
+    {
+      "id": "client-memory",
+      "letter": "B",
+      "title": {
+        "en": "Repeat-client history lives in chat apps",
+        "ko": "단골 이력이 채팅앱과 직원 기억에만 있음"
+      },
+      "summary": {
+        "en": "Purchase history sits in WhatsApp and staff memory, and leaves when staff leave.",
+        "ko": "구매 이력이 와츠앱과 직원 기억에 흩어져 있어, 직원이 나가면 함께 사라집니다."
+      },
+      "quote": {
+        "en": "It’s spread across WhatsApp, a couple spreadsheets, and whatever the staff remember. Someone leaves and half of it walks out.",
+        "ko": "와츠앱, 시트 몇 개, 직원 기억에 흩어져 있고, 누군가 나가면 절반이 함께 나간다는 글."
+      },
+      "source": {
+        "name": "Luxury retailer",
+        "where": "Reddit",
+        "kind": {
+          "en": "Post",
+          "ko": "게시글"
+        },
+        "date": "2026-07-07",
+        "url": "https://www.reddit.com/r/smallbusiness/comments/1uq2mug/how_do_you_lot_keep_track_of_regular_customers/",
+        "logo": "/brands/pm/logo-reddit-com.png"
+      },
+      "why": {
+        "en": "A luxury shop with many repeat clients keeps purchase history and preferences in WhatsApp, two spreadsheets and staff memory. When an employee leaves, half the client knowledge leaves too, and follow-ups stop.",
+        "ko": "단골이 많은 럭셔리 매장은 구매 이력과 취향을 와츠앱, 시트 두 개, 직원 기억에 두고 있습니다. 직원이 나가면 고객 정보의 절반이 함께 사라져 후속 연락도 끊깁니다."
+      },
+      "approaches": [
+        {
+          "letter": "A",
+          "proposalId": "client-log",
+          "title": {
+            "en": "One shared client log from chat and sheets",
+            "ko": "채팅·시트를 하나의 고객 기록으로"
+          },
+          "rationale": {
+            "en": "WhatsApp notes, Sheets and orders feed one record per regular, so any staff member sees the last note and next follow-up before a visit.",
+            "ko": "와츠앱 메모, 시트, 주문이 단골별 기록 하나로 모여, 어느 직원이든 방문 전 최근 메모와 다음 연락 시점을 봅니다."
+          },
+          "benchmark": [
+            {
+              "name": "Zapier",
+              "text": {
+                "en": "Its public template library ships a flow that captures new real estate leads, stores them in Google Sheets and creates contacts in kvCORE.",
+                "ko": "공개 템플릿에 새 부동산 리드를 받아 Google Sheets에 저장하고 kvCORE에 연락처를 만드는 흐름을 제공합니다."
+              }
+            },
+            {
+              "name": "Lotte Hotels & Resorts",
+              "text": {
+                "en": "Processes 50,000+ reservation records automatically with Power Automate, saving 10,000 work hours a year across 17 hotels.",
+                "ko": "Power Automate로 예약 기록 5만 건 이상을 자동 처리해 17개 호텔에서 연간 1만 시간을 절약합니다."
+              }
+            }
+          ],
+          "hint": {
+            "ko": "와츠앱·시트·주문을 한 고객 기록으로 모아요.",
+            "en": "Gather WhatsApp, Sheets and orders into one client record."
+          }
+        },
+        {
+          "letter": "B",
+          "proposalId": "followup-agent",
+          "title": {
+            "en": "Agent drafts the next follow-up from the record",
+            "ko": "기록으로 다음 연락 초안을 Agent가 작성"
+          },
+          "rationale": {
+            "en": "The record says what was bought and when to reach out; an agent drafts two personal lines, staff approve with one tap and the date goes on the calendar.",
+            "ko": "기록에 무엇을 샀고 언제 연락할지 적혀 있으면, Agent가 두 줄 초안을 쓰고 직원이 한 번 눌러 승인하면 날짜가 캘린더에 잡힙니다."
+          },
+          "benchmark": [
+            {
+              "name": "Mercari",
+              "text": {
+                "en": "Uses Zapier AI so 97% of tickets get an automated first reply, with about 47,000 tickets a month resolved without a human response.",
+                "ko": "Zapier AI로 티켓의 97%에 자동 첫 답장을 보내고, 월 약 4만 7천 건을 사람 응답 없이 해결합니다."
+              }
+            },
+            {
+              "name": "Vendasta",
+              "text": {
+                "en": "A Zapier customer story: 1,200 minutes (20 hours) of rep work saved daily and 282+ working days of sales admin saved a year.",
+                "ko": "Zapier 고객 사례로, 하루 1,200분(20시간)의 담당자 업무와 연간 282일 이상의 영업 행정을 줄였습니다."
+              }
+            }
+          ],
+          "hint": {
+            "ko": "기록을 보고 Agent가 다음 연락 초안을 써요.",
+            "en": "From that record, the agent drafts the next follow-up."
+          }
+        }
+      ]
+    }
+  ]
+}
